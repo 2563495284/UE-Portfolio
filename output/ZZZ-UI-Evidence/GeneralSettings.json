@@ -1,0 +1,103 @@
+{
+  "m_Components": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -2348111106042802276,
+      "Name": "",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3459384389196669346,
+      "Name": "",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4245155716901290368,
+      "Name": "UIControlReference",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5534743433469540729,
+      "Name": "",
+      "IsNull": false
+    }
+  ],
+  "m_Name": "GeneralSettings",
+  "m_Transform": {
+    "m_LocalRotation": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0,
+      "W": 1.0
+    },
+    "m_LocalPosition": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "m_LocalScale": {
+      "X": 1.0,
+      "Y": 1.0,
+      "Z": 1.0
+    },
+    "m_Children": [
+      {
+        "m_FileID": 0,
+        "m_PathID": -1811860184330232746,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 3668350005034819913,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 2863000675450245166,
+        "Name": "",
+        "IsNull": false
+      }
+    ],
+    "m_Father": {
+      "m_FileID": 0,
+      "m_PathID": 0,
+      "Name": "",
+      "IsNull": true
+    },
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": -8318251531838984749,
+      "Name": "GeneralSettings",
+      "IsNull": false
+    },
+    "Name": ""
+  },
+  "m_MeshRenderer": null,
+  "m_MeshFilter": null,
+  "m_SkinnedMeshRenderer": null,
+  "m_Animator": null,
+  "m_Animation": {
+    "m_Animations": [
+      {
+        "m_FileID": 2,
+        "m_PathID": -6606510369340402681,
+        "Name": "",
+        "IsNull": false
+      }
+    ],
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": -8318251531838984749,
+      "Name": "GeneralSettings",
+      "IsNull": false
+    },
+    "Name": ""
+  },
+  "Name": "GeneralSettings"
+}

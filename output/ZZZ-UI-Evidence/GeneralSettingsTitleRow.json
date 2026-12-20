@@ -1,0 +1,80 @@
+{
+  "m_Components": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -5069235459761460292,
+      "Name": "",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1727090849757374603,
+      "Name": "HorizontalLayoutGroup",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1610954600875250249,
+      "Name": "MonoGamepadSelectable",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6603096296250867123,
+      "Name": "UIControlReference",
+      "IsNull": false
+    }
+  ],
+  "m_Name": "GeneralSettingsTitleRow",
+  "m_Transform": {
+    "m_LocalRotation": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0,
+      "W": 1.0
+    },
+    "m_LocalPosition": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "m_LocalScale": {
+      "X": 1.0,
+      "Y": 1.0,
+      "Z": 1.0
+    },
+    "m_Children": [
+      {
+        "m_FileID": 0,
+        "m_PathID": -21213892314241954,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 7645688216201275222,
+        "Name": "",
+        "IsNull": false
+      }
+    ],
+    "m_Father": {
+      "m_FileID": 0,
+      "m_PathID": 0,
+      "Name": "",
+      "IsNull": true
+    },
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 4135844575765379110,
+      "Name": "GeneralSettingsTitleRow",
+      "IsNull": false
+    },
+    "Name": ""
+  },
+  "m_MeshRenderer": null,
+  "m_MeshFilter": null,
+  "m_SkinnedMeshRenderer": null,
+  "m_Animator": null,
+  "m_Animation": null,
+  "Name": "GeneralSettingsTitleRow"
+}

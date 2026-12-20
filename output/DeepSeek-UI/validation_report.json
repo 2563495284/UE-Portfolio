@@ -1,0 +1,3683 @@
+{
+  "report_schema": "DeepSeek-UI-Validation-1.0",
+  "package_root": "D:\\UE-Portfolio\\ZZZ-Extraction",
+  "scope_note": "只读扫描 D:\\UE-Portfolio\\ZZZ-Extraction；未访问游戏安装目录、.blk 块或加密容器。",
+  "package_inventory": {
+    "total_files": 381,
+    "total_bytes": 3916073571,
+    "files_by_top_level": {
+      "Catalog": 3,
+      "Exports": 192,
+      "README.md": 1,
+      "_catalog": 1,
+      "_work": 132,
+      "evidence": 6,
+      "logs": 34,
+      "manifest.csv": 1,
+      "manifest.json": 1,
+      "previews": 1,
+      "tools": 9
+    },
+    "bytes_by_top_level": {
+      "Catalog": 21184034,
+      "Exports": 177283986,
+      "README.md": 8914,
+      "_catalog": 3338143931,
+      "_work": 371556560,
+      "evidence": 1951023,
+      "logs": 4424240,
+      "manifest.csv": 1622,
+      "manifest.json": 48784,
+      "previews": 1441277,
+      "tools": 29200
+    },
+    "files_by_extension": {
+      ".png": 167,
+      ".dll": 88,
+      ".log": 34,
+      ".json": 19,
+      ".obj": 18,
+      ".py": 9,
+      ".fbx": 8,
+      ".cache": 6,
+      ".exe": 5,
+      ".cs": 4,
+      ".txt": 4,
+      ".pdb": 3,
+      ".bin": 2,
+      ".config": 2,
+      ".csv": 2,
+      ".md": 2,
+      ".csproj": 1,
+      ".editorconfig": 1,
+      ".gz": 1,
+      ".props": 1,
+      ".targets": 1,
+      ".up2date": 1,
+      ".xml": 1,
+      "<none>": 1
+    },
+    "image_files_total": 167,
+    "image_files_under_exports": 166,
+    "image_files_under_previews": 1,
+    "image_files_outside_exports_and_previews": []
+  },
+  "exports_review": {
+    "files_scanned": 192,
+    "files_by_extension": {
+      ".fbx": 8,
+      ".obj": 18,
+      ".png": 166
+    },
+    "bytes_by_extension": {
+      ".fbx": 21157312,
+      ".obj": 10551821,
+      ".png": 145574853
+    },
+    "total_bytes": 177283986,
+    "ui_candidate_filename_hits": [],
+    "ui_candidates_found": 0,
+    "classification": "全部为 8 位角色的材质贴图、FBX 模型与 OBJ 备用网格；未发现任何三屏 UI 图标/底板/海报等可读 UI 素材。",
+    "declared_totals_from_package_manifest": {
+      "characters": 8,
+      "fbx": 8,
+      "png": 166,
+      "obj_fallback": 18,
+      "fbx_blender_5_2_verified": 6,
+      "bytes_in_character_packs": 177283986,
+      "meshes_in_exported_fbx": 68,
+      "bones_in_verified_fbx": 1271
+    },
+    "manifest_consistency": {
+      "checked_png": 166,
+      "checked_fbx": 8,
+      "checked_obj": 18,
+      "unlisted_files": [],
+      "mismatches": [],
+      "declared_vs_actual": {
+        "png": {
+          "declared": 166,
+          "actual": 166
+        },
+        "fbx": {
+          "declared": 8,
+          "actual": 8
+        },
+        "obj_fallback": {
+          "declared": 18,
+          "actual": 18
+        },
+        "bytes_in_character_packs": {
+          "declared": 177283986,
+          "actual": 177283986
+        }
+      }
+    },
+    "png_readability": {
+      "count": 166,
+      "ok_count": 166,
+      "fail_count": 0,
+      "failures": [],
+      "total_bytes": 145574853,
+      "min_bytes": 122,
+      "max_bytes": 3664901,
+      "median_bytes": 646511,
+      "dimension_histogram": {
+        "2048x2048": 77,
+        "256x256": 45,
+        "1024x1024": 31,
+        "16x16": 8,
+        "512x512": 3,
+        "128x128": 1,
+        "32x32": 1
+      },
+      "mode_histogram": {
+        "RGBA": 166
+      }
+    },
+    "fbx_readability": {
+      "count": 8,
+      "ok_count": 8,
+      "fail_count": 0,
+      "failures": []
+    },
+    "obj_readability": {
+      "count": 18,
+      "ok_count": 18,
+      "fail_count": 0,
+      "failures": []
+    },
+    "other_files": [],
+    "png_details": [
+      {
+        "bytes": 493716,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Anby/Animator/Anbi_Body_A.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 2749887,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Anby/Animator/Anbi_Body_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 1382156,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Anby/Animator/Anbi_Body_M.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 780175,
+        "ok": true,
+        "width": 1024,
+        "height": 1024,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 4195328,
+        "error": null,
+        "rel": "Exports/Characters/Anby/Animator/Anbi_Body_N.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 1737019,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Anby/Animator/Anbi_Face_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 122,
+        "ok": true,
+        "width": 32,
+        "height": 32,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 4128,
+        "error": null,
+        "rel": "Exports/Characters/Anby/Animator/Anbi_Hair_A.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 1628202,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Anby/Animator/Anbi_Hair_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 109961,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Anby/Animator/Anbi_Hair_M.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 2268527,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Anby/Animator/Anbi_Hair_N.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 14311,
+        "ok": true,
+        "width": 1024,
+        "height": 1024,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 4195328,
+        "error": null,
+        "rel": "Exports/Characters/Anby/Animator/Anbi_Weapon_A.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 739715,
+        "ok": true,
+        "width": 1024,
+        "height": 1024,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 4195328,
+        "error": null,
+        "rel": "Exports/Characters/Anby/Animator/Anbi_Weapon_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 119098,
+        "ok": true,
+        "width": 1024,
+        "height": 1024,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 4195328,
+        "error": null,
+        "rel": "Exports/Characters/Anby/Animator/Anbi_Weapon_M.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 400258,
+        "ok": true,
+        "width": 1024,
+        "height": 1024,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 4195328,
+        "error": null,
+        "rel": "Exports/Characters/Anby/Animator/Anbi_Weapon_N.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 30666,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/Anby/Animator/Eff_MatCap_007.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 74871,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/Anby/Animator/Eff_MatCap_019.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 76444,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/Anby/Animator/Eff_Noise_002.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 157074,
+        "ok": true,
+        "width": 512,
+        "height": 512,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 1049088,
+        "error": null,
+        "rel": "Exports/Characters/Anby/Animator/Eff_Noise_076.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 126,
+        "ok": true,
+        "width": 16,
+        "height": 16,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 1040,
+        "error": null,
+        "rel": "Exports/Characters/Anby/Animator/Eye_E.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 23897,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/Anby/Animator/Female_Face_Lightmap.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 1867597,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Burnice/Animator/Burnice_Body_Map1_A.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 1842077,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Burnice/Animator/Burnice_Body_Map1_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 2124198,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Burnice/Animator/Burnice_Body_Map1_M.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 1092887,
+        "ok": true,
+        "width": 1024,
+        "height": 1024,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 4195328,
+        "error": null,
+        "rel": "Exports/Characters/Burnice/Animator/Burnice_Body_Map1_N.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 1696935,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Burnice/Animator/Burnice_Body_Map2_A.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 1800046,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Burnice/Animator/Burnice_Body_Map2_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 2015775,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Burnice/Animator/Burnice_Body_Map2_M.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 849500,
+        "ok": true,
+        "width": 1024,
+        "height": 1024,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 4195328,
+        "error": null,
+        "rel": "Exports/Characters/Burnice/Animator/Burnice_Body_Map2_N.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 1457380,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Burnice/Animator/Burnice_Face_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 105700,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Burnice/Animator/Burnice_Weapon_A.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 2470598,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Burnice/Animator/Burnice_Weapon_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 3021384,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Burnice/Animator/Burnice_Weapon_M.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 957091,
+        "ok": true,
+        "width": 1024,
+        "height": 1024,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 4195328,
+        "error": null,
+        "rel": "Exports/Characters/Burnice/Animator/Burnice_Weapon_N.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 30666,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/Burnice/Animator/Eff_MatCap_007.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 23857,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/Burnice/Animator/Eff_Matcap_025.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 76444,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/Burnice/Animator/Eff_Noise_002.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 126,
+        "ok": true,
+        "width": 16,
+        "height": 16,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 1040,
+        "error": null,
+        "rel": "Exports/Characters/Burnice/Animator/Eye_E.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 23897,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/Burnice/Animator/Female_Face_Lightmap.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 74871,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/Ellen/Animator/Eff_MatCap_019.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 26809,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/Ellen/Animator/Eff_Matcap_Socks.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 76444,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/Ellen/Animator/Eff_Noise_002.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 532261,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Ellen/Animator/Ellen_Body_Map1_A.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 2613116,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Ellen/Animator/Ellen_Body_Map1_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 2560096,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Ellen/Animator/Ellen_Body_Map1_M.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 2511049,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Ellen/Animator/Ellen_Body_Map1_N.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 710011,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Ellen/Animator/Ellen_Body_Map2_A.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 1888888,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Ellen/Animator/Ellen_Body_Map2_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 1344307,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Ellen/Animator/Ellen_Body_Map2_M.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 1036686,
+        "ok": true,
+        "width": 1024,
+        "height": 1024,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 4195328,
+        "error": null,
+        "rel": "Exports/Characters/Ellen/Animator/Ellen_Body_Map2_N.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 1510090,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Ellen/Animator/Ellen_Face_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 923990,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Ellen/Animator/Ellen_Weapon_A.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 1863028,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Ellen/Animator/Ellen_Weapon_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 868784,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Ellen/Animator/Ellen_Weapon_M.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 2516997,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Ellen/Animator/Ellen_Weapon_N.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 126,
+        "ok": true,
+        "width": 16,
+        "height": 16,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 1040,
+        "error": null,
+        "rel": "Exports/Characters/Ellen/Animator/Eye_E.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 23897,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/Ellen/Animator/Female_Face_Lightmap.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 74871,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/JaneDoe/Animator/Eff_MatCap_019.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 20952,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/JaneDoe/Animator/Eff_MatCap_032.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 24303,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/JaneDoe/Animator/Eff_MatCap_063.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 24901,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/JaneDoe/Animator/Eff_Matcap_013.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 84595,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/JaneDoe/Animator/Eff_Matcap_047.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 76444,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/JaneDoe/Animator/Eff_Noise_002.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 126,
+        "ok": true,
+        "width": 16,
+        "height": 16,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 1040,
+        "error": null,
+        "rel": "Exports/Characters/JaneDoe/Animator/Eye_E.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 23897,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/JaneDoe/Animator/Female_Face_Lightmap.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 1811032,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/JaneDoe/Animator/JaneDoe_Body_Map1_A.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 3361615,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/JaneDoe/Animator/JaneDoe_Body_Map1_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 720210,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/JaneDoe/Animator/JaneDoe_Body_Map1_M.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 1007040,
+        "ok": true,
+        "width": 1024,
+        "height": 1024,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 4195328,
+        "error": null,
+        "rel": "Exports/Characters/JaneDoe/Animator/JaneDoe_Body_Map1_N.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 805522,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/JaneDoe/Animator/JaneDoe_Body_Map2_A.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 2041483,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/JaneDoe/Animator/JaneDoe_Body_Map2_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 1449902,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/JaneDoe/Animator/JaneDoe_Body_Map2_M.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 872510,
+        "ok": true,
+        "width": 1024,
+        "height": 1024,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 4195328,
+        "error": null,
+        "rel": "Exports/Characters/JaneDoe/Animator/JaneDoe_Body_Map2_N.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 1424583,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/JaneDoe/Animator/JaneDoe_Face_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 25598,
+        "ok": true,
+        "width": 1024,
+        "height": 1024,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 4195328,
+        "error": null,
+        "rel": "Exports/Characters/JaneDoe/Animator/JaneDoe_Weapon_A.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 636942,
+        "ok": true,
+        "width": 1024,
+        "height": 1024,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 4195328,
+        "error": null,
+        "rel": "Exports/Characters/JaneDoe/Animator/JaneDoe_Weapon_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 731105,
+        "ok": true,
+        "width": 1024,
+        "height": 1024,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 4195328,
+        "error": null,
+        "rel": "Exports/Characters/JaneDoe/Animator/JaneDoe_Weapon_M.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 418824,
+        "ok": true,
+        "width": 1024,
+        "height": 1024,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 4195328,
+        "error": null,
+        "rel": "Exports/Characters/JaneDoe/Animator/JaneDoe_Weapon_N.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 11113,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/Miyabi/Animator/Eff_MatCap_014.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 74871,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/Miyabi/Animator/Eff_MatCap_019.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 24923,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/Miyabi/Animator/Eff_MatCap_021.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 26809,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/Miyabi/Animator/Eff_Matcap_Socks.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 126,
+        "ok": true,
+        "width": 16,
+        "height": 16,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 1040,
+        "error": null,
+        "rel": "Exports/Characters/Miyabi/Animator/Eye_E.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 23897,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/Miyabi/Animator/Female_Face_Lightmap.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 246170,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Miyabi/Animator/Unagi_Body_Map1_A.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 2570163,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Miyabi/Animator/Unagi_Body_Map1_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 1444014,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Miyabi/Animator/Unagi_Body_Map1_M.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 3034416,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Miyabi/Animator/Unagi_Body_Map1_N.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 97624,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Miyabi/Animator/Unagi_Body_Map2_A.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 1402148,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Miyabi/Animator/Unagi_Body_Map2_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 800140,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Miyabi/Animator/Unagi_Body_Map2_M.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 2282248,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Miyabi/Animator/Unagi_Body_Map2_N.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 2189170,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Miyabi/Animator/Unagi_Face_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 219005,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Miyabi/Animator/Unagi_Weapon_A.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 1636982,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Miyabi/Animator/Unagi_Weapon_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 449580,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Miyabi/Animator/Unagi_Weapon_M.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 646511,
+        "ok": true,
+        "width": 1024,
+        "height": 1024,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 4195328,
+        "error": null,
+        "rel": "Exports/Characters/Miyabi/Animator/Unagi_Weapon_N.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 8111,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/YiXuan/Animator/Eff_MatCap_016.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 74871,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/YiXuan/Animator/Eff_MatCap_019.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 20952,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/YiXuan/Animator/Eff_MatCap_032.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 72305,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/YiXuan/Animator/Eff_MatCap_Energy_02.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 25439,
+        "ok": true,
+        "width": 128,
+        "height": 128,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 65664,
+        "error": null,
+        "rel": "Exports/Characters/YiXuan/Animator/Eff_Noise_027.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 34758,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/YiXuan/Animator/Eff_Noise_058.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 57297,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/YiXuan/Animator/Eff_Noise_092.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 2502031,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/YiXuan/Animator/Eff_Noise_179.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 404926,
+        "ok": true,
+        "width": 1024,
+        "height": 1024,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 4195328,
+        "error": null,
+        "rel": "Exports/Characters/YiXuan/Animator/Eff_Others_007.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 126,
+        "ok": true,
+        "width": 16,
+        "height": 16,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 1040,
+        "error": null,
+        "rel": "Exports/Characters/YiXuan/Animator/Eye_E.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 23897,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/YiXuan/Animator/Female_Face_Lightmap.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 523146,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/YiXuan/Animator/YiXuan_Body_Map2_A.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 1912930,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/YiXuan/Animator/YiXuan_Body_Map2_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 914138,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/YiXuan/Animator/YiXuan_Body_Map2_M.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 1181194,
+        "ok": true,
+        "width": 1024,
+        "height": 1024,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 4195328,
+        "error": null,
+        "rel": "Exports/Characters/YiXuan/Animator/YiXuan_Body_Map2_N.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 1122277,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/YiXuan/Animator/YiXuan_Face_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 41352,
+        "ok": true,
+        "width": 512,
+        "height": 512,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 1049088,
+        "error": null,
+        "rel": "Exports/Characters/YiXuan/Animator/YiXuan_Yuansy_A.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 833683,
+        "ok": true,
+        "width": 1024,
+        "height": 1024,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 4195328,
+        "error": null,
+        "rel": "Exports/Characters/YiXuan/Animator/YiXuan_Yuansy_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 75978,
+        "ok": true,
+        "width": 1024,
+        "height": 1024,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 4195328,
+        "error": null,
+        "rel": "Exports/Characters/YiXuan/Animator/YiXuan_Yuansy_EMask.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 6447,
+        "ok": true,
+        "width": 512,
+        "height": 512,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 1049088,
+        "error": null,
+        "rel": "Exports/Characters/YiXuan/Animator/YiXuan_Yuansy_M.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 824673,
+        "ok": true,
+        "width": 1024,
+        "height": 1024,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 4195328,
+        "error": null,
+        "rel": "Exports/Characters/YiXuan/Animator/YiXuan_Yuansy_N.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 27038,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/Yuzuha/Animator/Eff_MatCap_015.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 74871,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/Yuzuha/Animator/Eff_MatCap_019.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 18792,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/Yuzuha/Animator/Eff_MatCap_042.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 41581,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/Yuzuha/Animator/Eff_MatCap_043.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 21786,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/Yuzuha/Animator/Eff_MatCap_067.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 28456,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/Yuzuha/Animator/Eff_MatCap_076.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 78479,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/Yuzuha/Animator/Eff_Matcap_024.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 32507,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/Yuzuha/Animator/Eff_Matcap_Evelyn_WhiskeyGlass_1.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 76444,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/Yuzuha/Animator/Eff_Noise_002.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 127,
+        "ok": true,
+        "width": 16,
+        "height": 16,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 1040,
+        "error": null,
+        "rel": "Exports/Characters/Yuzuha/Animator/Eye_E_02.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 23897,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/Yuzuha/Animator/Female_Face_Lightmap.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 756392,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Yuzuha/Animator/Yuzuha_Body_Map1_A.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 1749298,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Yuzuha/Animator/Yuzuha_Body_Map1_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 1941739,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Yuzuha/Animator/Yuzuha_Body_Map1_M.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 936990,
+        "ok": true,
+        "width": 1024,
+        "height": 1024,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 4195328,
+        "error": null,
+        "rel": "Exports/Characters/Yuzuha/Animator/Yuzuha_Body_Map1_N.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 988037,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Yuzuha/Animator/Yuzuha_Body_Map2_A.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 1831699,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Yuzuha/Animator/Yuzuha_Body_Map2_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 1728534,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Yuzuha/Animator/Yuzuha_Body_Map2_M.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 801942,
+        "ok": true,
+        "width": 1024,
+        "height": 1024,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 4195328,
+        "error": null,
+        "rel": "Exports/Characters/Yuzuha/Animator/Yuzuha_Body_Map2_N.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 645785,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Yuzuha/Animator/Yuzuha_Face_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 971563,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Yuzuha/Animator/Yuzuha_Weapon_A.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 2760463,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Yuzuha/Animator/Yuzuha_Weapon_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 2312724,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/Yuzuha/Animator/Yuzuha_Weapon_M.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 644244,
+        "ok": true,
+        "width": 1024,
+        "height": 1024,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 4195328,
+        "error": null,
+        "rel": "Exports/Characters/Yuzuha/Animator/Yuzuha_Weapon_N.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 74871,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/ZhuYuan/Animator/Eff_MatCap_019.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 26205,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/ZhuYuan/Animator/Eff_MatCap_026.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 76444,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/ZhuYuan/Animator/Eff_Noise_002.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 126,
+        "ok": true,
+        "width": 16,
+        "height": 16,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 1040,
+        "error": null,
+        "rel": "Exports/Characters/ZhuYuan/Animator/Eye_E.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 23897,
+        "ok": true,
+        "width": 256,
+        "height": 256,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 262400,
+        "error": null,
+        "rel": "Exports/Characters/ZhuYuan/Animator/Female_Face_Lightmap.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 546215,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/ZhuYuan/Animator/ZhuYuan_Body_Map1_A.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 2305307,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/ZhuYuan/Animator/ZhuYuan_Body_Map1_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 557307,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/ZhuYuan/Animator/ZhuYuan_Body_Map1_M.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 2718429,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/ZhuYuan/Animator/ZhuYuan_Body_Map1_N.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 254057,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/ZhuYuan/Animator/ZhuYuan_Body_Map2_A.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 1879728,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/ZhuYuan/Animator/ZhuYuan_Body_Map2_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 399970,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/ZhuYuan/Animator/ZhuYuan_Body_Map2_M.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 984487,
+        "ok": true,
+        "width": 1024,
+        "height": 1024,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 4195328,
+        "error": null,
+        "rel": "Exports/Characters/ZhuYuan/Animator/ZhuYuan_Body_Map2_N.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 1569796,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/ZhuYuan/Animator/ZhuYuan_Face_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 334185,
+        "ok": true,
+        "width": 1024,
+        "height": 1024,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 4195328,
+        "error": null,
+        "rel": "Exports/Characters/ZhuYuan/Animator/ZhuYuan_Props_Map1_A.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 735774,
+        "ok": true,
+        "width": 1024,
+        "height": 1024,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 4195328,
+        "error": null,
+        "rel": "Exports/Characters/ZhuYuan/Animator/ZhuYuan_Props_Map1_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 794521,
+        "ok": true,
+        "width": 1024,
+        "height": 1024,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 4195328,
+        "error": null,
+        "rel": "Exports/Characters/ZhuYuan/Animator/ZhuYuan_Props_Map1_M.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 360926,
+        "ok": true,
+        "width": 1024,
+        "height": 1024,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 4195328,
+        "error": null,
+        "rel": "Exports/Characters/ZhuYuan/Animator/ZhuYuan_Props_Map1_N.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 675227,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/ZhuYuan/Animator/ZhuYuan_Weapon_Map1_A.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 1871005,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/ZhuYuan/Animator/ZhuYuan_Weapon_Map1_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 3037911,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/ZhuYuan/Animator/ZhuYuan_Weapon_Map1_M.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 733793,
+        "ok": true,
+        "width": 1024,
+        "height": 1024,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 4195328,
+        "error": null,
+        "rel": "Exports/Characters/ZhuYuan/Animator/ZhuYuan_Weapon_Map1_N.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 1548228,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/ZhuYuan/Animator/ZhuYuan_Weapon_Map2_A.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 2157031,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/ZhuYuan/Animator/ZhuYuan_Weapon_Map2_D.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 3664901,
+        "ok": true,
+        "width": 2048,
+        "height": 2048,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 16779264,
+        "error": null,
+        "rel": "Exports/Characters/ZhuYuan/Animator/ZhuYuan_Weapon_Map2_M.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      },
+      {
+        "bytes": 950395,
+        "ok": true,
+        "width": 1024,
+        "height": 1024,
+        "bit_depth": 8,
+        "color_type": 6,
+        "mode": "RGBA",
+        "interlace": 0,
+        "chunks": [
+          "sBIT",
+          "IEND"
+        ],
+        "decoded_bytes": 4195328,
+        "error": null,
+        "rel": "Exports/Characters/ZhuYuan/Animator/ZhuYuan_Weapon_Map2_N.png",
+        "role": "character_material_texture",
+        "in_manifest": true
+      }
+    ],
+    "fbx_details": [
+      {
+        "rel": "Exports/Characters/Anby/Animator/Avatar_Female_Size02_Anbi_Model.fbx",
+        "bytes": 2002720,
+        "ok": true,
+        "header": "Kaydara FBX Binary  \u0000\u001a\u0000",
+        "role": "character_model_fbx",
+        "in_manifest": true
+      },
+      {
+        "rel": "Exports/Characters/Burnice/Animator/Avatar_Female_Size02_Burnice_Model.fbx",
+        "bytes": 2305696,
+        "ok": true,
+        "header": "Kaydara FBX Binary  \u0000\u001a\u0000",
+        "role": "character_model_fbx",
+        "in_manifest": true
+      },
+      {
+        "rel": "Exports/Characters/Ellen/Animator/Avatar_Female_Size02_Ellen_Model.fbx",
+        "bytes": 2409456,
+        "ok": true,
+        "header": "Kaydara FBX Binary  \u0000\u001a\u0000",
+        "role": "character_model_fbx",
+        "in_manifest": true
+      },
+      {
+        "rel": "Exports/Characters/JaneDoe/Animator/Avatar_Female_Size03_JaneDoe_Model.fbx",
+        "bytes": 2498208,
+        "ok": true,
+        "header": "Kaydara FBX Binary  \u0000\u001a\u0000",
+        "role": "character_model_fbx",
+        "in_manifest": true
+      },
+      {
+        "rel": "Exports/Characters/Miyabi/Animator/Avatar_Female_Size02_Unagi_Model.fbx",
+        "bytes": 2610960,
+        "ok": true,
+        "header": "Kaydara FBX Binary  \u0000\u001a\u0000",
+        "role": "character_model_fbx",
+        "in_manifest": true
+      },
+      {
+        "rel": "Exports/Characters/YiXuan/Animator/Avatar_Female_Size03_YiXuan_Model.fbx",
+        "bytes": 3563264,
+        "ok": true,
+        "header": "Kaydara FBX Binary  \u0000\u001a\u0000",
+        "role": "character_model_fbx",
+        "in_manifest": true
+      },
+      {
+        "rel": "Exports/Characters/Yuzuha/Animator/Avatar_Female_Size02_Yuzuha_Model.fbx",
+        "bytes": 2899632,
+        "ok": true,
+        "header": "Kaydara FBX Binary  \u0000\u001a\u0000",
+        "role": "character_model_fbx",
+        "in_manifest": true
+      },
+      {
+        "rel": "Exports/Characters/ZhuYuan/Animator/Avatar_Female_Size03_ZhuYuan_Model.fbx",
+        "bytes": 2867376,
+        "ok": true,
+        "header": "Kaydara FBX Binary  \u0000\u001a\u0000",
+        "role": "character_model_fbx",
+        "in_manifest": true
+      }
+    ],
+    "obj_details": [
+      {
+        "rel": "Exports/Characters/YiXuan/ObjFallback/Mesh/YiXuan_Body_1.obj",
+        "bytes": 2043388,
+        "ok": true,
+        "error": null,
+        "vertices": 12586,
+        "faces": 16547,
+        "role": "character_mesh_obj_fallback",
+        "in_manifest": true
+      },
+      {
+        "rel": "Exports/Characters/YiXuan/ObjFallback/Mesh/YiXuan_Body_2.obj",
+        "bytes": 122316,
+        "ok": true,
+        "error": null,
+        "vertices": 867,
+        "faces": 938,
+        "role": "character_mesh_obj_fallback",
+        "in_manifest": true
+      },
+      {
+        "rel": "Exports/Characters/YiXuan/ObjFallback/Mesh/YiXuan_Body_3.obj",
+        "bytes": 1116285,
+        "ok": true,
+        "error": null,
+        "vertices": 7301,
+        "faces": 8429,
+        "role": "character_mesh_obj_fallback",
+        "in_manifest": true
+      },
+      {
+        "rel": "Exports/Characters/YiXuan/ObjFallback/Mesh/YiXuan_Body_4.obj",
+        "bytes": 154157,
+        "ok": true,
+        "error": null,
+        "vertices": 1088,
+        "faces": 1200,
+        "role": "character_mesh_obj_fallback",
+        "in_manifest": true
+      },
+      {
+        "rel": "Exports/Characters/YiXuan/ObjFallback/Mesh/YiXuan_FX.obj",
+        "bytes": 55291,
+        "ok": true,
+        "error": null,
+        "vertices": 352,
+        "faces": 588,
+        "role": "character_mesh_obj_fallback",
+        "in_manifest": true
+      },
+      {
+        "rel": "Exports/Characters/YiXuan/ObjFallback/Mesh/YiXuan_Face.obj",
+        "bytes": 562368,
+        "ok": true,
+        "error": null,
+        "vertices": 3466,
+        "faces": 4810,
+        "role": "character_mesh_obj_fallback",
+        "in_manifest": true
+      },
+      {
+        "rel": "Exports/Characters/YiXuan/ObjFallback/Mesh/YiXuan_HairShadow.obj",
+        "bytes": 193790,
+        "ok": true,
+        "error": null,
+        "vertices": 1270,
+        "faces": 2434,
+        "role": "character_mesh_obj_fallback",
+        "in_manifest": true
+      },
+      {
+        "rel": "Exports/Characters/YiXuan/ObjFallback/Mesh/YiXuan_Hair_1.obj",
+        "bytes": 1164316,
+        "ok": true,
+        "error": null,
+        "vertices": 7620,
+        "faces": 8764,
+        "role": "character_mesh_obj_fallback",
+        "in_manifest": true
+      },
+      {
+        "rel": "Exports/Characters/YiXuan/ObjFallback/Mesh/YiXuan_Hair_2.obj",
+        "bytes": 165451,
+        "ok": true,
+        "error": null,
+        "vertices": 1290,
+        "faces": 1064,
+        "role": "character_mesh_obj_fallback",
+        "in_manifest": true
+      },
+      {
+        "rel": "Exports/Characters/YiXuan/ObjFallback/Mesh/YiXuan_YuansySmall.obj",
+        "bytes": 248115,
+        "ok": true,
+        "error": null,
+        "vertices": 1552,
+        "faces": 2208,
+        "role": "character_mesh_obj_fallback",
+        "in_manifest": true
+      },
+      {
+        "rel": "Exports/Characters/Yuzuha/ObjFallback/Mesh/Yuzuha_Body_1.obj",
+        "bytes": 903539,
+        "ok": true,
+        "error": null,
+        "vertices": 5976,
+        "faces": 6770,
+        "role": "character_mesh_obj_fallback",
+        "in_manifest": true
+      },
+      {
+        "rel": "Exports/Characters/Yuzuha/ObjFallback/Mesh/Yuzuha_Body_2.obj",
+        "bytes": 1033054,
+        "ok": true,
+        "error": null,
+        "vertices": 6399,
+        "faces": 8669,
+        "role": "character_mesh_obj_fallback",
+        "in_manifest": true
+      },
+      {
+        "rel": "Exports/Characters/Yuzuha/ObjFallback/Mesh/Yuzuha_Component_01.obj",
+        "bytes": 91050,
+        "ok": true,
+        "error": null,
+        "vertices": 676,
+        "faces": 672,
+        "role": "character_mesh_obj_fallback",
+        "in_manifest": true
+      },
+      {
+        "rel": "Exports/Characters/Yuzuha/ObjFallback/Mesh/Yuzuha_Face.obj",
+        "bytes": 407714,
+        "ok": true,
+        "error": null,
+        "vertices": 2601,
+        "faces": 3524,
+        "role": "character_mesh_obj_fallback",
+        "in_manifest": true
+      },
+      {
+        "rel": "Exports/Characters/Yuzuha/ObjFallback/Mesh/Yuzuha_HairShadow.obj",
+        "bytes": 103322,
+        "ok": true,
+        "error": null,
+        "vertices": 701,
+        "faces": 1368,
+        "role": "character_mesh_obj_fallback",
+        "in_manifest": true
+      },
+      {
+        "rel": "Exports/Characters/Yuzuha/ObjFallback/Mesh/Yuzuha_Hair_01.obj",
+        "bytes": 945456,
+        "ok": true,
+        "error": null,
+        "vertices": 6170,
+        "faces": 7322,
+        "role": "character_mesh_obj_fallback",
+        "in_manifest": true
+      },
+      {
+        "rel": "Exports/Characters/Yuzuha/ObjFallback/Mesh/Yuzuha_Kuriaki_2.obj",
+        "bytes": 666425,
+        "ok": true,
+        "error": null,
+        "vertices": 4328,
+        "faces": 5378,
+        "role": "character_mesh_obj_fallback",
+        "in_manifest": true
+      },
+      {
+        "rel": "Exports/Characters/Yuzuha/ObjFallback/Mesh/Yuzuha_Weapon.obj",
+        "bytes": 575784,
+        "ok": true,
+        "error": null,
+        "vertices": 4244,
+        "faces": 3669,
+        "role": "character_mesh_obj_fallback",
+        "in_manifest": true
+      }
+    ]
+  },
+  "previews_review": {
+    "files": [
+      {
+        "bytes": 1441277,
+        "ok": true,
+        "width": 1660,
+        "height": 1030,
+        "bit_depth": 8,
+        "color_type": 2,
+        "mode": "RGB",
+        "interlace": 0,
+        "chunks": [
+          "IEND"
+        ],
+        "decoded_bytes": 5130430,
+        "error": null,
+        "rel": "previews/Character_Albedo_Sheet.png",
+        "role": "character_preview_sheet",
+        "is_ui": false,
+        "visual_note": "浏览确认：8 位角色主贴图拼图（标题“绝区零 3.4.0 · 角色资源包”），属角色材质预览，不是任何游戏 UI 界面素材。"
+      }
+    ],
+    "ui_candidates_found": 0,
+    "note": "previews/Character_Albedo_Sheet.png 为角色贴图预览拼图，已目视确认非 UI，不纳入 UI 素材交付。"
+  },
+  "delivered_ui_assets": {
+    "count": 0,
+    "files": [],
+    "note": "素材包内不存在已导出的 UI 文件，本次不伪造、不复制角色材质冒充 UI；assets/ 目录仅放占位说明。"
+  },
+  "catalog_scan_summary": {
+    "catalog_sha256": "475e7ff89f59456346bf421c77be571d2ae628cf4f98c45b5eec07d0b73e6e04",
+    "catalog_entries_scanned": 663924,
+    "catalog_unique_name_type_pairs": 434025,
+    "candidate_unique_items": 4782,
+    "candidate_raw_entries_covered": 14854,
+    "by_group": {
+      "street_hud": 579,
+      "esc_main_menu": 123,
+      "activity_overview_detail": 3470,
+      "shared_components": 610
+    },
+    "by_confidence": {
+      "high": 893,
+      "to_confirm": 3889
+    },
+    "by_group_and_confidence": {
+      "street_hud": {
+        "high": 141,
+        "to_confirm": 438
+      },
+      "esc_main_menu": {
+        "high": 15,
+        "to_confirm": 108
+      },
+      "activity_overview_detail": {
+        "high": 385,
+        "to_confirm": 3085
+      },
+      "shared_components": {
+        "high": 352,
+        "to_confirm": 258
+      }
+    },
+    "excluded_rules": {
+      "EX-3D-MESH": {
+        "raw_entries": 7645,
+        "unique_name_type": 6438
+      },
+      "EX-3D-WORLD": {
+        "raw_entries": 5237,
+        "unique_name_type": 4489
+      },
+      "EX-OUT-OF-SCOPE": {
+        "raw_entries": 5230,
+        "unique_name_type": 3417
+      },
+      "EX-TV-EVENT": {
+        "raw_entries": 1920,
+        "unique_name_type": 1822
+      },
+      "EX-3D-SCENE-ANIM": {
+        "raw_entries": 1829,
+        "unique_name_type": 258
+      },
+      "EX-GAMEPLAY-DATA": {
+        "raw_entries": 1158,
+        "unique_name_type": 1050
+      },
+      "EX-COMBAT-HUD": {
+        "raw_entries": 412,
+        "unique_name_type": 344
+      },
+      "EX-CHARACTER-ANIM": {
+        "raw_entries": 379,
+        "unique_name_type": 358
+      },
+      "EX-TUTORIAL": {
+        "raw_entries": 164,
+        "unique_name_type": 164
+      },
+      "EX-3D-MATERIAL": {
+        "raw_entries": 141,
+        "unique_name_type": 126
+      },
+      "EX-CALLINGCARD": {
+        "raw_entries": 128,
+        "unique_name_type": 124
+      },
+      "EX-OTHER-MENU": {
+        "raw_entries": 118,
+        "unique_name_type": 80
+      },
+      "EX-POSTER-PROP": {
+        "raw_entries": 88,
+        "unique_name_type": 81
+      },
+      "EX-BATTLEPASS": {
+        "raw_entries": 21,
+        "unique_name_type": 20
+      },
+      "EX-PHOTO-LUT": {
+        "raw_entries": 12,
+        "unique_name_type": 12
+      }
+    }
+  }
+}

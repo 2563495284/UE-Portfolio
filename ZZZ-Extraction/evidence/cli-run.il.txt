@@ -1,0 +1,575 @@
+﻿METHOD System.Void AnimeStudio.CLI.Program::Run(AnimeStudio.CLI.Options) RVA=403C IL=574
+  IL_0000: newobj       System.Void AnimeStudio.CLI.Program/<>c__DisplayClass1_0::.ctor()
+  IL_0005: stloc.0      
+  IL_0006: ldloc.0      
+  IL_0007: ldarg.0      
+  IL_0008: stfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_000D: ldloc.0      
+  IL_000E: ldloc.0      
+  IL_000F: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_0014: callvirt     System.String AnimeStudio.CLI.Options::get_GameName()
+  IL_0019: call         AnimeStudio.Game AnimeStudio.GameManager::GetGame(System.String)
+  IL_001E: stfld        AnimeStudio.Game AnimeStudio.CLI.Program/<>c__DisplayClass1_0::game
+  IL_0023: ldstr        "./Maps/Z3-AssetIndex-Eleiyas.json"
+  IL_0028: call         System.Boolean System.IO.File::Exists(System.String)
+  IL_002D: brtrue.s     IL_0036
+  IL_002F: newobj       System.Void System.Collections.Generic.Dictionary`2<System.UInt64,System.String>::.ctor()
+  IL_0034: br.s         IL_0045
+  IL_0036: ldstr        "./Maps/Z3-AssetIndex-Eleiyas.json"
+  IL_003B: call         System.String System.IO.File::ReadAllText(System.String)
+  IL_0040: call         !!0 Newtonsoft.Json.JsonConvert::DeserializeObject<System.Collections.Generic.Dictionary`2<System.UInt64,System.String>>(System.String)
+  IL_0045: dup          
+  IL_0046: call         System.Void AnimeStudio.CLI.Studio::set_Paths(System.Collections.Generic.Dictionary`2<System.UInt64,System.String>)
+  IL_004B: call         System.Void AnimeStudio.AssetsHelper::set_Paths(System.Collections.Generic.Dictionary`2<System.UInt64,System.String>)
+  IL_0050: ldloc.0      
+  IL_0051: ldfld        AnimeStudio.Game AnimeStudio.CLI.Program/<>c__DisplayClass1_0::game
+  IL_0056: ldnull       
+  IL_0057: call         System.Boolean AnimeStudio.Game::op_Equality(AnimeStudio.Game,AnimeStudio.Game)
+  IL_005C: brfalse.s    IL_0077
+  IL_005E: ldstr        "Invalid Game !!"
+  IL_0063: call         System.Void System.Console::WriteLine(System.String)
+  IL_0068: call         System.String AnimeStudio.GameManager::SupportedGames()
+  IL_006D: call         System.Void System.Console::WriteLine(System.String)
+  IL_0072: leave        IL_07C1
+  IL_0077: ldloc.0      
+  IL_0078: ldfld        AnimeStudio.Game AnimeStudio.CLI.Program/<>c__DisplayClass1_0::game
+  IL_007D: isinst       AnimeStudio.UnityCNGame
+  IL_0082: stloc.1      
+  IL_0083: ldloc.1      
+  IL_0084: brfalse.s    IL_00BC
+  IL_0086: ldloc.1      
+  IL_0087: callvirt     AnimeStudio.UnityCN/Entry AnimeStudio.UnityCNGame::get_Key()
+  IL_008C: call         System.Boolean AnimeStudio.UnityCN::SetKey(AnimeStudio.UnityCN/Entry)
+  IL_0091: pop          
+  IL_0092: ldstr        "[UnityCN] Selected Key is "
+  IL_0097: ldloc.1      
+  IL_0098: callvirt     AnimeStudio.UnityCN/Entry AnimeStudio.UnityCNGame::get_Key()
+  IL_009D: callvirt     System.String AnimeStudio.UnityCN/Entry::get_Name()
+  IL_00A2: ldstr        " - "
+  IL_00A7: ldloc.1      
+  IL_00A8: callvirt     AnimeStudio.UnityCN/Entry AnimeStudio.UnityCNGame::get_Key()
+  IL_00AD: callvirt     System.String AnimeStudio.UnityCN/Entry::get_Key()
+  IL_00B2: call         System.String System.String::Concat(System.String,System.String,System.String,System.String)
+  IL_00B7: call         System.Void AnimeStudio.Logger::Info(System.String)
+  IL_00BC: ldloc.0      
+  IL_00BD: ldfld        AnimeStudio.Game AnimeStudio.CLI.Program/<>c__DisplayClass1_0::game
+  IL_00C2: stsfld       AnimeStudio.Game AnimeStudio.CLI.Studio::Game
+  IL_00C7: newobj       System.Void AnimeStudio.ConsoleLogger::.ctor()
+  IL_00CC: stsfld       AnimeStudio.ILogger AnimeStudio.Logger::Default
+  IL_00D1: ldloc.0      
+  IL_00D2: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_00D7: callvirt     AnimeStudio.LoggerEvent[] AnimeStudio.CLI.Options::get_LoggerFlags()
+  IL_00DC: ldsfld       System.Func`3<AnimeStudio.LoggerEvent,AnimeStudio.LoggerEvent,AnimeStudio.LoggerEvent> AnimeStudio.CLI.Program/<>c::<>9__1_0
+  IL_00E1: dup          
+  IL_00E2: brtrue.s     IL_00FB
+  IL_00E4: pop          
+  IL_00E5: ldsfld       AnimeStudio.CLI.Program/<>c AnimeStudio.CLI.Program/<>c::<>9
+  IL_00EA: ldftn        AnimeStudio.LoggerEvent AnimeStudio.CLI.Program/<>c::<Run>b__1_0(AnimeStudio.LoggerEvent,AnimeStudio.LoggerEvent)
+  IL_00F0: newobj       System.Void System.Func`3<AnimeStudio.LoggerEvent,AnimeStudio.LoggerEvent,AnimeStudio.LoggerEvent>::.ctor(System.Object,System.IntPtr)
+  IL_00F5: dup          
+  IL_00F6: stsfld       System.Func`3<AnimeStudio.LoggerEvent,AnimeStudio.LoggerEvent,AnimeStudio.LoggerEvent> AnimeStudio.CLI.Program/<>c::<>9__1_0
+  IL_00FB: call         !!0 System.Linq.Enumerable::Aggregate<AnimeStudio.LoggerEvent>(System.Collections.Generic.IEnumerable`1<!!0>,System.Func`3<!!0,!!0,!!0>)
+  IL_0100: call         System.Void AnimeStudio.Logger::set_Flags(AnimeStudio.LoggerEvent)
+  IL_0105: call         AnimeStudio.CLI.Properties.Settings AnimeStudio.CLI.Properties.Settings::get_Default()
+  IL_010A: callvirt     System.Boolean AnimeStudio.CLI.Properties.Settings::get_enableFileLogging()
+  IL_010F: call         System.Void AnimeStudio.Logger::set_FileLogging(System.Boolean)
+  IL_0114: call         AnimeStudio.CLI.Properties.Settings AnimeStudio.CLI.Properties.Settings::get_Default()
+  IL_0119: callvirt     System.Boolean AnimeStudio.CLI.Properties.Settings::get_minimalAssetMap()
+  IL_011E: stsfld       System.Boolean AnimeStudio.AssetsHelper::Minimal
+  IL_0123: ldloc.0      
+  IL_0124: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_0129: callvirt     System.String AnimeStudio.CLI.Options::get_UnityVersion()
+  IL_012E: call         System.Void AnimeStudio.AssetsHelper::SetUnityVersion(System.String)
+  IL_0133: call         AnimeStudio.CLI.Properties.Settings AnimeStudio.CLI.Properties.Settings::get_Default()
+  IL_0138: callvirt     System.String AnimeStudio.CLI.Properties.Settings::get_types()
+  IL_013D: call         !!0 Newtonsoft.Json.JsonConvert::DeserializeObject<System.Collections.Generic.Dictionary`2<AnimeStudio.ClassIDType,System.ValueTuple`2<System.Boolean,System.Boolean>>>(System.String)
+  IL_0142: call         System.Void AnimeStudio.TypeFlags::SetTypes(System.Collections.Generic.Dictionary`2<AnimeStudio.ClassIDType,System.ValueTuple`2<System.Boolean,System.Boolean>>)
+  IL_0147: ldloc.0      
+  IL_0148: call         !!0[] System.Array::Empty<AnimeStudio.ClassIDType>()
+  IL_014D: stfld        AnimeStudio.ClassIDType[] AnimeStudio.CLI.Program/<>c__DisplayClass1_0::classTypeFilter
+  IL_0152: ldloc.0      
+  IL_0153: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_0158: callvirt     System.String[] AnimeStudio.CLI.Options::get_TypeFilter()
+  IL_015D: call         System.Boolean AnimeStudio.ByteArrayExtensions::IsNullOrEmpty<System.String>(!!0[])
+  IL_0162: brtrue       IL_02D9
+  IL_0167: ldc.i4.0     
+  IL_0168: stloc.2      
+  IL_0169: ldc.i4.0     
+  IL_016A: stloc.3      
+  IL_016B: newobj       System.Void System.Collections.Generic.List`1<AnimeStudio.ClassIDType>::.ctor()
+  IL_0170: stloc.s      V_4
+  IL_0172: ldc.i4.0     
+  IL_0173: stloc.s      V_5
+  IL_0175: br           IL_0265
+  IL_017A: ldloc.0      
+  IL_017B: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_0180: callvirt     System.String[] AnimeStudio.CLI.Options::get_TypeFilter()
+  IL_0185: ldloc.s      V_5
+  IL_0187: ldelem.ref   
+  IL_0188: stloc.s      V_6
+  IL_018A: ldc.i4.m1    
+  IL_018B: stloc.s      V_7
+  IL_018D: ldc.i4.3     
+  IL_018E: stloc.s      V_8
+  IL_0190: ldloc.s      V_6
+  IL_0192: ldc.i4.s     58
+  IL_0194: callvirt     System.Boolean System.String::Contains(System.Char)
+  IL_0199: brfalse.s    IL_01C8
+  IL_019B: ldloc.s      V_6
+  IL_019D: ldc.i4.s     58
+  IL_019F: ldc.i4.0     
+  IL_01A0: callvirt     System.String[] System.String::Split(System.Char,System.StringSplitOptions)
+  IL_01A5: stloc.s      V_9
+  IL_01A7: ldtoken      AnimeStudio.TypeFlag
+  IL_01AC: call         System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+  IL_01B1: ldloc.s      V_9
+  IL_01B3: ldc.i4.1     
+  IL_01B4: ldelem.ref   
+  IL_01B5: ldc.i4.1     
+  IL_01B6: call         System.Object System.Enum::Parse(System.Type,System.String,System.Boolean)
+  IL_01BB: unbox.any    AnimeStudio.TypeFlag
+  IL_01C0: stloc.s      V_8
+  IL_01C2: ldloc.s      V_9
+  IL_01C4: ldc.i4.0     
+  IL_01C5: ldelem.ref   
+  IL_01C6: stloc.s      V_6
+  IL_01C8: ldtoken      AnimeStudio.ClassIDType
+  IL_01CD: call         System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+  IL_01D2: ldloc.s      V_6
+  IL_01D4: ldc.i4.1     
+  IL_01D5: call         System.Object System.Enum::Parse(System.Type,System.String,System.Boolean)
+  IL_01DA: unbox.any    AnimeStudio.ClassIDType
+  IL_01DF: stloc.s      V_7
+  IL_01E1: ldloc.s      V_7
+  IL_01E3: ldc.i4.s     28
+  IL_01E5: bne.un.s     IL_01FC
+  IL_01E7: ldloc.s      V_8
+  IL_01E9: box          AnimeStudio.TypeFlag
+  IL_01EE: ldc.i4.2     
+  IL_01EF: box          AnimeStudio.TypeFlag
+  IL_01F4: call         System.Boolean System.Enum::HasFlag(System.Enum)
+  IL_01F9: stloc.2      
+  IL_01FA: br.s         IL_0215
+  IL_01FC: ldloc.s      V_7
+  IL_01FE: ldc.i4.s     21
+  IL_0200: bne.un.s     IL_0215
+  IL_0202: ldloc.s      V_8
+  IL_0204: box          AnimeStudio.TypeFlag
+  IL_0209: ldc.i4.2     
+  IL_020A: box          AnimeStudio.TypeFlag
+  IL_020F: call         System.Boolean System.Enum::HasFlag(System.Enum)
+  IL_0214: stloc.3      
+  IL_0215: ldloc.s      V_7
+  IL_0217: ldloc.s      V_8
+  IL_0219: box          AnimeStudio.TypeFlag
+  IL_021E: ldc.i4.1     
+  IL_021F: box          AnimeStudio.TypeFlag
+  IL_0224: call         System.Boolean System.Enum::HasFlag(System.Enum)
+  IL_0229: ldloc.s      V_8
+  IL_022B: box          AnimeStudio.TypeFlag
+  IL_0230: ldc.i4.2     
+  IL_0231: box          AnimeStudio.TypeFlag
+  IL_0236: call         System.Boolean System.Enum::HasFlag(System.Enum)
+  IL_023B: call         System.Void AnimeStudio.TypeFlags::SetType(AnimeStudio.ClassIDType,System.Boolean,System.Boolean)
+  IL_0240: ldloc.s      V_4
+  IL_0242: ldloc.s      V_7
+  IL_0244: callvirt     System.Void System.Collections.Generic.List`1<AnimeStudio.ClassIDType>::Add(!0)
+  IL_0249: leave.s      IL_025F
+  IL_024B: pop          
+  IL_024C: ldloc.s      V_6
+  IL_024E: ldstr        " has invalid format, skipping..."
+  IL_0253: call         System.String System.String::Concat(System.String,System.String)
+  IL_0258: call         System.Void AnimeStudio.Logger::Error(System.String)
+  IL_025D: leave.s      IL_025F
+  IL_025F: ldloc.s      V_5
+  IL_0261: ldc.i4.1     
+  IL_0262: add          
+  IL_0263: stloc.s      V_5
+  IL_0265: ldloc.s      V_5
+  IL_0267: ldloc.0      
+  IL_0268: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_026D: callvirt     System.String[] AnimeStudio.CLI.Options::get_TypeFilter()
+  IL_0272: ldlen        
+  IL_0273: conv.i4      
+  IL_0274: blt          IL_017A
+  IL_0279: ldloc.0      
+  IL_027A: ldloc.s      V_4
+  IL_027C: callvirt     !0[] System.Collections.Generic.List`1<AnimeStudio.ClassIDType>::ToArray()
+  IL_0281: stfld        AnimeStudio.ClassIDType[] AnimeStudio.CLI.Program/<>c__DisplayClass1_0::classTypeFilter
+  IL_0286: ldc.i4.1     
+  IL_0287: call         System.Boolean AnimeStudio.TypeFlags::CanExport(AnimeStudio.ClassIDType)
+  IL_028C: brtrue.s     IL_0297
+  IL_028E: ldc.i4.s     95
+  IL_0290: call         System.Boolean AnimeStudio.TypeFlags::CanExport(AnimeStudio.ClassIDType)
+  IL_0295: brfalse.s    IL_02D9
+  IL_0297: ldc.i4.s     28
+  IL_0299: ldc.i4.1     
+  IL_029A: ldloc.2      
+  IL_029B: call         System.Void AnimeStudio.TypeFlags::SetType(AnimeStudio.ClassIDType,System.Boolean,System.Boolean)
+  IL_02A0: call         AnimeStudio.CLI.Properties.Settings AnimeStudio.CLI.Properties.Settings::get_Default()
+  IL_02A5: callvirt     System.Boolean AnimeStudio.CLI.Properties.Settings::get_exportMaterials()
+  IL_02AA: brfalse.s    IL_02B5
+  IL_02AC: ldc.i4.s     21
+  IL_02AE: ldc.i4.1     
+  IL_02AF: ldloc.3      
+  IL_02B0: call         System.Void AnimeStudio.TypeFlags::SetType(AnimeStudio.ClassIDType,System.Boolean,System.Boolean)
+  IL_02B5: ldc.i4.1     
+  IL_02B6: call         System.Boolean AnimeStudio.TypeFlags::CanExport(AnimeStudio.ClassIDType)
+  IL_02BB: brfalse.s    IL_02C8
+  IL_02BD: ldc.i4.s     95
+  IL_02BF: ldc.i4.1     
+  IL_02C0: ldc.i4.0     
+  IL_02C1: call         System.Void AnimeStudio.TypeFlags::SetType(AnimeStudio.ClassIDType,System.Boolean,System.Boolean)
+  IL_02C6: br.s         IL_02D9
+  IL_02C8: ldc.i4.s     95
+  IL_02CA: call         System.Boolean AnimeStudio.TypeFlags::CanExport(AnimeStudio.ClassIDType)
+  IL_02CF: brfalse.s    IL_02D9
+  IL_02D1: ldc.i4.1     
+  IL_02D2: ldc.i4.1     
+  IL_02D3: ldc.i4.0     
+  IL_02D4: call         System.Void AnimeStudio.TypeFlags::SetType(AnimeStudio.ClassIDType,System.Boolean,System.Boolean)
+  IL_02D9: ldloc.0      
+  IL_02DA: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_02DF: callvirt     AnimeStudio.AssetGroupOption AnimeStudio.CLI.Options::get_GroupAssetsType()
+  IL_02E4: ldc.i4.1     
+  IL_02E5: bne.un.s     IL_02F3
+  IL_02E7: ldc.i4       142
+  IL_02EC: ldc.i4.1     
+  IL_02ED: ldc.i4.0     
+  IL_02EE: call         System.Void AnimeStudio.TypeFlags::SetType(AnimeStudio.ClassIDType,System.Boolean,System.Boolean)
+  IL_02F3: ldsfld       AnimeStudio.AssetsManager AnimeStudio.CLI.Studio::assetsManager
+  IL_02F8: ldloc.0      
+  IL_02F9: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_02FE: callvirt     System.Boolean AnimeStudio.CLI.Options::get_Silent()
+  IL_0303: stfld        System.Boolean AnimeStudio.AssetsManager::Silent
+  IL_0308: ldsfld       AnimeStudio.AssetsManager AnimeStudio.CLI.Studio::assetsManager
+  IL_030D: ldloc.0      
+  IL_030E: ldfld        AnimeStudio.Game AnimeStudio.CLI.Program/<>c__DisplayClass1_0::game
+  IL_0313: stfld        AnimeStudio.Game AnimeStudio.AssetsManager::Game
+  IL_0318: ldsfld       AnimeStudio.AssetsManager AnimeStudio.CLI.Studio::assetsManager
+  IL_031D: ldloc.0      
+  IL_031E: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_0323: callvirt     System.String AnimeStudio.CLI.Options::get_UnityVersion()
+  IL_0328: stfld        System.String AnimeStudio.AssetsManager::SpecifyUnityVersion
+  IL_032D: ldloc.0      
+  IL_032E: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_0333: callvirt     System.IO.DirectoryInfo AnimeStudio.CLI.Options::get_Output()
+  IL_0338: callvirt     System.Void System.IO.DirectoryInfo::Create()
+  IL_033D: ldloc.0      
+  IL_033E: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_0343: callvirt     System.Byte AnimeStudio.CLI.Options::get_Key()
+  IL_0348: brfalse.s    IL_0360
+  IL_034A: ldc.i4.1     
+  IL_034B: stsfld       System.Boolean AnimeStudio.MiHoYoBinData::Encrypted
+  IL_0350: ldloc.0      
+  IL_0351: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_0356: callvirt     System.Byte AnimeStudio.CLI.Options::get_Key()
+  IL_035B: stsfld       System.Byte AnimeStudio.MiHoYoBinData::Key
+  IL_0360: ldloc.0      
+  IL_0361: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_0366: callvirt     System.IO.FileInfo AnimeStudio.CLI.Options::get_AIFile()
+  IL_036B: brfalse.s    IL_0394
+  IL_036D: ldloc.0      
+  IL_036E: ldfld        AnimeStudio.Game AnimeStudio.CLI.Program/<>c__DisplayClass1_0::game
+  IL_0373: callvirt     AnimeStudio.GameType AnimeStudio.Game::get_Type()
+  IL_0378: call         System.Boolean AnimeStudio.GameTypes::IsGISubGroup(AnimeStudio.GameType)
+  IL_037D: brfalse.s    IL_0394
+  IL_037F: ldloc.0      
+  IL_0380: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_0385: callvirt     System.IO.FileInfo AnimeStudio.CLI.Options::get_AIFile()
+  IL_038A: callvirt     System.String System.IO.FileSystemInfo::get_FullName()
+  IL_038F: call         System.Void AnimeStudio.ResourceIndex::FromFile(System.String)
+  IL_0394: ldloc.0      
+  IL_0395: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_039A: callvirt     System.IO.DirectoryInfo AnimeStudio.CLI.Options::get_DummyDllFolder()
+  IL_039F: brfalse.s    IL_03BB
+  IL_03A1: ldsfld       AnimeStudio.AssemblyLoader AnimeStudio.CLI.Studio::assemblyLoader
+  IL_03A6: ldloc.0      
+  IL_03A7: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_03AC: callvirt     System.IO.DirectoryInfo AnimeStudio.CLI.Options::get_DummyDllFolder()
+  IL_03B1: callvirt     System.String System.IO.FileSystemInfo::get_FullName()
+  IL_03B6: callvirt     System.Void AnimeStudio.AssemblyLoader::Load(System.String)
+  IL_03BB: ldstr        "Scanning for files..."
+  IL_03C0: call         System.Void AnimeStudio.Logger::Info(System.String)
+  IL_03C5: ldloc.0      
+  IL_03C6: ldloc.0      
+  IL_03C7: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_03CC: callvirt     System.IO.FileInfo AnimeStudio.CLI.Options::get_Input()
+  IL_03D1: callvirt     System.IO.FileAttributes System.IO.FileSystemInfo::get_Attributes()
+  IL_03D6: box          System.IO.FileAttributes
+  IL_03DB: ldc.i4.s     16
+  IL_03DD: box          System.IO.FileAttributes
+  IL_03E2: call         System.Boolean System.Enum::HasFlag(System.Enum)
+  IL_03E7: brtrue.s     IL_0404
+  IL_03E9: ldc.i4.1     
+  IL_03EA: newarr       System.String
+  IL_03EF: dup          
+  IL_03F0: ldc.i4.0     
+  IL_03F1: ldloc.0      
+  IL_03F2: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_03F7: callvirt     System.IO.FileInfo AnimeStudio.CLI.Options::get_Input()
+  IL_03FC: callvirt     System.String System.IO.FileSystemInfo::get_FullName()
+  IL_0401: stelem.ref   
+  IL_0402: br.s         IL_0448
+  IL_0404: ldloc.0      
+  IL_0405: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_040A: callvirt     System.IO.FileInfo AnimeStudio.CLI.Options::get_Input()
+  IL_040F: callvirt     System.String System.IO.FileSystemInfo::get_FullName()
+  IL_0414: ldstr        "*.*"
+  IL_0419: ldc.i4.1     
+  IL_041A: call         System.String[] System.IO.Directory::GetFiles(System.String,System.String,System.IO.SearchOption)
+  IL_041F: ldsfld       System.Func`2<System.String,System.Int32> AnimeStudio.CLI.Program/<>c::<>9__1_1
+  IL_0424: dup          
+  IL_0425: brtrue.s     IL_043E
+  IL_0427: pop          
+  IL_0428: ldsfld       AnimeStudio.CLI.Program/<>c AnimeStudio.CLI.Program/<>c::<>9
+  IL_042D: ldftn        System.Int32 AnimeStudio.CLI.Program/<>c::<Run>b__1_1(System.String)
+  IL_0433: newobj       System.Void System.Func`2<System.String,System.Int32>::.ctor(System.Object,System.IntPtr)
+  IL_0438: dup          
+  IL_0439: stsfld       System.Func`2<System.String,System.Int32> AnimeStudio.CLI.Program/<>c::<>9__1_1
+  IL_043E: call         System.Linq.IOrderedEnumerable`1<!!0> System.Linq.Enumerable::OrderBy<System.String,System.Int32>(System.Collections.Generic.IEnumerable`1<!!0>,System.Func`2<!!0,!!1>)
+  IL_0443: call         !!0[] System.Linq.Enumerable::ToArray<System.String>(System.Collections.Generic.IEnumerable`1<!!0>)
+  IL_0448: stfld        System.String[] AnimeStudio.CLI.Program/<>c__DisplayClass1_0::files
+  IL_044D: ldc.i4.s     12
+  IL_044F: ldc.i4.1     
+  IL_0450: newobj       System.Void System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::.ctor(System.Int32,System.Int32)
+  IL_0455: stloc.s      V_10
+  IL_0457: ldloca.s     V_10
+  IL_0459: ldstr        "Found "
+  IL_045E: call         System.Void System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendLiteral(System.String)
+  IL_0463: ldloca.s     V_10
+  IL_0465: ldloc.0      
+  IL_0466: ldfld        System.String[] AnimeStudio.CLI.Program/<>c__DisplayClass1_0::files
+  IL_046B: ldlen        
+  IL_046C: conv.i4      
+  IL_046D: call         System.Void System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendFormatted<System.Int32>(!!0)
+  IL_0472: ldloca.s     V_10
+  IL_0474: ldstr        " files"
+  IL_0479: call         System.Void System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::AppendLiteral(System.String)
+  IL_047E: ldloca.s     V_10
+  IL_0480: call         System.String System.Runtime.CompilerServices.DefaultInterpolatedStringHandler::ToStringAndClear()
+  IL_0485: call         System.Void AnimeStudio.Logger::Info(System.String)
+  IL_048A: ldloc.0      
+  IL_048B: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_0490: callvirt     AnimeStudio.CLI.MapOpType AnimeStudio.CLI.Options::get_MapOp()
+  IL_0495: box          AnimeStudio.CLI.MapOpType
+  IL_049A: ldc.i4.2     
+  IL_049B: box          AnimeStudio.CLI.MapOpType
+  IL_04A0: call         System.Boolean System.Enum::HasFlag(System.Enum)
+  IL_04A5: brfalse.s    IL_050E
+  IL_04A7: ldloc.0      
+  IL_04A8: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_04AD: callvirt     AnimeStudio.CLI.MapOpType AnimeStudio.CLI.Options::get_MapOp()
+  IL_04B2: box          AnimeStudio.CLI.MapOpType
+  IL_04B7: ldc.i4.1     
+  IL_04B8: box          AnimeStudio.CLI.MapOpType
+  IL_04BD: call         System.Boolean System.Enum::HasFlag(System.Enum)
+  IL_04C2: brfalse.s    IL_04F2
+  IL_04C4: ldloc.0      
+  IL_04C5: ldfld        System.String[] AnimeStudio.CLI.Program/<>c__DisplayClass1_0::files
+  IL_04CA: ldloc.0      
+  IL_04CB: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_04D0: callvirt     System.String AnimeStudio.CLI.Options::get_MapName()
+  IL_04D5: ldloc.0      
+  IL_04D6: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_04DB: callvirt     System.IO.FileInfo AnimeStudio.CLI.Options::get_Input()
+  IL_04E0: callvirt     System.String System.IO.FileSystemInfo::get_FullName()
+  IL_04E5: ldloc.0      
+  IL_04E6: ldfld        AnimeStudio.Game AnimeStudio.CLI.Program/<>c__DisplayClass1_0::game
+  IL_04EB: call         System.Void AnimeStudio.AssetsHelper::BuildCABMap(System.String[],System.String,System.String,AnimeStudio.Game)
+  IL_04F0: br.s         IL_050E
+  IL_04F2: ldloc.0      
+  IL_04F3: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_04F8: callvirt     System.String AnimeStudio.CLI.Options::get_MapName()
+  IL_04FD: call         System.Boolean AnimeStudio.AssetsHelper::LoadCABMapInternal(System.String)
+  IL_0502: pop          
+  IL_0503: ldsfld       AnimeStudio.AssetsManager AnimeStudio.CLI.Studio::assetsManager
+  IL_0508: ldc.i4.1     
+  IL_0509: stfld        System.Boolean AnimeStudio.AssetsManager::ResolveDependencies
+  IL_050E: ldloc.0      
+  IL_050F: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_0514: callvirt     AnimeStudio.CLI.MapOpType AnimeStudio.CLI.Options::get_MapOp()
+  IL_0519: box          AnimeStudio.CLI.MapOpType
+  IL_051E: ldc.i4.4     
+  IL_051F: box          AnimeStudio.CLI.MapOpType
+  IL_0524: call         System.Boolean System.Enum::HasFlag(System.Enum)
+  IL_0529: brfalse.s    IL_059D
+  IL_052B: ldloc.0      
+  IL_052C: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_0531: callvirt     AnimeStudio.CLI.MapOpType AnimeStudio.CLI.Options::get_MapOp()
+  IL_0536: box          AnimeStudio.CLI.MapOpType
+  IL_053B: ldc.i4.1     
+  IL_053C: box          AnimeStudio.CLI.MapOpType
+  IL_0541: call         System.Boolean System.Enum::HasFlag(System.Enum)
+  IL_0546: brfalse.s    IL_0587
+  IL_0548: ldloc.0      
+  IL_0549: ldloc.0      
+  IL_054A: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_054F: callvirt     System.String AnimeStudio.CLI.Options::get_MapName()
+  IL_0554: ldloc.0      
+  IL_0555: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_055A: callvirt     AnimeStudio.ExportListType AnimeStudio.CLI.Options::get_MapType()
+  IL_055F: ldloc.0      
+  IL_0560: ldfld        AnimeStudio.ClassIDType[] AnimeStudio.CLI.Program/<>c__DisplayClass1_0::classTypeFilter
+  IL_0565: ldloc.0      
+  IL_0566: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_056B: callvirt     System.Text.RegularExpressions.Regex[] AnimeStudio.CLI.Options::get_NameFilter()
+  IL_0570: ldloc.0      
+  IL_0571: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_0576: callvirt     System.Text.RegularExpressions.Regex[] AnimeStudio.CLI.Options::get_ContainerFilter()
+  IL_057B: call         System.String[] AnimeStudio.AssetsHelper::ParseAssetMap(System.String,AnimeStudio.ExportListType,AnimeStudio.ClassIDType[],System.Text.RegularExpressions.Regex[],System.Text.RegularExpressions.Regex[])
+  IL_0580: stfld        System.String[] AnimeStudio.CLI.Program/<>c__DisplayClass1_0::files
+  IL_0585: br.s         IL_059D
+  IL_0587: ldloc.0      
+  IL_0588: ldftn        System.Threading.Tasks.Task AnimeStudio.CLI.Program/<>c__DisplayClass1_0::<Run>b__2()
+  IL_058E: newobj       System.Void System.Func`1<System.Threading.Tasks.Task>::.ctor(System.Object,System.IntPtr)
+  IL_0593: call         System.Threading.Tasks.Task System.Threading.Tasks.Task::Run(System.Func`1<System.Threading.Tasks.Task>)
+  IL_0598: callvirt     System.Void System.Threading.Tasks.Task::Wait()
+  IL_059D: ldloc.0      
+  IL_059E: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_05A3: callvirt     AnimeStudio.CLI.MapOpType AnimeStudio.CLI.Options::get_MapOp()
+  IL_05A8: box          AnimeStudio.CLI.MapOpType
+  IL_05AD: ldc.i4.8     
+  IL_05AE: box          AnimeStudio.CLI.MapOpType
+  IL_05B3: call         System.Boolean System.Enum::HasFlag(System.Enum)
+  IL_05B8: brfalse.s    IL_05D0
+  IL_05BA: ldloc.0      
+  IL_05BB: ldftn        System.Threading.Tasks.Task AnimeStudio.CLI.Program/<>c__DisplayClass1_0::<Run>b__3()
+  IL_05C1: newobj       System.Void System.Func`1<System.Threading.Tasks.Task>::.ctor(System.Object,System.IntPtr)
+  IL_05C6: call         System.Threading.Tasks.Task System.Threading.Tasks.Task::Run(System.Func`1<System.Threading.Tasks.Task>)
+  IL_05CB: callvirt     System.Void System.Threading.Tasks.Task::Wait()
+  IL_05D0: ldloc.0      
+  IL_05D1: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_05D6: callvirt     AnimeStudio.CLI.MapOpType AnimeStudio.CLI.Options::get_MapOp()
+  IL_05DB: stloc.s      V_11
+  IL_05DD: ldloca.s     V_11
+  IL_05DF: ldc.i4.0     
+  IL_05E0: box          AnimeStudio.CLI.MapOpType
+  IL_05E5: constrained. AnimeStudio.CLI.MapOpType
+  IL_05EB: callvirt     System.Boolean System.Object::Equals(System.Object)
+  IL_05F0: brtrue.s     IL_0612
+  IL_05F2: ldloc.0      
+  IL_05F3: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_05F8: callvirt     AnimeStudio.CLI.MapOpType AnimeStudio.CLI.Options::get_MapOp()
+  IL_05FD: box          AnimeStudio.CLI.MapOpType
+  IL_0602: ldc.i4.1     
+  IL_0603: box          AnimeStudio.CLI.MapOpType
+  IL_0608: call         System.Boolean System.Enum::HasFlag(System.Enum)
+  IL_060D: brfalse      IL_0701
+  IL_0612: ldc.i4.0     
+  IL_0613: stloc.s      V_12
+  IL_0615: ldloc.0      
+  IL_0616: ldfld        System.String[] AnimeStudio.CLI.Program/<>c__DisplayClass1_0::files
+  IL_061B: ldc.i4.0     
+  IL_061C: ldelem.ref   
+  IL_061D: call         System.String System.IO.Path::GetFullPath(System.String)
+  IL_0622: call         System.String System.IO.Path::GetDirectoryName(System.String)
+  IL_0627: ldc.i4.0     
+  IL_0628: call         System.Void AnimeStudio.ImportHelper::MergeSplitAssets(System.String,System.Boolean)
+  IL_062D: ldloc.0      
+  IL_062E: ldfld        System.String[] AnimeStudio.CLI.Program/<>c__DisplayClass1_0::files
+  IL_0633: call         System.Collections.Generic.List`1<!!0> System.Linq.Enumerable::ToList<System.String>(System.Collections.Generic.IEnumerable`1<!!0>)
+  IL_0638: call         System.String[] AnimeStudio.ImportHelper::ProcessingSplitFiles(System.Collections.Generic.List`1<System.String>)
+  IL_063D: newobj       System.Void System.Collections.Generic.List`1<System.String>::.ctor(System.Collections.Generic.IEnumerable`1<!0>)
+  IL_0642: callvirt     System.Collections.Generic.List`1/Enumerator<!0> System.Collections.Generic.List`1<System.String>::GetEnumerator()
+  IL_0647: stloc.s      V_13
+  IL_0649: br           IL_06E5
+  IL_064E: ldloca.s     V_13
+  IL_0650: call         !0 System.Collections.Generic.List`1/Enumerator<System.String>::get_Current()
+  IL_0655: stloc.s      V_14
+  IL_0657: ldsfld       AnimeStudio.AssetsManager AnimeStudio.CLI.Studio::assetsManager
+  IL_065C: ldc.i4.1     
+  IL_065D: newarr       System.String
+  IL_0662: dup          
+  IL_0663: ldc.i4.0     
+  IL_0664: ldloc.s      V_14
+  IL_0666: stelem.ref   
+  IL_0667: callvirt     System.Void AnimeStudio.AssetsManager::LoadFiles(System.String[])
+  IL_066C: ldsfld       AnimeStudio.AssetsManager AnimeStudio.CLI.Studio::assetsManager
+  IL_0671: ldfld        System.Collections.Generic.List`1<AnimeStudio.SerializedFile> AnimeStudio.AssetsManager::assetsFileList
+  IL_0676: callvirt     System.Int32 System.Collections.Generic.List`1<AnimeStudio.SerializedFile>::get_Count()
+  IL_067B: ldc.i4.0     
+  IL_067C: ble.s        IL_06D1
+  IL_067E: ldloc.0      
+  IL_067F: ldfld        AnimeStudio.ClassIDType[] AnimeStudio.CLI.Program/<>c__DisplayClass1_0::classTypeFilter
+  IL_0684: ldloc.0      
+  IL_0685: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_068A: callvirt     System.Text.RegularExpressions.Regex[] AnimeStudio.CLI.Options::get_NameFilter()
+  IL_068F: ldloc.0      
+  IL_0690: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_0695: callvirt     System.Text.RegularExpressions.Regex[] AnimeStudio.CLI.Options::get_ContainerFilter()
+  IL_069A: ldloca.s     V_12
+  IL_069C: call         System.Void AnimeStudio.CLI.Studio::BuildAssetData(AnimeStudio.ClassIDType[],System.Text.RegularExpressions.Regex[],System.Text.RegularExpressions.Regex[],System.Int32&)
+  IL_06A1: ldloc.0      
+  IL_06A2: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_06A7: callvirt     System.IO.DirectoryInfo AnimeStudio.CLI.Options::get_Output()
+  IL_06AC: callvirt     System.String System.IO.FileSystemInfo::get_FullName()
+  IL_06B1: ldsfld       System.Collections.Generic.List`1<AnimeStudio.CLI.AssetItem> AnimeStudio.CLI.Studio::exportableAssets
+  IL_06B6: ldloc.0      
+  IL_06B7: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_06BC: callvirt     AnimeStudio.AssetGroupOption AnimeStudio.CLI.Options::get_GroupAssetsType()
+  IL_06C1: ldloc.0      
+  IL_06C2: ldfld        AnimeStudio.CLI.Options AnimeStudio.CLI.Program/<>c__DisplayClass1_0::o
+  IL_06C7: callvirt     AnimeStudio.ExportType AnimeStudio.CLI.Options::get_AssetExportType()
+  IL_06CC: call         System.Void AnimeStudio.CLI.Studio::ExportAssets(System.String,System.Collections.Generic.List`1<AnimeStudio.CLI.AssetItem>,AnimeStudio.AssetGroupOption,AnimeStudio.ExportType)
+  IL_06D1: ldsfld       System.Collections.Generic.List`1<AnimeStudio.CLI.AssetItem> AnimeStudio.CLI.Studio::exportableAssets
+  IL_06D6: callvirt     System.Void System.Collections.Generic.List`1<AnimeStudio.CLI.AssetItem>::Clear()
+  IL_06DB: ldsfld       AnimeStudio.AssetsManager AnimeStudio.CLI.Studio::assetsManager
+  IL_06E0: callvirt     System.Void AnimeStudio.AssetsManager::Clear()
+  IL_06E5: ldloca.s     V_13
+  IL_06E7: call         System.Boolean System.Collections.Generic.List`1/Enumerator<System.String>::MoveNext()
+  IL_06EC: brtrue       IL_064E
+  IL_06F1: leave.s      IL_0701
+  IL_06F3: ldloca.s     V_13
+  IL_06F5: constrained. System.Collections.Generic.List`1/Enumerator<System.String>
+  IL_06FB: callvirt     System.Void System.IDisposable::Dispose()
+  IL_0700: endfinally   
+  IL_0701: call         AnimeStudio.CLI.Properties.Settings AnimeStudio.CLI.Properties.Settings::get_Default()
+  IL_0706: callvirt     System.Boolean AnimeStudio.CLI.Properties.Settings::get_scrapeMonos()
+  IL_070B: brfalse      IL_07B8
+  IL_0710: ldstr        "./Maps/PathStrings_Sorted.txt"
+  IL_0715: call         System.Collections.Generic.List`1<System.String> AnimeStudio.CLI.Studio::get_PathStrings()
+  IL_071A: call         System.Collections.Generic.IEnumerable`1<!!0> System.Linq.Enumerable::Distinct<System.String>(System.Collections.Generic.IEnumerable`1<!!0>)
+  IL_071F: ldsfld       System.Func`2<System.String,System.String> AnimeStudio.CLI.Program/<>c::<>9__1_4
+  IL_0724: dup          
+  IL_0725: brtrue.s     IL_073E
+  IL_0727: pop          
+  IL_0728: ldsfld       AnimeStudio.CLI.Program/<>c AnimeStudio.CLI.Program/<>c::<>9
+  IL_072D: ldftn        System.String AnimeStudio.CLI.Program/<>c::<Run>b__1_4(System.String)
+  IL_0733: newobj       System.Void System.Func`2<System.String,System.String>::.ctor(System.Object,System.IntPtr)
+  IL_0738: dup          
+  IL_0739: stsfld       System.Func`2<System.String,System.String> AnimeStudio.CLI.Program/<>c::<>9__1_4
+  IL_073E: call         System.Linq.IOrderedEnumerable`1<!!0> System.Linq.Enumerable::OrderBy<System.String,System.String>(System.Collections.Generic.IEnumerable`1<!!0>,System.Func`2<!!0,!!1>)
+  IL_0743: call         System.Void System.IO.File::WriteAllLines(System.String,System.Collections.Generic.IEnumerable`1<System.String>)
+  IL_0748: ldstr        "./Maps/VOStrings_Sorted.txt"
+  IL_074D: call         System.Collections.Generic.List`1<System.String> AnimeStudio.CLI.Studio::get_VOStrings()
+  IL_0752: call         System.Collections.Generic.IEnumerable`1<!!0> System.Linq.Enumerable::Distinct<System.String>(System.Collections.Generic.IEnumerable`1<!!0>)
+  IL_0757: ldsfld       System.Func`2<System.String,System.String> AnimeStudio.CLI.Program/<>c::<>9__1_5
+  IL_075C: dup          
+  IL_075D: brtrue.s     IL_0776
+  IL_075F: pop          
+  IL_0760: ldsfld       AnimeStudio.CLI.Program/<>c AnimeStudio.CLI.Program/<>c::<>9
+  IL_0765: ldftn        System.String AnimeStudio.CLI.Program/<>c::<Run>b__1_5(System.String)
+  IL_076B: newobj       System.Void System.Func`2<System.String,System.String>::.ctor(System.Object,System.IntPtr)
+  IL_0770: dup          
+  IL_0771: stsfld       System.Func`2<System.String,System.String> AnimeStudio.CLI.Program/<>c::<>9__1_5
+  IL_0776: call         System.Linq.IOrderedEnumerable`1<!!0> System.Linq.Enumerable::OrderBy<System.String,System.String>(System.Collections.Generic.IEnumerable`1<!!0>,System.Func`2<!!0,!!1>)
+  IL_077B: call         System.Void System.IO.File::WriteAllLines(System.String,System.Collections.Generic.IEnumerable`1<System.String>)
+  IL_0780: ldstr        "./Maps/EventStrings_Sorted.txt"
+  IL_0785: call         System.Collections.Generic.List`1<System.String> AnimeStudio.CLI.Studio::get_EventStrings()
+  IL_078A: call         System.Collections.Generic.IEnumerable`1<!!0> System.Linq.Enumerable::Distinct<System.String>(System.Collections.Generic.IEnumerable`1<!!0>)
+  IL_078F: ldsfld       System.Func`2<System.String,System.String> AnimeStudio.CLI.Program/<>c::<>9__1_6
+  IL_0794: dup          
+  IL_0795: brtrue.s     IL_07AE
+  IL_0797: pop          
+  IL_0798: ldsfld       AnimeStudio.CLI.Program/<>c AnimeStudio.CLI.Program/<>c::<>9
+  IL_079D: ldftn        System.String AnimeStudio.CLI.Program/<>c::<Run>b__1_6(System.String)
+  IL_07A3: newobj       System.Void System.Func`2<System.String,System.String>::.ctor(System.Object,System.IntPtr)
+  IL_07A8: dup          
+  IL_07A9: stsfld       System.Func`2<System.String,System.String> AnimeStudio.CLI.Program/<>c::<>9__1_6
+  IL_07AE: call         System.Linq.IOrderedEnumerable`1<!!0> System.Linq.Enumerable::OrderBy<System.String,System.String>(System.Collections.Generic.IEnumerable`1<!!0>,System.Func`2<!!0,!!1>)
+  IL_07B3: call         System.Void System.IO.File::WriteAllLines(System.String,System.Collections.Generic.IEnumerable`1<System.String>)
+  IL_07B8: leave.s      IL_07C1
+  IL_07BA: call         System.Void System.Console::WriteLine(System.Object)
+  IL_07BF: leave.s      IL_07C1
+  IL_07C1: ret          

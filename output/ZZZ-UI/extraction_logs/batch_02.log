@@ -1,0 +1,1837 @@
+[Info] Scanning for files...
+[Info] Found 116 files
+[Info] Loading zzz_assets...
+[Info] Loaded zzz_assets !!
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\20281318.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/4] Exporting Sprite: ActivityELPIS_Revival_01
+[Info] [1/4] Exporting Texture2D: ActivityELPIS_Revival_01
+[Info] [2/4] Exporting Texture2D: ActivitySpring_01
+[Info] [3/4] Exporting Sprite: ActivitySpring_01
+[Info] Finished exporting 4 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\28983143.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 3 Avatars
+[Info] [0/35] Exporting TextAsset: UISpineEllen.atlas
+[Info] [1/35] Exporting TextAsset: UISpineEllen.skel
+[Info] [2/35] Exporting Texture2D: ActivityE
+[Info] [3/35] Exporting Sprite: ActivityE
+[Info] [4/35] Exporting Sprite: ActivityA
+[Info] [5/35] Exporting Texture2D: ActivityA
+[Info] [6/35] Exporting Sprite: ActivityEllen
+[Info] [7/35] Exporting Texture2D: ActivityEllen
+[Info] [8/35] Exporting Texture2D: ActivityEllen01
+[Info] [9/35] Exporting Sprite: ActivityEllen01
+[Info] [10/35] Exporting Texture2D: ActivityEllen02
+[Info] [11/35] Exporting Sprite: ActivityEllen02
+[Info] [12/35] Exporting Texture2D: ActivityH
+[Info] [13/35] Exporting Sprite: ActivityH
+[Info] [14/35] Exporting Sprite: ActivitySCISSORS
+[Info] [15/35] Exporting Texture2D: ActivitySCISSORS
+[Info] [16/35] Exporting Texture2D: ActivityM
+[Info] [17/35] Exporting Sprite: ActivityM
+[Info] [18/35] Exporting Texture2D: ActivityR
+[Info] [19/35] Exporting Sprite: ActivityR
+[Info] [20/35] Exporting Texture2D: ActivityS
+[Info] [21/35] Exporting Sprite: ActivityS
+[Info] [22/35] Exporting Sprite: ActivityShark
+[Info] [23/35] Exporting Texture2D: ActivityShark
+[Info] [24/35] Exporting Texture2D: ActivityVitLogo
+[Info] [25/35] Exporting Sprite: ActivityVitLogo
+[Info] [26/35] Exporting Texture2D: ActivityWeapon
+[Info] [27/35] Exporting Sprite: ActivityWeapon
+[Info] [28/35] Exporting Texture2D: ActivityWeapon01
+[Info] [29/35] Exporting Sprite: ActivityWeapon01
+[Info] [30/35] Exporting Sprite: Activityvictoria 
+[Info] [31/35] Exporting Texture2D: Activityvictoria 
+[Info] [32/35] Exporting Sprite: ActivityK
+[Info] [33/35] Exporting Texture2D: ActivityK
+[Info] [34/35] Exporting Texture2D: UISpineEvelyn
+[Info] Finished exporting 35 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\214883703.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 55 Avatars
+[Info] [0/5] Exporting Sprite: ActivityGentleHouseGiftBgText_CHS
+[Info] [1/5] Exporting Texture2D: ActivityGentleHouseGiftBgText_CHS
+[Info] [2/5] Exporting Texture2D: GeneralPageBG1
+[Info] [2/5] Exporting Texture2D: GeneralPageBG2
+[Info] [2/5] Exporting Texture2D: sactx-256x512-DXT5-BtnBg-53f55507
+[Info] Finished exporting 3 assets. 2 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\217125381.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 2 Avatars
+[Info] [0/3] Exporting Texture2D: UISpineSPAnbi
+[Info] [1/3] Exporting TextAsset: UISpineSPAnbi.atlas
+[Info] [2/3] Exporting TextAsset: UISpineSPAnbi.skel
+[Info] Finished exporting 3 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\217300867.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 15 Avatars
+[Info] [0/3] Exporting Texture2D: ActivityFish_Get_3
+[Info] [1/3] Exporting Sprite: ActivityFish_Get_3
+[Info] [2/3] Exporting Texture2D: sactx-512x1024-DXT5-ActivityBlindBox_Packer-4d5bba78
+[Info] Finished exporting 3 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\221039280.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/3] Exporting Texture2D: ActivityZenkovBidKingOB3_4_Bg
+[Info] [1/3] Exporting TextAsset: ActivityZenkovBidKingOB3_4_Bg.atlas
+[Info] [2/3] Exporting TextAsset: ActivityZenkovBidKingOB3_4_Bg.skel
+[Info] Finished exporting 3 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\236170846.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 1 Avatars
+[Info] [0/4] Exporting Texture2D: UISpine_Yixuan
+[Info] [1/4] Exporting Texture2D: UISpine_Burnice
+[Info] [2/4] Exporting TextAsset: UISpine_Burnice.atlas
+[Info] [3/4] Exporting TextAsset: UISpine_Burnice.skel
+[Info] Finished exporting 4 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\246158925.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 59 Avatars
+[Info] [0/3] Exporting Texture2D: VX_Activity_PP_09
+[Info] [1/3] Exporting Texture2D: VX_Activity_UU_93
+[Info] [2/3] Exporting Texture2D: sactx-1024x1024-DXT5-ActivityGoldenWeekReward_Packer-705e5013
+[Info] Finished exporting 3 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\248788825.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 26 Avatars
+[Info] [0/3] Exporting Texture2D: GeneralPageBG1
+[Info] [0/3] Exporting Texture2D: GeneralPageBG2
+[Info] [0/3] Exporting Texture2D: VX_Activity_UU_79
+[Info] Finished exporting 1 assets. 2 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\251022266.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 202 Avatars
+[Info] [0/41] Exporting Texture2D: GeneralPageBG1
+[Info] [0/41] Exporting Texture2D: GeneralPageBG2
+[Info] [0/41] Exporting Sprite: IconInteractingTimeColor04_B
+[Info] [1/41] Exporting Sprite: IconInteractingTime02
+[Info] [2/41] Exporting Sprite: IconInteractingFinish
+[Info] [3/41] Exporting Sprite: IconInteractingTimeColor0201
+[Info] [4/41] Exporting Sprite: IconInteractingTimeColor0102
+[Info] [5/41] Exporting Sprite: IconInteractingTimeColor0402_B
+[Info] [6/41] Exporting Sprite: IconInteractingBattle
+[Info] [7/41] Exporting Sprite: IconInteractingTimeColor0102_B
+[Info] [8/41] Exporting Sprite: IconInteractingTimeColor0401
+[Info] [9/41] Exporting Sprite: IconInteractingTimeColor0401_B
+[Info] [10/41] Exporting Texture2D: sactx-512x256-DXT5-IconInteracting_Packer-8c304808
+[Info] [11/41] Exporting Sprite: IconInteractingTimeColor02_B
+[Info] [12/41] Exporting Sprite: IconInteractingTimeColor0202_B
+[Info] [13/41] Exporting Sprite: IconInteractingTimeColor01_B
+[Info] [14/41] Exporting Sprite: IconInteractingTimeColor03_B
+[Info] [15/41] Exporting Sprite: IconInteractingTimeColor04
+[Info] [16/41] Exporting Sprite: IconInteractingTimeColor0301_B
+[Info] [17/41] Exporting Sprite: IconInteractingGeneral
+[Info] [18/41] Exporting Sprite: IconInteractingTimeColor02
+[Info] [19/41] Exporting Sprite: IconInteractingTime
+[Info] [20/41] Exporting Sprite: IconInteractingMission03
+[Info] [21/41] Exporting Sprite: IconInteractingTimeColor0101_B
+[Info] [22/41] Exporting Sprite: IconInteractingMission01
+[Info] [23/41] Exporting Sprite: IconInteractingReward
+[Info] [24/41] Exporting Sprite: IconInteractingTimeColor0402
+[Info] [25/41] Exporting Sprite: IconInteractingMission02
+[Info] [26/41] Exporting Sprite: IconInteractingTimeColor01
+[Info] [27/41] Exporting Sprite: IconInteractingTime01
+[Info] [28/41] Exporting Sprite: IconInteractingTime03
+[Info] [29/41] Exporting Sprite: IconInteractingTimeColor0301
+[Info] [30/41] Exporting Sprite: IconInteractingTimeColor03
+[Info] [31/41] Exporting Sprite: IconInteractingTime04
+[Info] [32/41] Exporting Sprite: IconInteractingTimeColor0101
+[Info] [33/41] Exporting Sprite: IconInteractingTimeColor0202
+[Info] [34/41] Exporting Sprite: IconInteractingTimeColor0201_B
+[Info] [35/41] Exporting Texture2D: GeneralPageBG1
+[Info] [35/41] Exporting Texture2D: GeneralPageBG2
+[Info] [35/41] Exporting Texture2D: GeneralPageBG1
+[Info] [35/41] Exporting Texture2D: GeneralPageBG2
+[Info] Finished exporting 35 assets. 6 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\307931665.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 48 Avatars
+[Info] [0/7] Exporting Sprite: UrbanMapRudeLogo
+[Info] [1/7] Exporting Sprite: UrbanMapTabBg
+[Info] [2/7] Exporting Sprite: UrbanMapDetailBg02
+[Info] [3/7] Exporting Sprite: UrbanMapDetailBg
+[Info] [4/7] Exporting Sprite: UrbanMapDetailBg03
+[Info] [5/7] Exporting Sprite: UrbanMapBrokenLine
+[Info] [6/7] Exporting Sprite: UrbanMapArrow
+[Info] Finished exporting 7 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\313853869.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 3 Avatars
+[Info] [0/3] Exporting TextAsset: UISpinePromeia.atlas
+[Info] [1/3] Exporting TextAsset: UISpinePromeia.skel
+[Info] [2/3] Exporting Texture2D: UIspineSPBilly
+[Info] Finished exporting 3 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2022514341.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/9] Exporting Sprite: ItemProfileActivityCollaboration04Small
+[Info] [1/9] Exporting Texture2D: ItemProfileActivityCollaboration04Small
+[Info] [2/9] Exporting Sprite: ItemProfileActivityCollaboration05Small
+[Info] [3/9] Exporting Texture2D: ItemProfileActivityCollaboration05Small
+[Info] [4/9] Exporting Sprite: QuestItem_ActivityDetectiveV2_DollSmall
+[Info] [5/9] Exporting Texture2D: QuestItem_ActivityDetectiveV2_DollSmall
+[Info] [6/9] Exporting Sprite: Skin_AngelActivityPinkSmall
+[Info] [7/9] Exporting Texture2D: Skin_AngelActivityPinkSmall
+[Info] [8/9] Exporting Texture2D: sactx-1024x1024-DXT5-Activity03-d5c35b19
+[Info] Finished exporting 9 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2030404253.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/10] Exporting Texture2D: sactx-512x1024-DXT5-ActivityJianOVA_Packer-909f0354
+[Info] [1/10] Exporting Texture2D: sactx-512x512-DXT5-ActivityGameBg_Packer-cde471b4
+[Info] [2/10] Exporting Texture2D: sactx-1024x1024-DXT5-ActivityOVALighterBg_Packer-d431111f
+[Info] [3/10] Exporting Texture2D: sactx-1024x1024-DXT5-ActivityOVALighterBg_Packer-d431111f
+[Info] [3/10] Exporting Texture2D: sactx-1024x1024-DXT5-ActivityOVALighterBg_Packer-d431111f
+[Info] [3/10] Exporting Texture2D: sactx-1024x512-DXT5-ActivityTripleRewardQuDong_Packer-d49c4fdb
+[Info] [4/10] Exporting Sprite: ActivityPig_Frame_2_1
+[Info] [5/10] Exporting Sprite: ActivityPig_Frame_3_S
+[Info] [6/10] Exporting Texture2D: sactx-1024x512-DXT5-ActivityPig_Packer-90355675
+[Info] [7/10] Exporting Texture2D: sactx-256x128-DXT5-NewHint-dd285b09
+[Info] Finished exporting 8 assets. 2 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2035359603.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/6] Exporting Texture2D: ActivityShunguangDate_01_01
+[Info] [1/6] Exporting Sprite: ActivityShunguangDate_01_01
+[Info] [2/6] Exporting Sprite: ActivityShunguangDate_01_02
+[Info] [3/6] Exporting Texture2D: ActivityShunguangDate_01_02
+[Info] [4/6] Exporting Texture2D: ActivityShunguangDate_01_03
+[Info] [5/6] Exporting Sprite: ActivityShunguangDate_01_03
+[Info] Finished exporting 6 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2053518628.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/6] Exporting Texture2D: ActivityEnNaCongTianJiangBG01
+[Info] [1/6] Exporting TextAsset: ActivityEnNaCongTianJiangBG01.atlas
+[Info] [2/6] Exporting TextAsset: ActivityEnNaCongTianJiangBG01.skel
+[Info] [3/6] Exporting Texture2D: ActivityEnNaCongTianJiangBG02
+[Info] [4/6] Exporting TextAsset: ActivityEnNaCongTianJiangBG02.atlas
+[Info] [5/6] Exporting TextAsset: ActivityEnNaCongTianJiangBG02.skel
+[Info] Finished exporting 6 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2054825492.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 240 Avatars
+[Info] [0/17] Exporting Texture2D: GeneralPageBG1
+[Info] [0/17] Exporting Texture2D: GeneralPageBG2
+[Info] [0/17] Exporting Texture2D: GeneralPageBG1
+[Info] [0/17] Exporting Texture2D: GeneralPageBG2
+[Info] [0/17] Exporting Texture2D: ActivityHotPotRope03
+[Info] [1/17] Exporting Sprite: ActivityHotPotRope03
+[Info] [2/17] Exporting Sprite: ActivityHotPotCollectBgL
+[Info] [3/17] Exporting Texture2D: ActivityHotPotCollectBgL
+[Info] [4/17] Exporting Sprite: ActivityHotPotDescBase
+[Info] [5/17] Exporting Texture2D: ActivityHotPotDescBase
+[Info] [6/17] Exporting TextAsset: ActivityHotPotRope02.skel
+[Info] [7/17] Exporting Sprite: ActivityHotPotCollectInfoBgT
+[Info] [8/17] Exporting Texture2D: ActivityHotPotCollectInfoBgT
+[Info] [9/17] Exporting Sprite: ActivityHotPotCollectInfoBgB
+[Info] [10/17] Exporting Texture2D: ActivityHotPotCollectInfoBgB
+[Info] [11/17] Exporting Sprite: ActivityHotPotLockImg
+[Info] [12/17] Exporting Texture2D: ActivityHotPotLockImg
+[Info] Finished exporting 13 assets. 4 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2059097162.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 7 Avatars
+[Info] [0/6] Exporting TextAsset: UISpineSPAnbi.skel
+[Info] [0/6] Exporting TextAsset: UISpine_Qianxialeimi.skel
+[Info] [1/6] Exporting TextAsset: UISpine_Vivian.skel
+[Info] [2/6] Exporting Texture2D: UISpinezhao
+[Info] [3/6] Exporting TextAsset: UISpinezhao.atlas
+[Info] [4/6] Exporting TextAsset: UISpinezhao.skel
+[Info] Finished exporting 5 assets. 1 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2064991368.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/8] Exporting Sprite: Activity_CheckinGame_Currency
+[Info] [1/8] Exporting Texture2D: Activity_CheckinGame_Currency
+[Info] [2/8] Exporting Texture2D: Activity_CheckinGame_CurrencyBig
+[Info] [3/8] Exporting Sprite: Activity_CheckinGame_CurrencyBig
+[Info] [4/8] Exporting Sprite: Activity_CheckinGame_CurrencySmall
+[Info] [5/8] Exporting Texture2D: Activity_CheckinGame_CurrencySmall
+[Info] [6/8] Exporting Sprite: ActivityGeneralImg132
+[Info] [7/8] Exporting Texture2D: ActivityGeneralImg132
+[Info] Finished exporting 8 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2067448477.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/1] Exporting Texture2D: Hollow_Activity_RoamingTheEther_RedAlert
+[Info] Finished exporting 1 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2068209256.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/5] Exporting Font: ExQteFeverNum
+[Info] [1/5] Exporting Texture2D: VX_ActivitySignIn_01
+[Info] [2/5] Exporting Texture2D: ActivityLambGiftmask
+[Info] [2/5] Exporting Texture2D: ActivityLambGiftmask
+[Info] [2/5] Exporting Sprite: ActivityLambGiftmask
+[Info] Finished exporting 3 assets. 2 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2075587034.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 3 Avatars
+[Info] [0/11] Exporting Sprite: ActivityTabBg02
+[Info] [1/11] Exporting Sprite: ActivityLimitedTimeIcon
+[Info] [2/11] Exporting Sprite: ActivityTabBg03
+[Info] [3/11] Exporting Sprite: ActivityLambGiftTips02
+[Info] [4/11] Exporting Sprite: ActivityIconVideo
+[Info] [5/11] Exporting Sprite: ActivityTabBg01
+[Info] [6/11] Exporting Sprite: ActivityDoubleLogo
+[Info] [7/11] Exporting Sprite: ActivityTripleLogo
+[Info] [8/11] Exporting Sprite: ActivityStarIcon
+[Info] [9/11] Exporting Texture2D: sactx-1024x1024-DXT5-Activity_Packer-bbeb4845
+[Info] [10/11] Exporting Sprite: ActivityPermanentIcon
+[Info] Finished exporting 11 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2091853731.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/14] Exporting Sprite: ActivityGameplayBangboo_01
+[Info] [1/14] Exporting Texture2D: ActivityGameplayBangboo_01
+[Info] [2/14] Exporting Texture2D: ActivityGameplayBangboo_07
+[Info] [3/14] Exporting Sprite: ActivityGameplayBangboo_07
+[Info] [4/14] Exporting Texture2D: ActivityGameplayBangboo_03
+[Info] [5/14] Exporting Sprite: ActivityGameplayBangboo_03
+[Info] [6/14] Exporting Texture2D: ActivityGameplayBangboo_08
+[Info] [7/14] Exporting Sprite: ActivityGameplayBangboo_08
+[Info] [8/14] Exporting Sprite: ActivityGameplayBangboo_mask05
+[Info] [9/14] Exporting Texture2D: ActivityGameplayBangboo_mask05
+[Info] [10/14] Exporting Texture2D: ActivityGameplayBangboo_mask02
+[Info] [11/14] Exporting Sprite: ActivityGameplayBangboo_mask02
+[Info] [12/14] Exporting Texture2D: ActivityGameplayBangboo_mask01
+[Info] [13/14] Exporting Sprite: ActivityGameplayBangboo_mask01
+[Info] Finished exporting 14 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2093309014.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 50 Avatars
+[Info] [0/4] Exporting Texture2D: Sidebar_IconLight
+[Info] [1/4] Exporting Sprite: Sidebar_IconLight
+[Info] [2/4] Exporting Texture2D: GeneralPageBG1
+[Info] [2/4] Exporting Texture2D: GeneralPageBG2
+[Info] Finished exporting 2 assets. 2 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2095725369.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 17 Avatars
+[Info] [0/1] Exporting Texture2D: VX_Activity_UU_31
+[Info] Finished exporting 1 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2113075676.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 49 Avatars
+[Info] [0/1] Exporting Texture2D: sactx-256x512-DXT5-ActivityHotPotPage-b366ddd2
+[Info] Finished exporting 1 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2158903965.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 28 Avatars
+[Info] [0/5] Exporting Sprite: SideBarTop
+[Info] [1/5] Exporting Texture2D: SideBarTop
+[Info] [2/5] Exporting Texture2D: SideBarTop02
+[Info] [3/5] Exporting Sprite: SideBarTop02
+[Info] [4/5] Exporting Texture2D: RopeActivity02
+[Info] Finished exporting 5 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2162376868.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/3] Exporting Texture2D: VX_Activity_UU_38
+[Info] [1/3] Exporting Texture2D: VX_Activity_UU_39
+[Info] [2/3] Exporting Texture2D: VX_Activity_UU_41
+[Info] Finished exporting 3 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2162455069.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 69 Avatars
+[Info] [0/37] Exporting Sprite: IconInteractingTimeColor04_B
+[Info] [0/37] Exporting Sprite: IconInteractingTime02
+[Info] [0/37] Exporting Sprite: IconInteractingFinish
+[Info] [0/37] Exporting Sprite: IconInteractingTimeColor0201
+[Info] [0/37] Exporting Sprite: IconInteractingTimeColor0102
+[Info] [0/37] Exporting Sprite: IconInteractingTimeColor0402_B
+[Info] [0/37] Exporting Sprite: IconInteractingBattle
+[Info] [0/37] Exporting Sprite: IconInteractingTimeColor0102_B
+[Info] [0/37] Exporting Sprite: IconInteractingTimeColor0401
+[Info] [0/37] Exporting Sprite: IconInteractingTimeColor0401_B
+[Info] [0/37] Exporting Sprite: IconInteractingTimeColor02_B
+[Info] [0/37] Exporting Sprite: IconInteractingTimeColor0202_B
+[Info] [0/37] Exporting Sprite: IconInteractingTimeColor01_B
+[Info] [0/37] Exporting Sprite: IconInteractingTimeColor03_B
+[Info] [0/37] Exporting Sprite: IconInteractingTimeColor04
+[Info] [0/37] Exporting Sprite: IconInteractingTimeColor0301_B
+[Info] [0/37] Exporting Sprite: IconInteractingGeneral
+[Info] [0/37] Exporting Sprite: IconInteractingTimeColor02
+[Info] [0/37] Exporting Sprite: IconInteractingTime
+[Info] [0/37] Exporting Sprite: IconInteractingMission03
+[Info] [0/37] Exporting Sprite: IconInteractingTimeColor0101_B
+[Info] [0/37] Exporting Sprite: IconInteractingMission01
+[Info] [0/37] Exporting Sprite: IconInteractingReward
+[Info] [0/37] Exporting Sprite: IconInteractingTimeColor0402
+[Info] [0/37] Exporting Sprite: IconInteractingMission02
+[Info] [0/37] Exporting Sprite: IconInteractingTimeColor01
+[Info] [0/37] Exporting Sprite: IconInteractingTime01
+[Info] [0/37] Exporting Sprite: IconInteractingTime03
+[Info] [0/37] Exporting Sprite: IconInteractingTimeColor0301
+[Info] [0/37] Exporting Sprite: IconInteractingTimeColor03
+[Info] [0/37] Exporting Sprite: IconInteractingTime04
+[Info] [0/37] Exporting Sprite: IconInteractingTimeColor0101
+[Info] [0/37] Exporting Sprite: IconInteractingTimeColor0202
+[Info] [0/37] Exporting Sprite: IconInteractingTimeColor0201_B
+[Info] [0/37] Exporting Texture2D: sactx-512x256-DXT5-IconInteracting_Packer-cff0d73b
+[Info] [1/37] Exporting Texture2D: ActivityIcon_CommonTask
+[Info] [2/37] Exporting Sprite: ActivityIcon_CommonTask
+[Info] Finished exporting 3 assets. 34 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2166496892.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 3 Avatars
+[Info] [0/3] Exporting Texture2D: UISpine_Aofeisi
+[Info] [1/3] Exporting TextAsset: UISpine_Aofeisi.atlas
+[Info] [2/3] Exporting TextAsset: UISpine_Aofeisi.skel
+[Info] Finished exporting 3 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2179533391.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/2] Exporting Sprite: IconTabEvent
+[Info] [1/2] Exporting Texture2D: IconTabEvent
+[Info] Finished exporting 2 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2179617334.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 30 Avatars
+[Info] [0/5] Exporting Texture2D: VX_Activity_UU_68
+[Info] [1/5] Exporting Texture2D: sactx-128x128-DXT5-SummerEvent-1661595e
+[Info] [2/5] Exporting Texture2D: VX_Activity_UU_71
+[Info] [3/5] Exporting Texture2D: VX_Activity_UU_70
+[Info] [4/5] Exporting Texture2D: VX_Activity_UU_69
+[Info] Finished exporting 5 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2219615154.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/2] Exporting Sprite: MainCityRevivalBanner01
+[Info] [1/2] Exporting Texture2D: MainCityRevivalBanner01
+[Info] Finished exporting 2 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2226627962.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 16 Avatars
+[Info] [0/9] Exporting TextAsset: UISpineEllen.skel
+[Info] [0/9] Exporting Sprite: ActivityBlueprintCorner
+[Info] [1/9] Exporting TextAsset: UISpineLucia.skel
+[Info] [2/9] Exporting TextAsset: UISpine_Xingjianya.skel
+[Info] [3/9] Exporting TextAsset: UISpine_Guihuo.skel
+[Info] [4/9] Exporting TextAsset: UISpine_NangongYu.skel
+[Info] [5/9] Exporting Texture2D: UISpine_nuomu
+[Info] [6/9] Exporting TextAsset: UISpine_nuomu.atlas
+[Info] [7/9] Exporting TextAsset: UISpine_nuomu.skel
+[Info] Finished exporting 8 assets. 1 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2241963181.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 223 Avatars
+[Info] [0/1] Exporting Texture2D: VX_Activity_09
+[Info] Finished exporting 1 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2252038091.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/18] Exporting Texture2D: ActivityLambGiftTopCover02
+[Info] [1/18] Exporting Sprite: ActivityLambGiftTopCover02
+[Info] [2/18] Exporting Sprite: ActivityLambGiftTopCover03
+[Info] [3/18] Exporting Texture2D: ActivityLambGiftTopCover03
+[Info] [4/18] Exporting Texture2D: ActivityLambGiftTopCovermask01
+[Info] [5/18] Exporting Sprite: ActivityLambGiftTopCovermask01
+[Info] [6/18] Exporting Sprite: ActivityLambGiftTips
+[Info] [7/18] Exporting Texture2D: ActivityLambGiftTips
+[Info] [8/18] Exporting Texture2D: ActivityIcon
+[Info] [9/18] Exporting Sprite: ActivityIcon
+[Info] [9/18] Exporting Sprite: ActivityIcon02
+[Info] [9/18] Exporting Texture2D: ActivityIcon02
+[Info] [10/18] Exporting Texture2D: sactx-512x1024-DXT5-ActivityJianOVA_Packer-909f0354
+[Info] [10/18] Exporting Texture2D: sactx-512x512-DXT5-ActivityGameBg_Packer-cde471b4
+[Info] [10/18] Exporting Sprite: GroceryActivityBg
+[Info] [11/18] Exporting Texture2D: GroceryActivityBg
+[Info] [12/18] Exporting Sprite: GroceryActivityBtn
+[Info] [13/18] Exporting Texture2D: GroceryActivityBtn
+[Info] Finished exporting 14 assets. 4 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2252066858.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 90 Avatars
+[Info] [0/2] Exporting Sprite: ActivityProgressBg03
+[Info] [1/2] Exporting Texture2D: ActivityProgressBg03
+[Info] Finished exporting 2 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2252223266.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 13 Avatars
+[Info] [0/17] Exporting Texture2D: sactx-1024x1024-DXT5-ActivityWinterSun_Packer-f57b99a9
+[Info] [1/17] Exporting Texture2D: ActivityTastyRoleBg01
+[Info] [2/17] Exporting Sprite: ActivityTastyRoleBg01
+[Info] [3/17] Exporting Sprite: ActivityTastyRewardBg01
+[Info] [4/17] Exporting Texture2D: ActivityTastyRewardBg01
+[Info] [5/17] Exporting Texture2D: ActivityTastyRewardBg02
+[Info] [6/17] Exporting Sprite: ActivityTastyRewardBg02
+[Info] [7/17] Exporting Sprite: ActivityTastyRoleBg01EF
+[Info] [8/17] Exporting Texture2D: ActivityTastyRoleBg01EF
+[Info] [9/17] Exporting Texture2D: ActivityTastyRoleBg02EF
+[Info] [10/17] Exporting Sprite: ActivityTastyRoleBg02EF
+[Info] [11/17] Exporting Sprite: ActivityTastyRoleTitleEF
+[Info] [12/17] Exporting Texture2D: ActivityTastyRoleTitleEF
+[Info] [13/17] Exporting Sprite: ActivityTastyRoleBg02
+[Info] [14/17] Exporting Texture2D: ActivityTastyRoleBg02
+[Info] [15/17] Exporting Sprite: ActivityTastyRewardBg05
+[Info] [16/17] Exporting Texture2D: ActivityTastyRewardBg05
+[Info] Finished exporting 17 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2253696357.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/8] Exporting Texture2D: sactx-512x1024-DXT5-Activity01-7a657766
+[Info] [1/8] Exporting Sprite: SideBar
+[Info] [2/8] Exporting Sprite: SideBarLine
+[Info] [3/8] Exporting Sprite: SideBar_IconEmpty
+[Info] [4/8] Exporting Sprite: ActivityGeneralImg14
+[Info] [5/8] Exporting Texture2D: ActivityGeneralImg14
+[Info] [6/8] Exporting Texture2D: ActivityGeneralImg17
+[Info] [7/8] Exporting Sprite: ActivityGeneralImg17
+[Info] Finished exporting 8 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2261908732.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 23 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/3] Exporting Texture2D: QuestionAnswerActivityFairy_01
+[Info] [1/3] Exporting Texture2D: QuestionAnswerActivityFairy_02
+[Info] [2/3] Exporting Texture2D: QuestionAnswerActivityFairy_03
+[Info] Finished exporting 3 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2274626011.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/2] Exporting Sprite: ActivityFish_Frame_3_4
+[Info] [1/2] Exporting Texture2D: ActivityFish_Frame_3_4
+[Info] Finished exporting 2 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2281697586.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/2] Exporting Texture2D: VX_Activity_UU_36
+[Info] [1/2] Exporting Texture2D: VX_Activity_UU_37
+[Info] Finished exporting 2 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2292911512.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 5 Avatars
+[Info] [0/6] Exporting Texture2D: UISpine_Jian
+[Info] [1/6] Exporting Texture2D: UISpineCeasar
+[Info] [2/6] Exporting TextAsset: UISpineCeasar.atlas
+[Info] [3/6] Exporting TextAsset: UISpineCeasar.skel
+[Info] [4/6] Exporting TextAsset: UISpineEllen.atlas
+[Info] [4/6] Exporting TextAsset: UISpineEllen.skel
+[Info] Finished exporting 4 assets. 2 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2347956553.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/12] Exporting Texture2D: Activity_LivehouseRhythm_EndCover_10
+[Info] [1/12] Exporting Sprite: Activity_LivehouseRhythm_EndCover_10
+[Info] [2/12] Exporting Sprite: Activity_LivehouseRhythm_EndCover_11
+[Info] [3/12] Exporting Texture2D: Activity_LivehouseRhythm_EndCover_11
+[Info] [4/12] Exporting Sprite: Activity_LivehouseRhythm_EndCover_2
+[Info] [5/12] Exporting Texture2D: Activity_LivehouseRhythm_EndCover_2
+[Info] [6/12] Exporting Sprite: Activity_LivehouseRhythm_EndCover_4
+[Info] [7/12] Exporting Texture2D: Activity_LivehouseRhythm_EndCover_4
+[Info] [8/12] Exporting Sprite: Activity_LivehouseRhythm_EndCover_7
+[Info] [9/12] Exporting Texture2D: Activity_LivehouseRhythm_EndCover_7
+[Info] [10/12] Exporting Sprite: Activity_LivehouseRhythm_EndCover_8
+[Info] [11/12] Exporting Texture2D: Activity_LivehouseRhythm_EndCover_8
+[Info] Finished exporting 12 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2351104559.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 4 SeparateMeshes
+[Info] Found 1 Avatars
+[Info] [0/2] Exporting Texture2D: ActivityLambGiftTopCoverMask
+[Info] [1/2] Exporting Texture2D: ActivityLambGiftTopCoverMask
+[Info] Finished exporting 1 assets. 1 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2362001458.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 117 Avatars
+[Info] [0/20] Exporting Texture2D: GeneralPageBG1
+[Info] [0/20] Exporting Texture2D: GeneralPageBG2
+[Info] [0/20] Exporting Texture2D: Event0101
+[Info] [1/20] Exporting Sprite: Event0101
+[Info] [2/20] Exporting Texture2D: GeneralPageBG1
+[Info] [2/20] Exporting Texture2D: GeneralPageBG2
+[Info] [2/20] Exporting Texture2D: GeneralPageBG1
+[Info] [2/20] Exporting Texture2D: GeneralPageBG2
+[Info] [2/20] Exporting Texture2D: ActivityCoreAwardPic01
+[Info] [3/20] Exporting Sprite: ActivityCoreAwardPic01
+[Info] [4/20] Exporting Sprite: ActivityCoreAwardPic03
+[Info] [5/20] Exporting Texture2D: ActivityCoreAwardPic03
+[Info] [6/20] Exporting Sprite: ActivityCoreAwardPic02
+[Info] [7/20] Exporting Texture2D: ActivityCoreAwardPic02
+[Info] [8/20] Exporting Texture2D: ActivityCoreRing
+[Info] [9/20] Exporting Sprite: ActivityCoreRing
+[Info] [10/20] Exporting Texture2D: ActivityCoreAwardPic01
+[Info] [10/20] Exporting Sprite: ActivityCoreAwardPic01
+[Info] [10/20] Exporting Sprite: ActivityTastyRewardLight
+[Info] [11/20] Exporting Texture2D: sactx-1024x512-DXT5-ActivityTasty_Packer-76ae92fe
+[Info] Finished exporting 12 assets. 8 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2377669896.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/1] Exporting Texture2D: sactx-256x256-DXT5-ActivityTeamTrial-5be6d6e1
+[Info] Finished exporting 1 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2379545814.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 1 Avatars
+[Info] [0/34] Exporting TextAsset: UISpineEllen.atlas
+[Info] [0/34] Exporting TextAsset: UISpineEllen.skel
+[Info] [0/34] Exporting Texture2D: ActivityH
+[Info] [0/34] Exporting Sprite: ActivityH
+[Info] [0/34] Exporting Sprite: ActivityEllen
+[Info] [0/34] Exporting Texture2D: ActivityEllen
+[Info] [0/34] Exporting Texture2D: ActivityEllen02
+[Info] [0/34] Exporting Sprite: ActivityEllen02
+[Info] [0/34] Exporting Texture2D: ActivityEllen01
+[Info] [0/34] Exporting Sprite: ActivityEllen01
+[Info] [0/34] Exporting Texture2D: ActivityE
+[Info] [0/34] Exporting Sprite: ActivityE
+[Info] [0/34] Exporting Sprite: ActivityK
+[Info] [0/34] Exporting Texture2D: ActivityK
+[Info] [0/34] Exporting Sprite: ActivityA
+[Info] [0/34] Exporting Texture2D: ActivityA
+[Info] [0/34] Exporting Texture2D: ActivityM
+[Info] [0/34] Exporting Sprite: ActivityM
+[Info] [0/34] Exporting Sprite: ActivityVitLogo
+[Info] [0/34] Exporting Texture2D: ActivityVitLogo
+[Info] [0/34] Exporting Texture2D: ActivityS
+[Info] [0/34] Exporting Sprite: ActivityS
+[Info] [0/34] Exporting Sprite: ActivitySCISSORS
+[Info] [0/34] Exporting Texture2D: ActivitySCISSORS
+[Info] [0/34] Exporting Texture2D: ActivityShark
+[Info] [0/34] Exporting Sprite: ActivityShark
+[Info] [0/34] Exporting Texture2D: ActivityWeapon
+[Info] [0/34] Exporting Sprite: ActivityWeapon
+[Info] [0/34] Exporting Texture2D: ActivityWeapon01
+[Info] [0/34] Exporting Sprite: ActivityWeapon01
+[Info] [0/34] Exporting Sprite: Activityvictoria 
+[Info] [0/34] Exporting Texture2D: Activityvictoria 
+[Info] [0/34] Exporting Texture2D: ActivityR
+[Info] [0/34] Exporting Sprite: ActivityR
+[Info] Nothing exported. 34 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2390980187.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 32 Avatars
+[Info] [0/4] Exporting Sprite: EventBg
+[Info] [1/4] Exporting Texture2D: EventBg
+[Info] [2/4] Exporting Texture2D: sactx-1024x1024-DXT5-Activity141Grocery_S3Bg_Packer-675fb8ab
+[Info] [3/4] Exporting Texture2D: sactx-128x512-DXT5-Activity141Grocery_S3Bg_Packer-675fb8ab
+[Info] Finished exporting 4 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2391886113.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 19 Avatars
+[Info] [0/6] Exporting Texture2D: VX_Activity_18
+[Info] [1/6] Exporting Texture2D: VX_Activity_14
+[Info] [2/6] Exporting Texture2D: UISpine_Qianxialeimi
+[Info] [3/6] Exporting TextAsset: UISpine_Qianxialeimi.atlas
+[Info] [4/6] Exporting TextAsset: UISpine_Qianxialeimi.skel
+[Info] [4/6] Exporting Texture2D: VX_Activity_XL_10
+[Info] Finished exporting 5 assets. 1 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2425640375.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/24] Exporting Texture2D: ActivityBangbooAB_PVP01
+[Info] [1/24] Exporting Sprite: ActivityBangbooAB_PVP01
+[Info] [2/24] Exporting Texture2D: ActivityBangbooAB_PVP02
+[Info] [3/24] Exporting Sprite: ActivityBangbooAB_PVP02
+[Info] [4/24] Exporting Texture2D: ActivityBangbooAB_Special01
+[Info] [5/24] Exporting Sprite: ActivityBangbooAB_Special01
+[Info] [6/24] Exporting Texture2D: ActivityBangbooAB_Special02
+[Info] [7/24] Exporting Sprite: ActivityBangbooAB_Special02
+[Info] [8/24] Exporting Sprite: ActivityBangbooAB_Special03
+[Info] [9/24] Exporting Texture2D: ActivityBangbooAB_Special03
+[Info] [10/24] Exporting Sprite: ActivityBangbooAB_Universal01
+[Info] [11/24] Exporting Texture2D: ActivityBangbooAB_Universal01
+[Info] [12/24] Exporting Sprite: ActivityBangbooAB_Universal03
+[Info] [13/24] Exporting Texture2D: ActivityBangbooAB_Universal03
+[Info] [14/24] Exporting Sprite: ActivityBangbooAB_Universal04
+[Info] [15/24] Exporting Texture2D: ActivityBangbooAB_Universal04
+[Info] [16/24] Exporting Texture2D: ActivityBangbooAB_Universal05
+[Info] [17/24] Exporting Sprite: ActivityBangbooAB_Universal05
+[Info] [18/24] Exporting Sprite: ActivityBangbooAB_Universal08
+[Info] [19/24] Exporting Texture2D: ActivityBangbooAB_Universal08
+[Info] [20/24] Exporting Texture2D: ActivityBangbooAB_Universal10
+[Info] [21/24] Exporting Sprite: ActivityBangbooAB_Universal10
+[Info] [22/24] Exporting Texture2D: ActivityBangbooAB_Universal11
+[Info] [23/24] Exporting Sprite: ActivityBangbooAB_Universal11
+[Info] Finished exporting 24 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2427347151.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 5 Avatars
+[Info] [0/1] Exporting TextAsset: UISpineAria.atlas
+[Info] Finished exporting 1 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2462676311.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/22] Exporting Sprite: ActivityGeneralImg192
+[Info] [1/22] Exporting Texture2D: ActivityGeneralImg192
+[Info] [2/22] Exporting Texture2D: ActivityGeneralImg193
+[Info] [3/22] Exporting Sprite: ActivityGeneralImg193
+[Info] [4/22] Exporting Sprite: ActivityGeneralImg194
+[Info] [5/22] Exporting Texture2D: ActivityGeneralImg194
+[Info] [6/22] Exporting Sprite: ActivityGeneralImg195
+[Info] [7/22] Exporting Texture2D: ActivityGeneralImg195
+[Info] [8/22] Exporting Sprite: ActivityGeneralImg196
+[Info] [9/22] Exporting Texture2D: ActivityGeneralImg196
+[Info] [10/22] Exporting Texture2D: ActivityGeneralImg197
+[Info] [11/22] Exporting Sprite: ActivityGeneralImg197
+[Info] [12/22] Exporting Texture2D: ActivityGeneralImg198
+[Info] [13/22] Exporting Sprite: ActivityGeneralImg198
+[Info] [14/22] Exporting Sprite: ActivityGeneralImg199
+[Info] [15/22] Exporting Texture2D: ActivityGeneralImg199
+[Info] [16/22] Exporting Sprite: ActivityGeneralImg200
+[Info] [17/22] Exporting Texture2D: ActivityGeneralImg200
+[Info] [18/22] Exporting Texture2D: ActivityGeneralImg201
+[Info] [19/22] Exporting Sprite: ActivityGeneralImg201
+[Info] [20/22] Exporting Texture2D: ActivityGeneralImg202
+[Info] [21/22] Exporting Sprite: ActivityGeneralImg202
+[Info] Finished exporting 22 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2464576280.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 3 Avatars
+[Info] [0/2] Exporting TextAsset: UISpine_Qingyi.skel
+[Info] [1/2] Exporting Texture2D: UISpine_Remielle
+[Info] Finished exporting 2 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2503501378.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 13 Avatars
+[Info] [0/2] Exporting Texture2D: UISpine_Yidhari
+[Info] [1/2] Exporting TextAsset: UISpine_Yidhari.atlas
+[Info] Finished exporting 2 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2522377777.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 136 Avatars
+[Info] [0/16] Exporting Texture2D: ActivityIcon_Demo
+[Info] [1/16] Exporting Sprite: ActivityIcon_Demo
+[Info] [2/16] Exporting Texture2D: GroceryActivityEF
+[Info] [3/16] Exporting Sprite: GroceryActivityEF
+[Info] [4/16] Exporting Texture2D: GroceryActivityBtn
+[Info] [4/16] Exporting Sprite: GroceryActivityBtn
+[Info] [4/16] Exporting Texture2D: GroceryActivity01
+[Info] [5/16] Exporting Sprite: GroceryActivity01
+[Info] [6/16] Exporting Sprite: GroceryActivityRewardBg
+[Info] [7/16] Exporting Texture2D: GroceryActivityRewardBg
+[Info] [8/16] Exporting Sprite: GroceryActivityCover
+[Info] [9/16] Exporting Texture2D: GroceryActivityCover
+[Info] [10/16] Exporting Sprite: GroceryActivityBtnBg
+[Info] [11/16] Exporting Texture2D: GroceryActivityBtnBg
+[Info] [12/16] Exporting Texture2D: GroceryActivityBg
+[Info] [12/16] Exporting Sprite: GroceryActivityBg
+[Info] Finished exporting 12 assets. 4 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2540522363.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 147 Avatars
+[Info] [0/2] Exporting Texture2D: ActivityTeamTrialBg
+[Info] [1/2] Exporting Sprite: ActivityTeamTrialBg
+[Info] Finished exporting 2 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2554543273.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/2] Exporting Sprite: ActivityBg_100107
+[Info] [1/2] Exporting Texture2D: ActivityBg_100107
+[Info] Finished exporting 2 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2565620802.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/2] Exporting TextAsset: ActivityHollowZeroCB3Bg.atlas
+[Info] [1/2] Exporting TextAsset: ActivityHollowZeroCB3Bg.skel
+[Info] Finished exporting 2 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2581005262.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/24] Exporting Sprite: ActivityGildedCarrotDayCoin
+[Info] [1/24] Exporting Texture2D: ActivityGildedCarrotDayCoin
+[Info] [2/24] Exporting Texture2D: Activity_GoldenWeekSide
+[Info] [3/24] Exporting Sprite: Activity_GoldenWeekSide
+[Info] [4/24] Exporting Texture2D: Activity_Integral
+[Info] [5/24] Exporting Sprite: Activity_Integral
+[Info] [6/24] Exporting Texture2D: Activity_Note01
+[Info] [7/24] Exporting Sprite: Activity_Note01
+[Info] [8/24] Exporting Texture2D: Activity_Precious
+[Info] [9/24] Exporting Sprite: Activity_Precious
+[Info] [10/24] Exporting Sprite: Activity_RunLetter01
+[Info] [11/24] Exporting Texture2D: Activity_RunLetter01
+[Info] [12/24] Exporting Sprite: Activity_RunLetter02
+[Info] [13/24] Exporting Texture2D: Activity_RunLetter02
+[Info] [14/24] Exporting Sprite: Activity_RunLetter03
+[Info] [15/24] Exporting Texture2D: Activity_RunLetter03
+[Info] [16/24] Exporting Sprite: Activity_RunLetter04
+[Info] [17/24] Exporting Texture2D: Activity_RunLetter04
+[Info] [18/24] Exporting Texture2D: Activity_RunLetter05
+[Info] [19/24] Exporting Sprite: Activity_RunLetter05
+[Info] [20/24] Exporting Sprite: Activity_RunLetter06
+[Info] [21/24] Exporting Texture2D: Activity_RunLetter06
+[Info] [22/24] Exporting Sprite: Activity_RunLetter07
+[Info] [23/24] Exporting Texture2D: Activity_RunLetter07
+[Info] Finished exporting 24 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2584877975.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/1] Exporting Texture2D: ActivitySunBringerSpine
+[Info] Finished exporting 1 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2586086836.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 68 Avatars
+[Info] [0/5] Exporting TextAsset: ActivityS2MainLineOne.atlas
+[Info] [1/5] Exporting TextAsset: ActivityS2MainLineOne.skel
+[Info] [2/5] Exporting Texture2D: ActivityS2MainLineOne01
+[Info] [3/5] Exporting TextAsset: ActivityS2MainLineOne01.atlas
+[Info] [4/5] Exporting TextAsset: ActivityS2MainLineOne01.skel
+[Info] Finished exporting 5 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2671258028.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 87 Avatars
+[Info] [0/18] Exporting Texture2D: GeneralPageBG1
+[Info] [0/18] Exporting Texture2D: GeneralPageBG2
+[Info] [0/18] Exporting Sprite: ActivityAbyssUnlock02
+[Info] [1/18] Exporting Texture2D: ActivityAbyssUnlock02
+[Info] [2/18] Exporting Sprite: ActivityAbyssIcon04
+[Info] [3/18] Exporting Texture2D: ActivityAbyssIcon04
+[Info] [4/18] Exporting Sprite: ActivityAbyssIcon03
+[Info] [5/18] Exporting Texture2D: ActivityAbyssIcon03
+[Info] [6/18] Exporting Sprite: ActivityAbyssIcon02
+[Info] [7/18] Exporting Texture2D: ActivityAbyssIcon02
+[Info] [8/18] Exporting Texture2D: ActivityAbyssIcon01
+[Info] [9/18] Exporting Sprite: ActivityAbyssIcon01
+[Info] [10/18] Exporting Texture2D: ActivityAbyssIcon00
+[Info] [11/18] Exporting Sprite: ActivityAbyssIcon00
+[Info] [12/18] Exporting Sprite: GroceryActivityIconBg01
+[Info] [13/18] Exporting Texture2D: GroceryActivityIconBg01
+[Info] [14/18] Exporting Texture2D: GeneralPageBG1
+[Info] [14/18] Exporting Texture2D: GeneralPageBG2
+[Info] Finished exporting 14 assets. 4 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2688631927.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/7] Exporting Sprite: ActivityBangbooGalH5Tie
+[Info] [1/7] Exporting Sprite: ActivityBangbooGalH5Star
+[Info] [2/7] Exporting Texture2D: sactx-128x64-DXT5-ActivityBangbooGalH5_Packer-b457d7d1
+[Info] [3/7] Exporting Texture2D: ActivityBangbooGalH5Bg
+[Info] [4/7] Exporting Sprite: ActivityBangbooGalH5Bg
+[Info] [5/7] Exporting Texture2D: ActivityBangbooGalH5Time
+[Info] [6/7] Exporting Sprite: ActivityBangbooGalH5Time
+[Info] Finished exporting 7 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2690621093.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 54 Avatars
+[Info] [0/5] Exporting Texture2D: VX_Activity_XL_07
+[Info] [1/5] Exporting Texture2D: VX_Activity_UU_103
+[Info] [2/5] Exporting Texture2D: VX_Activity_UU_108
+[Info] [3/5] Exporting Texture2D: VX_Activity_XL_11
+[Info] [4/5] Exporting Texture2D: sactx-1024x1024-DXT5-ActivityGoldenWeekReward_Packer-28676ab4
+[Info] Finished exporting 5 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2717460008.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 128 Avatars
+[Info] [0/10] Exporting Texture2D: GeneralPageBG1
+[Info] [0/10] Exporting Texture2D: GeneralPageBG2
+[Info] [0/10] Exporting Texture2D: GeneralFriendInviteBg
+[Info] [1/10] Exporting Sprite: GeneralFriendInviteBg
+[Info] [2/10] Exporting Texture2D: GeneralPageBG1
+[Info] [2/10] Exporting Texture2D: GeneralPageBG2
+[Info] [2/10] Exporting Texture2D: GeneralPageBG1
+[Info] [2/10] Exporting Texture2D: GeneralPageBG2
+[Info] [2/10] Exporting Texture2D: GeneralPageBG1
+[Info] [2/10] Exporting Texture2D: GeneralPageBG2
+[Info] Finished exporting 2 assets. 8 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2734987235.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 3 Avatars
+[Info] [0/2] Exporting TextAsset: UISpine_Yixuan.atlas
+[Info] [1/2] Exporting Texture2D: UISpine_Youye
+[Info] Finished exporting 2 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2753926831.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 39 Avatars
+[Info] [0/5] Exporting Sprite: ActivityCoreAwardTag01
+[Info] [1/5] Exporting Sprite: ActivityCoreRing
+[Info] [1/5] Exporting Texture2D: sactx-512x512-DXT5-ActivityCoreAward_Packer-b4ce632d
+[Info] [2/5] Exporting Sprite: ActivityCoreAwardBangBooTag
+[Info] [3/5] Exporting Texture2D: sactx-512x512-DXT5-ActivityGoldenWeekReward_Packer-bb194381
+[Info] Finished exporting 4 assets. 1 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2764304912.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 26 Avatars
+[Info] [0/11] Exporting Texture2D: ActivityAvatarAwakenRoleEllen
+[Info] [1/11] Exporting Sprite: ActivityAvatarAwakenRoleEllen
+[Info] [2/11] Exporting Sprite: ActivityAvatarAwakenBg
+[Info] [3/11] Exporting Texture2D: ActivityAvatarAwakenBg
+[Info] [4/11] Exporting Texture2D: ActivityAvatarAwakenNameBg
+[Info] [5/11] Exporting Sprite: ActivityAvatarAwakenNameBg
+[Info] [6/11] Exporting Texture2D: ActivityMainStoryAwardEF01
+[Info] [7/11] Exporting Sprite: ActivityMainStoryAwardEF01
+[Info] [8/11] Exporting Texture2D: UISpineAlice
+[Info] [9/11] Exporting TextAsset: UISpineAlice.atlas
+[Info] [10/11] Exporting Texture2D: UISpineEllen
+[Info] Finished exporting 11 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2770782032.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/1] Exporting Texture2D: ActivityMainLineTeleportBg_Ver3_0
+[Info] Finished exporting 1 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2802275771.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 122 Avatars
+[Info] [0/2] Exporting Texture2D: VX_Activity_11
+[Info] [1/2] Exporting Texture2D: sactx-512x512-DXT5-ActivityOVA_Packer-0deea346
+[Info] Finished exporting 2 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2803411749.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/2] Exporting Sprite: ActivityMarcelRemake_BangbooSkinVoucherBig
+[Info] [1/2] Exporting Texture2D: ActivityMarcelRemake_BangbooSkinVoucherBig
+[Info] Finished exporting 2 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2807138367.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 26 Avatars
+[Info] [0/6] Exporting Texture2D: VX_Activity_UU_45
+[Info] [1/6] Exporting Texture2D: VX_Activity_UU_46
+[Info] [2/6] Exporting Texture2D: VX_Activity_UU_47
+[Info] [3/6] Exporting Texture2D: VX_Activity_SH_02
+[Info] [4/6] Exporting Texture2D: VX_Activity_UU_49
+[Info] [5/6] Exporting Texture2D: VX_Activity_UU_48
+[Info] Finished exporting 6 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2815356811.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/4] Exporting Texture2D: ActivityLambGiftmask
+[Info] [0/4] Exporting Texture2D: ActivityLambGiftEffMask02
+[Info] [1/4] Exporting Texture2D: GeneralBgLight
+[Info] [2/4] Exporting Texture2D: GeneralBgLight
+[Info] Finished exporting 2 assets. 2 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2827972603.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/6] Exporting Texture2D: VX_Activity_UU_107
+[Info] [1/6] Exporting Texture2D: VX_Activity_UU_106
+[Info] [2/6] Exporting Texture2D: VX_Activity_UU_105
+[Info] [3/6] Exporting Texture2D: SideBarBg03Mask
+[Info] [4/6] Exporting Sprite: SideBarBg03Mask
+[Info] [5/6] Exporting Texture2D: SideBarBg03Mask
+[Info] Finished exporting 5 assets. 1 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2845209740.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 2 SeparateMeshes
+[Info] Found 33 Avatars
+[Info] [0/2] Exporting Texture2D: sactx-1024x1024-DXT5-ActivityQuestionsAnswer_Packer-a9a7622e
+[Info] [1/2] Exporting Texture2D: sactx-1024x1024-DXT5-ActivityQuestionsAnswer_Packer-a9a7622e
+[Info] Finished exporting 1 assets. 1 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2853407726.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/1] Exporting Texture2D: ChapterActivityBack
+[Info] Finished exporting 1 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2854446112.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 60 Avatars
+[Info] [0/6] Exporting Texture2D: ActivityReturnGiftDialog
+[Info] [1/6] Exporting TextAsset: ActivityReturnGiftDialog.atlas
+[Info] [2/6] Exporting TextAsset: ActivityReturnGiftDialog.skel
+[Info] [3/6] Exporting Texture2D: sactx-1024x1024-DXT5-ActivityReturnGift_Packer-8e295324
+[Info] [4/6] Exporting Texture2D: GeneralPageBG1
+[Info] [4/6] Exporting Texture2D: GeneralPageBG2
+[Info] Finished exporting 4 assets. 2 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2897211904.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 2 Avatars
+[Info] [0/3] Exporting TextAsset: UISpineYaoJiayin.atlas
+[Info] [1/3] Exporting TextAsset: UISpineYaoJiayin.skel
+[Info] [2/3] Exporting Texture2D: UISpine_Liuyin
+[Info] Finished exporting 3 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2906495359.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/30] Exporting Sprite: MainCity_Abyss
+[Info] [1/30] Exporting Texture2D: MainCity_Abyss
+[Info] [2/30] Exporting Sprite: MainCity_Abyss2
+[Info] [3/30] Exporting Texture2D: MainCity_Abyss2
+[Info] [4/30] Exporting Sprite: MainCity_BabelTower
+[Info] [5/30] Exporting Texture2D: MainCity_BabelTower
+[Info] [6/30] Exporting Texture2D: MainCity_BigBoss
+[Info] [7/30] Exporting Sprite: MainCity_BigBoss
+[Info] [8/30] Exporting Sprite: MainCity_DoubleElite
+[Info] [9/30] Exporting Texture2D: MainCity_DoubleElite
+[Info] [10/30] Exporting Texture2D: MainCity_HIASmallBoss
+[Info] [11/30] Exporting Sprite: MainCity_HIASmallBoss
+[Info] [12/30] Exporting Texture2D: MainCity_HIATraining
+[Info] [13/30] Exporting Sprite: MainCity_HIATraining
+[Info] [14/30] Exporting Texture2D: MainCity_HIAVR
+[Info] [15/30] Exporting Sprite: MainCity_HIAVR
+[Info] [16/30] Exporting Texture2D: MainCity_SixStreet
+[Info] [17/30] Exporting Sprite: MainCity_SixStreet
+[Info] [18/30] Exporting Texture2D: MainCity_TVinSixStreet
+[Info] [19/30] Exporting Sprite: MainCity_TVinSixStreet
+[Info] [20/30] Exporting Texture2D: MainCity_TVinWhiteField
+[Info] [21/30] Exporting Sprite: MainCity_TVinWhiteField
+[Info] [22/30] Exporting Sprite: MainCity_VRinSixStreet
+[Info] [23/30] Exporting Texture2D: MainCity_VRinSixStreet
+[Info] [24/30] Exporting Texture2D: MainCity_VRinWhiteField
+[Info] [25/30] Exporting Sprite: MainCity_VRinWhiteField
+[Info] [26/30] Exporting Sprite: MainCity_Video
+[Info] [27/30] Exporting Texture2D: MainCity_Video
+[Info] [28/30] Exporting Texture2D: MainCity_Zero
+[Info] [29/30] Exporting Sprite: MainCity_Zero
+[Info] Finished exporting 30 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2911693137.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/4] Exporting Sprite: ActivityFishIcon
+[Info] [1/4] Exporting Texture2D: ActivityFishIcon
+[Info] [2/4] Exporting Sprite: Activity_CheckinGame_Currency
+[Info] [2/4] Exporting Texture2D: Activity_CheckinGame_Currency
+[Info] Finished exporting 2 assets. 2 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2920714940.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/1] Exporting Texture2D: Sequence_LighterActivityToken_Normal
+[Info] Finished exporting 1 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2930485624.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 52 Avatars
+[Info] [0/15] Exporting Sprite: ActivityBanner2.7
+[Info] [1/15] Exporting Texture2D: ActivityBanner2.7
+[Info] [2/15] Exporting Sprite: ActivityBanner_Ver3_3
+[Info] [3/15] Exporting Texture2D: ActivityBanner_Ver3_3
+[Info] [4/15] Exporting Sprite: ActivityBanner_Ver3_4
+[Info] [5/15] Exporting Texture2D: ActivityBanner_Ver3_4
+[Info] [6/15] Exporting Sprite: ActivityCoreAwardBtn01
+[Info] [7/15] Exporting Texture2D: ActivityAvatarAwakenRoleJuFufu
+[Info] [8/15] Exporting Sprite: ActivityAvatarAwakenRoleJuFufu
+[Info] [9/15] Exporting Sprite: ActivityAvatarAwakenRoleVivian
+[Info] [10/15] Exporting Texture2D: ActivityAvatarAwakenRoleVivian
+[Info] [11/15] Exporting Sprite: BangbooMicroWebEvent45
+[Info] [12/15] Exporting Texture2D: BangbooMicroWebEvent45
+[Info] [13/15] Exporting Sprite: BangbooMicroWebEvent46
+[Info] [14/15] Exporting Texture2D: BangbooMicroWebEvent46
+[Info] Finished exporting 15 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2944991038.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 74 Avatars
+[Info] [0/22] Exporting Sprite: IconInteractingTimeColor01
+[Info] [0/22] Exporting Sprite: IconInteractingTimeColor03
+[Info] [0/22] Exporting Sprite: IconInteractingTimeColor04
+[Info] [0/22] Exporting Sprite: IconInteractingTimeColor02
+[Info] [0/22] Exporting Sprite: UrbanMapHUDLeftZenkovBg03
+[Info] [1/22] Exporting Sprite: UrbanMapLeftStarBg
+[Info] [2/22] Exporting Sprite: UrbanMapLeftLogBg
+[Info] [3/22] Exporting Sprite: UrbanMapLeftLogIcon
+[Info] [4/22] Exporting Sprite: UrbanMapLight
+[Info] [5/22] Exporting Sprite: UrbanMapLeftStarIcon
+[Info] [6/22] Exporting Sprite: ActivityTabBg02
+[Info] [6/22] Exporting Sprite: ActivityLimitedTimeIcon
+[Info] [6/22] Exporting Sprite: ActivityTabBg03
+[Info] [6/22] Exporting Sprite: ActivityLambGiftTips02
+[Info] [6/22] Exporting Texture2D: sactx-1024x1024-DXT5-Activity_Packer-ff17a6ee
+[Info] [7/22] Exporting Sprite: ActivityIconVideo
+[Info] [7/22] Exporting Sprite: ActivityTabBg01
+[Info] [7/22] Exporting Sprite: ActivityDoubleLogo
+[Info] [7/22] Exporting Sprite: ActivityTripleLogo
+[Info] [7/22] Exporting Sprite: ActivityStarIcon
+[Info] [7/22] Exporting Sprite: IconActivityCalendar
+[Info] [8/22] Exporting Sprite: ActivityPermanentIcon
+[Info] Finished exporting 8 assets. 14 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2970337920.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 158 Avatars
+[Info] [0/5] Exporting Texture2D: GeneralPageBG1
+[Info] [0/5] Exporting Texture2D: GeneralPageBG2
+[Info] [0/5] Exporting Texture2D: sactx-256x512-DXT5-BtnBg-89f98077
+[Info] [1/5] Exporting Sprite: Item_ActivityOverlordFeast_Coin01
+[Info] [2/5] Exporting Texture2D: Item_ActivityOverlordFeast_Coin01
+[Info] Finished exporting 3 assets. 2 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2980922054.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/40] Exporting Font: TiltWarp-Regular
+[Info] [1/40] Exporting Font: ZZZ_Special01
+[Info] [2/40] Exporting Texture2D: VX_ActivityLambGift_Color
+[Info] [3/40] Exporting Texture2D: ActivityLambGiftmask
+[Info] [3/40] Exporting Texture2D: ActivityLambGiftEffMask02
+[Info] [3/40] Exporting Sprite: ActivityLambGiftEffMask02
+[Info] [4/40] Exporting Texture2D: ActivityLambGiftEffMask02
+[Info] [4/40] Exporting Texture2D: ActivityLambGiftmask
+[Info] [4/40] Exporting Texture2D: ActivityLambGiftTopCover
+[Info] [5/40] Exporting Sprite: ActivityLambGiftTopCover
+[Info] [6/40] Exporting Texture2D: ActivityLambGiftTopCover
+[Info] [6/40] Exporting Texture2D: ActivityLambGiftSMask
+[Info] [7/40] Exporting Texture2D: ActivityLambGiftmask
+[Info] [7/40] Exporting Texture2D: ActivityLambGiftSMask
+[Info] [7/40] Exporting Sprite: ActivityLambGiftSMask
+[Info] [8/40] Exporting Texture2D: VX_ActivityLambGift_Color01
+[Info] [9/40] Exporting Texture2D: vx_activityLine
+[Info] [10/40] Exporting Texture2D: GroceryActivityRewardBg_Mask
+[Info] [11/40] Exporting Sprite: GroceryActivityRewardBg_Mask
+[Info] [12/40] Exporting Texture2D: GroceryActivityRewardBg_Mask
+[Info] [12/40] Exporting Texture2D: GroceryActivityRewardBg_Mask
+[Info] [12/40] Exporting Texture2D: ActivityGameplayBangboo_mask
+[Info] [12/40] Exporting Sprite: ActivityGameplayBangboo_mask
+[Info] [13/40] Exporting Texture2D: ActivityGameplayBangboo_mask
+[Info] [13/40] Exporting Texture2D: ActivityGameplayBangboo_mask03
+[Info] [13/40] Exporting Texture2D: ActivityGameplayBangboo_mask03
+[Info] [13/40] Exporting Sprite: ActivityGameplayBangboo_mask03
+[Info] [14/40] Exporting Texture2D: ActivityGameplayBangboo_Line01
+[Info] [14/40] Exporting Texture2D: ActivityGameplayBangboo_Line01
+[Info] [14/40] Exporting Sprite: ActivityGameplayBangboo_Line01
+[Info] [15/40] Exporting Texture2D: ActivityGameplayBangboo_line
+[Info] [15/40] Exporting Texture2D: ActivityGameplayBangboo_line
+[Info] [15/40] Exporting Sprite: ActivityGameplayBangboo_line
+[Info] [16/40] Exporting Texture2D: ActivityGameplayBangboo_mask04
+[Info] [16/40] Exporting Texture2D: ActivityGameplayBangboo_mask04
+[Info] [16/40] Exporting Sprite: ActivityGameplayBangboo_mask04
+[Info] [17/40] Exporting Texture2D: ActivityGameplayBangboo_mask03
+[Info] [17/40] Exporting Texture2D: VX_ActivityDengShengZhiJie_Quan
+[Info] [18/40] Exporting Texture2D: VX_ActivityDengShengZhiJie_Quan03
+[Info] [19/40] Exporting Texture2D: VX_ActivityDengShengZhiJie_Quan01
+[Info] Finished exporting 20 assets. 20 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\2989148859.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 29 Avatars
+[Info] [0/1] Exporting Texture2D: sactx-512x512-DXT5-ActivityOVA_Packer-087eee20
+[Info] Finished exporting 1 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\3000552036.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 26 Avatars
+[Info] [0/3] Exporting Texture2D: sactx-128x128-DXT5-FullScreen_Packer-95cc349f
+[Info] [1/3] Exporting Texture2D: sactx-128x32-DXT5-Timer-13d05f4d
+[Info] [2/3] Exporting Texture2D: sactx-256x128-DXT5-BuffIcon-b2bc4e54
+[Info] Finished exporting 3 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\3012911411.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 150 Avatars
+[Info] [0/39] Exporting Texture2D: sactx-512x256-DXT5-IconGeneralBuff_Packer-7fe418dd
+[Info] [1/39] Exporting Texture2D: sactx-512x256-DXT5-GeneralBtnIcon_Packer-81c3f94b
+[Info] [2/39] Exporting Texture2D: GeneralPageBG1
+[Info] [2/39] Exporting Texture2D: GeneralPageBG2
+[Info] [2/39] Exporting Texture2D: GeneralPageBG1
+[Info] [2/39] Exporting Texture2D: GeneralPageBG2
+[Info] [2/39] Exporting Texture2D: GeneralPageBG1
+[Info] [2/39] Exporting Texture2D: GeneralPageBG2
+[Info] [2/39] Exporting Texture2D: GeneralPageBG1
+[Info] [2/39] Exporting Sprite: GeneralPageBG1
+[Info] [3/39] Exporting Texture2D: GeneralPageBG2
+[Info] [3/39] Exporting Sprite: GeneralPageBG2
+[Info] [4/39] Exporting Sprite: GeneralBgLight
+[Info] [5/39] Exporting Texture2D: GeneralBgLight
+[Info] [5/39] Exporting Texture2D: GeneralNewHint
+[Info] [6/39] Exporting Texture2D: GeneralPageBG1
+[Info] [6/39] Exporting Texture2D: GeneralPageBG2
+[Info] [6/39] Exporting Texture2D: sactx-512x256-DXT5-GeneralItemTips_Packer-93dca5aa
+[Info] [7/39] Exporting Sprite: UrbanMapAreaRectBg
+[Info] [8/39] Exporting Sprite: UrbanMapHUDLeftZenkov03
+[Info] [9/39] Exporting Sprite: UrbanMapHUDBgLine03
+[Info] [10/39] Exporting Sprite: UrbanMapHUDLeftZenkovLight03
+[Info] [11/39] Exporting Sprite: UrbanMapAreaBg
+[Info] [12/39] Exporting Sprite: UrbanMapHUDBgLineMobile02
+[Info] [13/39] Exporting Sprite: MenuPanelBtn
+[Info] [14/39] Exporting Sprite: UrbanMapHUDLeftZenkovLight01
+[Info] [15/39] Exporting Sprite: UrbanMapHUDDirectionBg
+[Info] [16/39] Exporting Sprite: UrbanMapHUDLeftZenkovLight02
+[Info] [17/39] Exporting Sprite: UrbanMapHUDLeftZenkovBg02
+[Info] [18/39] Exporting Sprite: IconPauseBtn
+[Info] [19/39] Exporting Sprite: UrbanMapHUDBgLineMobile
+[Info] [20/39] Exporting Sprite: MenuPanelIcon
+[Info] [21/39] Exporting Sprite: IconPauseBtnBG
+[Info] [22/39] Exporting Sprite: UrbanMapHUDLeftZenkovBg
+[Info] [23/39] Exporting Sprite: UrbanMapHUDLeftZenkov01
+[Info] [24/39] Exporting Sprite: UrbanMapHUDLeftZenkov02
+[Info] [25/39] Exporting Sprite: UrbanMapHUDBg
+[Info] [26/39] Exporting Sprite: ActivityRewardBg_Small
+[Info] [27/39] Exporting Texture2D: ActivityRewardBg_Small
+[Info] Finished exporting 28 assets. 11 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\3018158475.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 106 Avatars
+[Info] [0/2] Exporting Texture2D: ActivityDetectiveEF
+[Info] [1/2] Exporting Sprite: ActivityDetectiveEF
+[Info] Finished exporting 2 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\3018729117.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 7 Avatars
+[Info] [0/16] Exporting Texture2D: UISpineCampusLead
+[Info] [1/16] Exporting TextAsset: UISpineCampusLead.atlas
+[Info] [2/16] Exporting TextAsset: UISpineCampusLead.skel
+[Info] [3/16] Exporting Texture2D: UISpineCampusLead_hand
+[Info] [4/16] Exporting TextAsset: UISpineCampusLead_hand.atlas
+[Info] [5/16] Exporting TextAsset: UISpineCampusLead_hand.skel
+[Info] [6/16] Exporting Texture2D: UISpine_Sunbringer_01
+[Info] [7/16] Exporting TextAsset: UISpine_Sunbringer_01.atlas
+[Info] [8/16] Exporting TextAsset: UISpine_Sunbringer_01.skel
+[Info] [9/16] Exporting Texture2D: UISpine_Lindverne_sword
+[Info] [10/16] Exporting TextAsset: UISpine_Lindverne_sword.atlas
+[Info] [11/16] Exporting TextAsset: UISpine_Lindverne_sword.skel
+[Info] [12/16] Exporting Texture2D: UISpine_Sunbringer_02
+[Info] [13/16] Exporting TextAsset: UISpine_Sunbringer_02.atlas
+[Info] [14/16] Exporting TextAsset: UISpine_Sunbringer_02.skel
+[Info] [15/16] Exporting Texture2D: UISpine_Lindverne
+[Info] Finished exporting 16 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\3024249139.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/3] Exporting Font: REEJI-CloudChaoCuHeiGBT
+[Info] [1/3] Exporting Font: Mont-Heavy
+[Info] [2/3] Exporting Font: REEJI-CloudChaoCuHeiGBT02
+[Info] Finished exporting 3 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\3031194073.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 1 Avatars
+[Info] [0/1] Exporting Texture2D: sactx-512x512-DXT5-ActivityCombatPause_Packer-4dce0245
+[Info] Finished exporting 1 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\3042857640.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/2] Exporting Texture2D: ActivityLivehouse_05
+[Info] [1/2] Exporting Sprite: ActivityLivehouse_05
+[Info] Finished exporting 2 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\3056003739.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 72 Avatars
+[Info] [0/4] Exporting Texture2D: VX_Activity_17
+[Info] [1/4] Exporting Sprite: SummerEventIcon
+[Info] [2/4] Exporting Texture2D: SummerEventIcon
+[Info] [3/4] Exporting Texture2D: sactx-1024x1024-DXT5-SummerEvent_Packer-4e30e80a
+[Info] Finished exporting 4 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\3062565464.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 20 Avatars
+[Info] [0/23] Exporting Texture2D: ActivityCoreAwardPic01
+[Info] [0/23] Exporting Sprite: ActivityCoreAwardPic01
+[Info] [0/23] Exporting Texture2D: ActivityCoreAwardTextBg
+[Info] [1/23] Exporting Sprite: ActivityCoreAwardTextBg
+[Info] [2/23] Exporting Sprite: ActivityCoreAwardPic01
+[Info] [2/23] Exporting Texture2D: ActivityCoreAwardPic01
+[Info] [2/23] Exporting Texture2D: ActivityCoreAwardPic02
+[Info] [2/23] Exporting Sprite: ActivityCoreAwardPic02
+[Info] [2/23] Exporting Texture2D: ActivityCoreCloseBg
+[Info] [3/23] Exporting Sprite: ActivityCoreCloseBg
+[Info] [4/23] Exporting Sprite: ActivityCoreCloseBg01
+[Info] [5/23] Exporting Texture2D: ActivityCoreCloseBg01
+[Info] [6/23] Exporting Sprite: ActivityTimeBg
+[Info] [7/23] Exporting Texture2D: ActivityTimeBg
+[Info] [8/23] Exporting Texture2D: ActivityCoreAwardPic01
+[Info] [8/23] Exporting Sprite: ActivityCoreAwardPic01
+[Info] [8/23] Exporting Texture2D: ActivityCoreAwardPic02
+[Info] [8/23] Exporting Sprite: ActivityCoreAwardPic02
+[Info] [8/23] Exporting Sprite: ActivityCoreAwardPic03
+[Info] [8/23] Exporting Texture2D: ActivityCoreAwardPic03
+[Info] [8/23] Exporting Texture2D: ActivityCoreRing
+[Info] [8/23] Exporting Sprite: ActivityCoreRing
+[Info] [8/23] Exporting Texture2D: sactx-512x512-DXT5-ActivityAnniversary_Packer-e7f99e89
+[Info] Finished exporting 9 assets. 14 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\3067819659.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 51 Avatars
+[Info] [0/4] Exporting Sprite: PauseBtn
+[Info] [1/4] Exporting Texture2D: PauseBtn
+[Info] [2/4] Exporting Texture2D: GeneralPageBG1
+[Info] [2/4] Exporting Texture2D: GeneralPageBG2
+[Info] Finished exporting 2 assets. 2 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\3102829808.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 6 Avatars
+[Info] [0/5] Exporting TextAsset: UISpine_Liuyin.atlas
+[Info] [1/5] Exporting TextAsset: UISpine_Liuyin.skel
+[Info] [2/5] Exporting TextAsset: UISpine_Aofeisi.skel
+[Info] [2/5] Exporting TextAsset: UISpine_Burnice.skel
+[Info] [2/5] Exporting TextAsset: UISpineCeasar.skel
+[Info] Finished exporting 2 assets. 3 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\3106201088.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 18 Avatars
+[Info] [0/10] Exporting Sprite: SideBar
+[Info] [0/10] Exporting Sprite: SideBarLine
+[Info] [0/10] Exporting Sprite: SideBarFg
+[Info] [1/10] Exporting Sprite: SideBarTop
+[Info] [1/10] Exporting Texture2D: SideBarTop
+[Info] [1/10] Exporting Sprite: SideBar_IconGlow01
+[Info] [2/10] Exporting Sprite: SideBar_IconGlow022
+[Info] [3/10] Exporting Sprite: SideBarBgGlow
+[Info] [4/10] Exporting Texture2D: SideBarBgGlow
+[Info] [5/10] Exporting Texture2D: RopeActivity03
+[Info] Finished exporting 6 assets. 4 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\3113336873.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/2] Exporting Sprite: YanagiActivityTokenBig
+[Info] [1/2] Exporting Texture2D: YanagiActivityTokenBig
+[Info] Finished exporting 2 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\3133136071.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 119 Avatars
+[Info] [0/12] Exporting Texture2D: GeneralPageBG1
+[Info] [0/12] Exporting Texture2D: GeneralPageBG2
+[Info] [0/12] Exporting Texture2D: GeneralPageBG1
+[Info] [0/12] Exporting Texture2D: GeneralPageBG2
+[Info] [0/12] Exporting Texture2D: GeneralPageBG1
+[Info] [0/12] Exporting Texture2D: GeneralPageBG2
+[Info] [0/12] Exporting Texture2D: GeneralPageBG1
+[Info] [0/12] Exporting Texture2D: GeneralPageBG2
+[Info] [0/12] Exporting Texture2D: sactx-1024x1024-DXT5-ActivityCamera_Packer-52ab5cb7
+[Info] [1/12] Exporting Texture2D: sactx-1024x1024-DXT5-ActivityCamera_Packer-603efba1
+[Info] [2/12] Exporting Sprite: ActivityCameraPhotoImg09
+[Info] [3/12] Exporting Texture2D: ActivityCameraPhotoImg09
+[Info] Finished exporting 4 assets. 8 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\3136205858.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/5] Exporting Texture2D: VX_Activity_16
+[Info] [1/5] Exporting Texture2D: VX_Activity_Star_01
+[Info] [2/5] Exporting Texture2D: VX_Activity_UU_04
+[Info] [3/5] Exporting Texture2D: VX_Activity_UU_05
+[Info] [4/5] Exporting Texture2D: VX_Activity_UU_07
+[Info] Finished exporting 5 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\3138473321.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 28 Avatars
+[Info] [0/3] Exporting Texture2D: GeneralPageBG1
+[Info] [0/3] Exporting Texture2D: GeneralPageBG2
+[Info] [0/3] Exporting Texture2D: sactx-1024x512-DXT5-ActivityMainLineSixIntro_Packer-964c5a83
+[Info] Finished exporting 1 assets. 2 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\3149716637.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 66 Avatars
+[Info] [0/11] Exporting Texture2D: GeneralPageBG1
+[Info] [0/11] Exporting Texture2D: GeneralPageBG2
+[Info] [0/11] Exporting Texture2D: GeneralPageBG1
+[Info] [0/11] Exporting Texture2D: GeneralPageBG2
+[Info] [0/11] Exporting Texture2D: GeneralPageBG1
+[Info] [0/11] Exporting Texture2D: GeneralPageBG2
+[Info] [0/11] Exporting Texture2D: GeneralPageBG1
+[Info] [0/11] Exporting Texture2D: GeneralPageBG2
+[Info] [0/11] Exporting Sprite: ActivityIcon02
+[Info] [0/11] Exporting Texture2D: sactx-1024x1024-DXT5-ActivitySchedule_Packer-8230ae50
+[Info] [1/11] Exporting Sprite: ActivityIcon
+[Info] Finished exporting 1 assets. 10 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\3159170575.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 13 Avatars
+[Info] [0/10] Exporting Sprite: ActivityYumoImg16
+[Info] [1/10] Exporting Texture2D: ActivityYumoImg16
+[Info] [2/10] Exporting Texture2D: ActivityYumoBg06
+[Info] [3/10] Exporting Sprite: ActivityYumoBg06
+[Info] [4/10] Exporting Sprite: ActivityYumoBg05
+[Info] [5/10] Exporting Texture2D: ActivityYumoBg05
+[Info] [6/10] Exporting Texture2D: ActivityYumoBg07
+[Info] [7/10] Exporting Sprite: ActivityYumoBg07
+[Info] [8/10] Exporting Texture2D: ActivityYumoBg10
+[Info] [9/10] Exporting Sprite: ActivityYumoBg10
+[Info] Finished exporting 10 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\3161022694.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/21] Exporting Sprite: ActivityCoreAwardBtn01
+[Info] [0/21] Exporting Sprite: BangbooRunActivityIcon01
+[Info] [1/21] Exporting Texture2D: BangbooRunActivityIcon01
+[Info] [2/21] Exporting Sprite: BangbooRunActivityIcon02
+[Info] [3/21] Exporting Texture2D: BangbooRunActivityIcon02
+[Info] [4/21] Exporting Sprite: BangbooRunActivityIcon03
+[Info] [5/21] Exporting Texture2D: BangbooRunActivityIcon03
+[Info] [6/21] Exporting Sprite: BangbooRunActivityIcon04
+[Info] [7/21] Exporting Texture2D: BangbooRunActivityIcon04
+[Info] [8/21] Exporting Texture2D: BangbooRunActivityIcon05
+[Info] [9/21] Exporting Sprite: BangbooRunActivityIcon05
+[Info] [10/21] Exporting Sprite: BangbooRunActivityIcon06
+[Info] [11/21] Exporting Texture2D: BangbooRunActivityIcon06
+[Info] [12/21] Exporting Texture2D: BangbooRunActivityIcon07
+[Info] [13/21] Exporting Sprite: BangbooRunActivityIcon07
+[Info] [14/21] Exporting Sprite: BangbooRunActivityIcon08
+[Info] [15/21] Exporting Texture2D: BangbooRunActivityIcon08
+[Info] [16/21] Exporting Sprite: BangbooRunActivityIcon09
+[Info] [17/21] Exporting Texture2D: BangbooRunActivityIcon09
+[Info] [18/21] Exporting Texture2D: BangbooRunActivityIcon10
+[Info] [19/21] Exporting Sprite: BangbooRunActivityIcon10
+[Info] Finished exporting 20 assets. 1 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\3169260330.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 24 Avatars
+[Info] [0/6] Exporting Texture2D: GeneralPageBG1
+[Info] [0/6] Exporting Texture2D: GeneralPageBG2
+[Info] [0/6] Exporting Sprite: ActivityRewardNoprogressBg
+[Info] [1/6] Exporting Texture2D: ActivityRewardNoprogressBg
+[Info] [2/6] Exporting Texture2D: MainCityControlBG
+[Info] [3/6] Exporting Sprite: MainCityControlBG
+[Info] Finished exporting 4 assets. 2 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\3204866238.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 3 Avatars
+[Info] [0/3] Exporting Texture2D: UISpine_Robin
+[Info] [1/3] Exporting TextAsset: UISpine_Robin.atlas
+[Info] [2/3] Exporting TextAsset: UISpine_Robin.skel
+[Info] Finished exporting 3 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\3218073985.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 1 Avatars
+[Info] [0/4] Exporting TextAsset: UISpine_Vivian.atlas
+[Info] [1/4] Exporting TextAsset: UISpine_Vivian.skel
+[Info] [1/4] Exporting Texture2D: UISpineYanagi
+[Info] [2/4] Exporting TextAsset: UISpineYanagi.atlas
+[Info] Finished exporting 3 assets. 1 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\3223652116.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 20 Avatars
+[Info] [0/14] Exporting Texture2D: ActivityCoreAwardPic01
+[Info] [0/14] Exporting Sprite: ActivityCoreAwardPic01
+[Info] [0/14] Exporting Texture2D: ActivityCoreAwardTag01
+[Info] [1/14] Exporting Sprite: ActivityCoreAwardTag01
+[Info] [1/14] Exporting Texture2D: ActivityCoreAwardTextBg
+[Info] [1/14] Exporting Sprite: ActivityCoreAwardTextBg
+[Info] [1/14] Exporting Texture2D: ActivityCoreRing
+[Info] [1/14] Exporting Sprite: ActivityCoreRing
+[Info] [1/14] Exporting Texture2D: ActivityCoreCloseBg
+[Info] [1/14] Exporting Sprite: ActivityCoreCloseBg
+[Info] [1/14] Exporting Sprite: ActivityCoreCloseBg01
+[Info] [1/14] Exporting Texture2D: ActivityCoreCloseBg01
+[Info] [1/14] Exporting Sprite: ActivityTimeBg
+[Info] [1/14] Exporting Texture2D: ActivityTimeBg
+[Info] Finished exporting 1 assets. 13 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\3232617400.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/18] Exporting Texture2D: ActivityGoldenWeekCB2Bg
+[Info] [1/18] Exporting Sprite: ActivityGoldenWeekCB2Bg
+[Info] [2/18] Exporting Sprite: ActivityIcon_Announcement
+[Info] [3/18] Exporting Texture2D: ActivityIcon_Announcement
+[Info] [4/18] Exporting Sprite: ActivityIcon_Double
+[Info] [5/18] Exporting Texture2D: ActivityIcon_Double
+[Info] [6/18] Exporting Texture2D: ActivityIcon_Event
+[Info] [7/18] Exporting Sprite: ActivityIcon_Event
+[Info] [8/18] Exporting Sprite: ActivityIcon_Gift
+[Info] [9/18] Exporting Texture2D: ActivityIcon_Gift
+[Info] [10/18] Exporting Texture2D: ActivityIcon_SignIn
+[Info] [11/18] Exporting Sprite: ActivityIcon_SignIn
+[Info] [12/18] Exporting Sprite: ActivityIcon_Task
+[Info] [13/18] Exporting Texture2D: ActivityIcon_Task
+[Info] [14/18] Exporting Sprite: ActivityBangBooBanner
+[Info] [15/18] Exporting Texture2D: ActivityBangBooBanner
+[Info] [16/18] Exporting Sprite: ActivityHollowZeroBanner
+[Info] [17/18] Exporting Texture2D: ActivityHollowZeroBanner
+[Info] Finished exporting 18 assets.
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\3260937932.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/28] Exporting Texture2D: ActivityDailyCheckHIATokenBig
+[Info] [1/28] Exporting Sprite: ActivityDailyCheckHIATokenBig
+[Info] [2/28] Exporting Sprite: ActivityMonsterFantasyBig
+[Info] [3/28] Exporting Texture2D: ActivityMonsterFantasyBig
+[Info] [4/28] Exporting Texture2D: ActivityMonsterFantasySmall
+[Info] [5/28] Exporting Sprite: ActivityMonsterFantasySmall
+[Info] [6/28] Exporting Sprite: ActivityGeneralImg127
+[Info] [7/28] Exporting Texture2D: ActivityGeneralImg127
+[Info] [8/28] Exporting Sprite: ActivityGeneralImg13
+[Info] [9/28] Exporting Texture2D: ActivityGeneralImg13
+[Info] [10/28] Exporting Sprite: ActivityGeneralImg158
+[Info] [11/28] Exporting Texture2D: ActivityGeneralImg158
+[Info] [12/28] Exporting Sprite: ActivityGeneralImg168
+[Info] [13/28] Exporting Texture2D: ActivityGeneralImg168
+[Info] [14/28] Exporting Sprite: ActivityGeneralImg189
+[Info] [15/28] Exporting Texture2D: ActivityGeneralImg189
+[Info] [16/28] Exporting Sprite: ActivityGeneralImg196
+[Info] [16/28] Exporting Texture2D: ActivityGeneralImg196
+[Info] [16/28] Exporting Sprite: ActivityGeneralImg1_3_CN
+[Info] [17/28] Exporting Texture2D: ActivityGeneralImg1_3_CN
+[Info] [18/28] Exporting Sprite: ActivityGeneralImg1_Cn
+[Info] [19/28] Exporting Texture2D: ActivityGeneralImg1_Cn
+[Info] [20/28] Exporting Sprite: ActivityGeneralImg203
+[Info] [21/28] Exporting Texture2D: ActivityGeneralImg203
+[Info] [22/28] Exporting Sprite: ActivityGeneralImg204
+[Info] [23/28] Exporting Texture2D: ActivityGeneralImg204
+[Info] [24/28] Exporting Texture2D: ActivityGeneralImg205
+[Info] [25/28] Exporting Sprite: ActivityGeneralImg205
+[Info] Finished exporting 26 assets. 2 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\3262550259.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 67 Avatars
+[Info] [0/6] Exporting Texture2D: sactx-512x512-DXT5-ActivityAngelsRunErrands_Packer-53b0b611
+[Info] [1/6] Exporting Texture2D: sactx-1024x1024-DXT5-ActivityAngelsRunErrands-97acd51d
+[Info] [2/6] Exporting Texture2D: sactx-1024x1024-DXT5-ActivityAngelsRunErrands-97acd51d
+[Info] [2/6] Exporting Texture2D: sactx-1024x1024-DXT5-ActivityAngelsRunErrands-97acd51d
+[Info] [2/6] Exporting Texture2D: sactx-1024x1024-DXT5-ActivityAngelsRunErrands-97acd51d
+[Info] [2/6] Exporting Texture2D: sactx-1024x1024-DXT5-ActivityAngelsRunErrands-97acd51d
+[Info] Finished exporting 2 assets. 4 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\3275740980.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 19 Avatars
+[Info] [0/11] Exporting Texture2D: sactx-1024x1024-DXT5-ActivityRestaurantBg_Packer-d86d0d8e
+[Info] [1/11] Exporting Texture2D: sactx-512x512-DXT5-ActivityRestaurantBg_Packer-d86d0d8e
+[Info] [2/11] Exporting Texture2D: sactx-512x512-DXT5-LevelBtn-2a5a2447
+[Info] [3/11] Exporting Texture2D: sactx-1024x1024-DXT5-ActivityArpeggio_Packer-6a6a1a9b
+[Info] [4/11] Exporting Texture2D: sactx-1024x1024-DXT5-ActivityArpeggio_Packer-6a6a1a9b
+[Info] [4/11] Exporting Texture2D: VX_Activity_UU_22
+[Info] [5/11] Exporting Texture2D: VX_Activity_UU_26
+[Info] [6/11] Exporting Texture2D: sactx-1024x1024-DXT5-ActivityOVALighterBg_Packer-593e8725
+[Info] [7/11] Exporting Texture2D: sactx-1024x1024-DXT5-ActivityOVALighterBg_Packer-593e8725
+[Info] [7/11] Exporting Texture2D: sactx-1024x1024-DXT5-ActivityOVALighterBg_Packer-593e8725
+[Info] [7/11] Exporting Texture2D: sactx-512x512-DXT5-ActivityCombatPause_Packer-e422697c
+[Info] Finished exporting 8 assets. 3 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\3283347662.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 29 Avatars
+[Info] [0/6] Exporting Texture2D: sactx-512x1024-DXT5-Activity01-17890337
+[Info] [1/6] Exporting Sprite: SideBar
+[Info] [1/6] Exporting Sprite: SideBarLine
+[Info] [1/6] Exporting Sprite: SideBar_IconEmpty
+[Info] [1/6] Exporting Texture2D: SideBarBg05
+[Info] [2/6] Exporting Sprite: SideBarBg05
+[Info] Finished exporting 3 assets. 3 assets skipped (not extractable or files already exist)
+[Info] Resolving Dependencies...
+[Info] Loading D:\UE-Portfolio\output\ZZZ-UI\_staging_20261219-215045\batch_02\3296954073.blk
+[Info] Read assets...
+[Info] Process Assets...
+[Info] Found 0 SeparateMeshes
+[Info] Found 0 Avatars
+[Info] [0/20] Exporting Sprite: PhotoActivityPic01
+[Info] [1/20] Exporting Texture2D: PhotoActivityPic01
+[Info] [2/20] Exporting Texture2D: PhotoActivityPic02
+[Info] [3/20] Exporting Sprite: PhotoActivityPic02
+[Info] [4/20] Exporting Sprite: PhotoActivityPic03
+[Info] [5/20] Exporting Texture2D: PhotoActivityPic03
+[Info] [6/20] Exporting Texture2D: PhotoActivityPic04
+[Info] [7/20] Exporting Sprite: PhotoActivityPic04
+[Info] [8/20] Exporting Texture2D: PhotoActivityPic05
+[Info] [9/20] Exporting Sprite: PhotoActivityPic05
+[Info] [10/20] Exporting Texture2D: PhotoActivityPic06
+[Info] [11/20] Exporting Sprite: PhotoActivityPic06
+[Info] [12/20] Exporting Texture2D: PhotoActivityPic07
+[Info] [13/20] Exporting Sprite: PhotoActivityPic07
+[Info] [14/20] Exporting Texture2D: PhotoActivityPic08
+[Info] [15/20] Exporting Sprite: PhotoActivityPic08
+[Info] [16/20] Exporting Sprite: PhotoActivityPic09
+[Info] [17/20] Exporting Texture2D: PhotoActivityPic09
+[Info] [18/20] Exporting Texture2D: PhotoActivityPic10
+[Info] [19/20] Exporting Sprite: PhotoActivityPic10
+[Info] Finished exporting 20 assets.

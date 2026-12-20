@@ -1,0 +1,133 @@
+{
+  "m_Components": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 2379116076311814657,
+      "Name": "",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 9065895857153145064,
+      "Name": "",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8177216416479753435,
+      "Name": "UIControlReference",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8433294213413389726,
+      "Name": "MonoInputActionConfig",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 314693173157908535,
+      "Name": "UIControllerExtension",
+      "IsNull": false
+    }
+  ],
+  "m_Name": "SettingPage",
+  "m_Transform": {
+    "m_LocalRotation": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0,
+      "W": 1.0
+    },
+    "m_LocalPosition": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "m_LocalScale": {
+      "X": 1.0,
+      "Y": 1.0,
+      "Z": 1.0
+    },
+    "m_Children": [
+      {
+        "m_FileID": 0,
+        "m_PathID": 3371104955937549612,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 5048634554128018789,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 5465996755221463978,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -559486947903638845,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -2503444880984127283,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -8893786928777332841,
+        "Name": "",
+        "IsNull": false
+      }
+    ],
+    "m_Father": {
+      "m_FileID": 0,
+      "m_PathID": 0,
+      "Name": "",
+      "IsNull": true
+    },
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": -6596138340965680416,
+      "Name": "SettingPage",
+      "IsNull": false
+    },
+    "Name": ""
+  },
+  "m_MeshRenderer": null,
+  "m_MeshFilter": null,
+  "m_SkinnedMeshRenderer": null,
+  "m_Animator": null,
+  "m_Animation": {
+    "m_Animations": [
+      {
+        "m_FileID": 19,
+        "m_PathID": -1305910435336322136,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 20,
+        "m_PathID": -8533944198752947892,
+        "Name": "",
+        "IsNull": false
+      }
+    ],
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": -6596138340965680416,
+      "Name": "SettingPage",
+      "IsNull": false
+    },
+    "Name": ""
+  },
+  "Name": "SettingPage"
+}

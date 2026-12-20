@@ -1,0 +1,66 @@
+{
+  "scope": "all_visual",
+  "run_id": "20261219-215045",
+  "elapsed_seconds": 301.49,
+  "selected_items": 3095,
+  "extracted_files": 3093,
+  "extracted_catalog_items": 3093,
+  "extracted_sibling_extras": 0,
+  "missing_items": 2,
+  "unmapped_outputs": 0,
+  "readable_fail_count": 0,
+  "total_bytes": 990577323,
+  "unique_blocks_copied": 333,
+  "batches": 4,
+  "by_group": {
+    "street_hud": 307,
+    "esc_main_menu": 89,
+    "activity_overview_detail": 2465,
+    "shared_components": 232
+  },
+  "by_group_and_type": {
+    "street_hud|Sprite": 183,
+    "street_hud|Texture2D": 124,
+    "esc_main_menu|Sprite": 66,
+    "esc_main_menu|Texture2D": 23,
+    "activity_overview_detail|Sprite": 1202,
+    "activity_overview_detail|TextAsset": 31,
+    "activity_overview_detail|Texture2D": 1232,
+    "shared_components|Font": 28,
+    "shared_components|Sprite": 9,
+    "shared_components|TextAsset": 108,
+    "shared_components|Texture2D": 87
+  },
+  "by_group_and_confidence": {
+    "street_hud|high": 14,
+    "street_hud|to_confirm": 293,
+    "esc_main_menu|high": 6,
+    "esc_main_menu|to_confirm": 83,
+    "activity_overview_detail|high": 358,
+    "activity_overview_detail|to_confirm": 2107,
+    "shared_components|high": 51,
+    "shared_components|to_confirm": 181
+  },
+  "by_category": {
+    "other": 1052,
+    "panel_background": 686,
+    "illustration": 398,
+    "icon": 258,
+    "card_list": 205,
+    "ui_spine": 194,
+    "sprite_atlas": 126,
+    "button_tab": 65,
+    "poster_banner": 58,
+    "font": 28,
+    "text_label": 23
+  },
+  "missing_by_type": {
+    "Font": 2
+  },
+  "missing_by_group": {
+    "shared_components": 2
+  },
+  "spine_bundles": 69,
+  "spine_bundles_complete": 69,
+  "spine_bundles_incomplete": []
+}

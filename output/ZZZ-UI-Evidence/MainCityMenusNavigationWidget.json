@@ -1,0 +1,86 @@
+{
+  "m_Components": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -215686307651822690,
+      "Name": "",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3604099182482756460,
+      "Name": "",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6629281603209572774,
+      "Name": "Image",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2140464556472000068,
+      "Name": "UIControlReference",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7294782125135129186,
+      "Name": "MonoGamepadSelectable",
+      "IsNull": false
+    }
+  ],
+  "m_Name": "MainCityMenusNavigationWidget",
+  "m_Transform": {
+    "m_LocalRotation": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0,
+      "W": 1.0
+    },
+    "m_LocalPosition": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "m_LocalScale": {
+      "X": 1.0,
+      "Y": 1.0,
+      "Z": 1.0
+    },
+    "m_Children": [
+      {
+        "m_FileID": 0,
+        "m_PathID": 9098194744510408480,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -4099819596378378773,
+        "Name": "",
+        "IsNull": false
+      }
+    ],
+    "m_Father": {
+      "m_FileID": 0,
+      "m_PathID": 0,
+      "Name": "",
+      "IsNull": true
+    },
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 3583669784584799696,
+      "Name": "MainCityMenusNavigationWidget",
+      "IsNull": false
+    },
+    "Name": ""
+  },
+  "m_MeshRenderer": null,
+  "m_MeshFilter": null,
+  "m_SkinnedMeshRenderer": null,
+  "m_Animator": null,
+  "m_Animation": null,
+  "Name": "MainCityMenusNavigationWidget"
+}

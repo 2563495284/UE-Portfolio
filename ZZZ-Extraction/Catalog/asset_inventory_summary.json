@@ -1,0 +1,30 @@
+{
+  "game_version": "CNPRODWin3.4.0",
+  "source_game_data_revision": 20542020,
+  "blocks_scanned": 12214,
+  "asset_entries_total": 11106889,
+  "entries_by_type": {
+    "Texture2D": 100041,
+    "Material": 105530,
+    "Mesh": 200149,
+    "MonoBehaviour": 10442965,
+    "Sprite": 49318,
+    "TextAsset": 59181,
+    "Animator": 77620,
+    "AnimationClip": 70267,
+    "Shader": 1766,
+    "Font": 52
+  },
+  "unique_names_by_type": {
+    "Texture2D": 77686,
+    "Material": 75411,
+    "Mesh": 139342,
+    "Sprite": 35152,
+    "TextAsset": 52092,
+    "Animator": 11365,
+    "AnimationClip": 42433,
+    "Shader": 514,
+    "Font": 30
+  },
+  "note": "Counts are AssetMap entries, not unique exported files. MonoBehaviour entries are mostly internal data and were not materialized."
+}

@@ -1,0 +1,163 @@
+{
+  "m_Components": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 2165608111186922073,
+      "Name": "",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4894920176295894557,
+      "Name": "",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5441945935157523369,
+      "Name": "GraphicCast",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3717166385790232812,
+      "Name": "UIBlurFlag",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -9061270178901764268,
+      "Name": "",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2203769205716833653,
+      "Name": "UIButtonEx",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 722013791355843090,
+      "Name": "MonoInputActionConfig",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8760830548120048530,
+      "Name": "UIControlReference",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3417740624552624935,
+      "Name": "UIControllerExtension",
+      "IsNull": false
+    }
+  ],
+  "m_Name": "ActivityNormalPage",
+  "m_Transform": {
+    "m_LocalRotation": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0,
+      "W": 1.0
+    },
+    "m_LocalPosition": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "m_LocalScale": {
+      "X": 1.0,
+      "Y": 1.0,
+      "Z": 1.0
+    },
+    "m_Children": [
+      {
+        "m_FileID": 0,
+        "m_PathID": 5952050419710003466,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 8353276836122973928,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 3312007997016231706,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 399515991899817833,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 7418210146880138050,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 2930190804649243727,
+        "Name": "",
+        "IsNull": false
+      }
+    ],
+    "m_Father": {
+      "m_FileID": 0,
+      "m_PathID": 0,
+      "Name": "",
+      "IsNull": true
+    },
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 5960482007021365714,
+      "Name": "ActivityNormalPage",
+      "IsNull": false
+    },
+    "Name": ""
+  },
+  "m_MeshRenderer": null,
+  "m_MeshFilter": null,
+  "m_SkinnedMeshRenderer": null,
+  "m_Animator": null,
+  "m_Animation": {
+    "m_Animations": [
+      {
+        "m_FileID": 3,
+        "m_PathID": -6452457579170310112,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 2,
+        "m_PathID": -1000755221033157226,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 4,
+        "m_PathID": -9058679204511849157,
+        "Name": "",
+        "IsNull": false
+      }
+    ],
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 5960482007021365714,
+      "Name": "ActivityNormalPage",
+      "IsNull": false
+    },
+    "Name": ""
+  },
+  "Name": "ActivityNormalPage"
+}

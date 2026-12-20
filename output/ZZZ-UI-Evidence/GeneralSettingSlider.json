@@ -1,0 +1,98 @@
+{
+  "m_Components": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -595714791148106308,
+      "Name": "",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 373870765790561339,
+      "Name": "MonoGamepadSelectable",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4248380673225288022,
+      "Name": "MonoGamepadSlider",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2102404933306947751,
+      "Name": "UIControlReference",
+      "IsNull": false
+    }
+  ],
+  "m_Name": "GeneralSettingSlider",
+  "m_Transform": {
+    "m_LocalRotation": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0,
+      "W": 1.0
+    },
+    "m_LocalPosition": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "m_LocalScale": {
+      "X": 1.0,
+      "Y": 1.0,
+      "Z": 1.0
+    },
+    "m_Children": [
+      {
+        "m_FileID": 0,
+        "m_PathID": -65130534159146543,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 2073774153308735337,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 6163946517225927613,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 6843658869713562238,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -7201205136838609873,
+        "Name": "",
+        "IsNull": false
+      }
+    ],
+    "m_Father": {
+      "m_FileID": 0,
+      "m_PathID": 0,
+      "Name": "",
+      "IsNull": true
+    },
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": -6648918074621874373,
+      "Name": "GeneralSettingSlider",
+      "IsNull": false
+    },
+    "Name": ""
+  },
+  "m_MeshRenderer": null,
+  "m_MeshFilter": null,
+  "m_SkinnedMeshRenderer": null,
+  "m_Animator": null,
+  "m_Animation": null,
+  "Name": "GeneralSettingSlider"
+}

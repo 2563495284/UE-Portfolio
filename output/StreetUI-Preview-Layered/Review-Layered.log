@@ -1,0 +1,48 @@
+﻿LogCsvProfiler: Display: Metadata set : commandline="" D:\UE-Portfolio\Portfolio\Portfolio.uproject -game -windowed -ResX=1440 -ResY=810 -NoSplash -NoScreenMessages -DisablePlugins=ModelContextProtocol,MCPClientToolset,ToolsetRegistry -ExecCmds=t.MaxFPS 90 -StreetReview""
+LogInit: Command Line: -windowed -ResX=1440 -ResY=810 -NoSplash -NoScreenMessages -DisablePlugins=ModelContextProtocol,MCPClientToolset,ToolsetRegistry -ExecCmds=t.MaxFPS 90 -StreetReview -game
+[2026.12.20-19.47.13:851][  0]LogTemp: Display: StreetUI activated 0
+[2026.12.20-19.47.14:760][132]LogTemp: Display: StreetReview 1 PASS
+[2026.12.20-19.47.15:333][190]LogTemp: Display: StreetUI activated 1
+[2026.12.20-19.47.15:881][394]LogTemp: Display: StreetReview 3 PASS
+[2026.12.20-19.47.16:436][572]LogTemp: Display: StreetUI activated 2
+[2026.12.20-19.47.16:985][773]LogTemp: Display: StreetReview 5 PASS
+[2026.12.20-19.47.18:089][179]LogTemp: Display: StreetReview 7 PASS
+[2026.12.20-19.47.19:191][590]LogTemp: Display: StreetReview 9 PASS
+[2026.12.20-19.47.20:294][995]LogTemp: Display: StreetReview 11 PASS
+[2026.12.20-19.47.21:397][403]LogTemp: Display: StreetReview 13 PASS
+[2026.12.20-19.47.22:498][793]LogTemp: Display: StreetReview 15 PASS
+[2026.12.20-19.47.23:050][  7]LogTemp: Display: StreetUI activated 1
+[2026.12.20-19.47.23:599][223]LogTemp: Display: StreetReview 17 PASS
+[2026.12.20-19.47.24:154][443]LogTemp: Display: StreetUI activated 2
+[2026.12.20-19.47.24:703][642]LogTemp: Display: StreetReview 19 PASS
+[2026.12.20-19.47.25:254][844]LogTemp: Display: StreetUI activated 1
+[2026.12.20-19.47.26:356][295]LogTemp: Display: StreetReview 22 PASS
+[2026.12.20-19.47.26:908][521]LogTemp: Display: StreetReview pointer X=330.000 Y=183.000 -> SButton
+[2026.12.20-19.47.26:909][521]LogTemp: Display: StreetUI activated 1
+[2026.12.20-19.47.27:459][753]LogTemp: Display: StreetReview pointer X=1252.500 Y=381.000 -> SButton
+[2026.12.20-19.47.27:460][753]LogTemp: Display: StreetUI activated 2
+[2026.12.20-19.47.28:010][980]LogTemp: Display: StreetReview pointer X=474.750 Y=640.500 -> SButton
+[2026.12.20-19.47.28:561][208]LogTemp: Display: StreetReview 26 PASS
+[2026.12.20-19.47.29:112][435]LogTemp: Display: StreetReview pointer X=337.500 Y=171.750 -> SButton
+[2026.12.20-19.47.29:112][435]LogTemp: Display: StreetUI activated 1
+[2026.12.20-19.47.29:663][664]LogTemp: Display: StreetReview 28 PASS
+[2026.12.20-19.47.29:663][664]LogTemp: Display: StreetUI activated 2
+[2026.12.20-19.47.30:213][895]LogTemp: Display: StreetReview 29 PASS
+[2026.12.20-19.47.31:315][328]LogTemp: Display: StreetReview 31 PASS
+[2026.12.20-19.47.31:867][558]LogTemp: Display: StreetUI activated 1
+[2026.12.20-19.47.32:418][790]LogTemp: Display: StreetReview 33 PASS
+[2026.12.20-19.47.33:521][266]LogTemp: Display: StreetReview 35 PASS
+[2026.12.20-19.47.34:073][501]LogTemp: Display: StreetUI activated 1
+[2026.12.20-19.47.34:622][737]LogTemp: Display: StreetReview 37 PASS
+[2026.12.20-19.47.35:173][960]LogTemp: Display: StreetReview pointer X=1485.000 Y=561.000 -> SButton
+[2026.12.20-19.47.35:175][960]LogTemp: Display: StreetUI activated 3
+[2026.12.20-19.47.35:724][192]LogTemp: Display: StreetReview 39 PASS
+[2026.12.20-19.47.36:277][405]LogTemp: Display: StreetReview setting 40 PASS
+[2026.12.20-19.47.36:829][608]LogTemp: Display: StreetUI activated 4
+[2026.12.20-19.47.37:379][830]LogTemp: Display: StreetReview 42 PASS
+[2026.12.20-19.47.38:482][263]LogTemp: Display: StreetReview 44 PASS
+[2026.12.20-19.47.38:482][263]LogTemp: Display: StreetReview setting 44 PASS
+[2026.12.20-19.47.39:031][473]LogTemp: Display: StreetReview pointer X=337.500 Y=171.750 -> SButton
+[2026.12.20-19.47.39:032][473]LogTemp: Display: StreetUI activated 1
+[2026.12.20-19.47.39:583][704]LogTemp: Display: StreetReview 46 PASS
+[2026.12.20-19.47.40:687][166]LogTemp: Display: StreetReview 48 PASS

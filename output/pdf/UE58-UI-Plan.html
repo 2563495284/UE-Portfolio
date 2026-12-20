@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>从街区到活动 · UE 5.8 界面实现方案</title>
+<style>
+@page{size:1280px 920px;margin:0}
+*{box-sizing:border-box}
+:root{--ink:#171a1b;--muted:#536061;--acid:#daff3b;--teal:#006c62;--rule:#c8cfcd;--paper:#f8f9f5;--hot:#ff7648}
+body{margin:0;background:#d5d8d6;color:var(--ink);font:18px/1.6 'Microsoft YaHei',sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+section{width:1280px;height:920px;padding:40px 60px 62px;position:relative;margin:24px auto;background:var(--paper);break-after:page}
+section:last-child{break-after:auto}
+@media print{body{background:#fff}section{margin:0}}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between}
+header,footer,.label,.code,.step{font:700 15px/1.4 'Segoe UI','Microsoft YaHei',sans-serif;letter-spacing:1.35px}
+header{border-bottom:2px solid;padding-bottom:13px}header b:before{content:"";display:inline-block;vertical-align:-2px;background:var(--ink);width:8px;height:15px;transform:skew(-18deg);margin:0 25px 0 3px;box-shadow:11px 0 var(--ink)}
+footer{position:absolute;bottom:24px;left:60px;right:60px;color:var(--muted);border-top:1px solid var(--rule);padding-top:10px;font-size:13px}
+h1,h2,h3,p{margin:0}h1{font-size:60px;letter-spacing:-2px;line-height:1.28}h2{font-size:39px;line-height:1.24;margin:21px 0 8px;letter-spacing:-1.2px}h3{font-size:22px;line-height:1.35;margin:0 0 8px}p{color:#364343}
+.lead{font-size:20px;color:var(--muted);margin-bottom:23px}
+.label{color:var(--teal);margin-bottom:10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.rule{border-top:2px solid var(--ink);padding-top:14px}
+.band{padding:18px 23px;background:var(--ink);color:white}
+.band p,.band .label{color:#d1d9d9}
+.band b,.band strong{color:var(--acid)}
+.note{border-left:6px solid var(--teal);padding:10px 18px;background:#e4eeea}
+table{width:100%;border-collapse:collapse;font-size:16.5px;line-height:1.48}
+th,td{text-align:left;padding:7px 13px;vertical-align:top;border-bottom:1px solid var(--rule)}
+th{background:var(--ink);color:white;font-size:16px}
+td:first-child{font-weight:700;white-space:nowrap;color:var(--teal)}
+code{font:600 .94em Consolas,monospace;color:#124e49}
+small,.small{font-size:15px;line-height:1.65;color:var(--muted)}
+a{color:var(--teal);text-decoration:underline;text-underline-offset:3px}
+mark{background:var(--acid);padding:0 6px}
+kbd{font:700 .9em 'Segoe UI';border:1px solid #959e9b;border-bottom-width:2px;border-radius:5px;padding:0 6px;color:var(--ink);background:#fff}
+.flow{display:grid;grid-template-columns:1fr 112px 1fr 112px 1fr;align-items:center;background:var(--ink);color:white;padding:28px 32px;margin:26px 0}
+.flow .label{color:var(--acid)}.flow h3{font-size:27px}.flow p{color:#d7dddb;font-size:16px}.link{text-align:center;margin:0 20px 0 -18px;color:#c8cfcd;font-size:15px}.link i{display:block;line-height:1;font-size:30px;color:var(--acid)}
+.caption{font-size:15px;display:flex;justify-content:space-between;color:var(--muted);margin:8px 0 20px}
+.screen{position:relative;isolation:isolate;overflow:hidden;width:100%;aspect-ratio:16/9;background:#343d40;color:white;line-height:1.35;font-size:15px}
+.street{position:absolute;width:100%;height:100%;inset:0;z-index:-1}
+.pill{background:var(--ink);border-radius:30px;color:white;display:inline-block;padding:6px 14px;font-weight:bold}
+.lime{background:var(--acid)!important;color:var(--ink)!important}
+.slant{transform:skew(-8deg);border-radius:7px;padding:9px 13px;font-weight:bold}
+.screen .label{font-size:12px;color:inherit;letter-spacing:1px}
+.menu{position:absolute;right:0;width:54%;height:100%;top:0;background:#191b1c;clip-path:polygon(14% 0,100% 0,100% 100%,0 100%);padding:21px 18px 0 53px}
+.iconrow{display:flex;gap:7px}.iconrow i{width:27px;height:27px;background:var(--ink);border:2px solid #fff;border-radius:50%;display:grid;place-content:center;font:700 12px 'Segoe UI'}
+.item{background:#34383b;margin:8px 0;color:#bac1c2}
+.ev{position:absolute;inset:0;background:repeating-linear-gradient(117deg,#1d2022,#1d2022 6px,#202426 6px,#202426 8px);padding:22px 25px}
+.poster{height:235px;position:relative;background:#61dfc3;overflow:hidden;color:#121a1c}
+.poster:before{content:"";position:absolute;width:305px;height:305px;border-radius:50%;background:repeating-radial-gradient(#192629 0px,#192629 7px,#293638 8px,#293638 10px);right:-35px;top:-28px}
+.poster:after{content:"";position:absolute;width:100px;height:100px;border:13px solid #f97443;outline:3px solid #fff;border-radius:50%;right:54px;top:61px;background:radial-gradient(#181a1a 0 8px,#f97443 9px 19px,#f5f3dd 20px)}
+.n{display:inline-grid;place-items:center;color:var(--ink);background:var(--acid);border-radius:50%;width:28px;height:28px;font:bold 16px 'Segoe UI';margin-right:8px}
+.list h3{font-size:20px}.list p{font-size:17px;line-height:1.65;margin:0 0 18px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}.steps p{font-size:17px}
+</style></head><body>
+<section>
+<header><b>UE 5.8 &nbsp; / &nbsp; UI PORTFOLIO</b><span>01 &nbsp; / &nbsp; 设计目标</span></header>
+
+<div style="margin:33px 0 16px" class="label">《绝区零》界面研究 &nbsp; / &nbsp; UNREAL ENGINE 5.8.4</div>
+<h1>从街区到活动</h1>
+<p style="font-size:23px;margin-top:12px">用三屏演示一次完整操作，让面试官看到层级导航、输入切换和异步内容更新。</p>
+<div class="flow">
+<div><div class="label">01 &nbsp; / &nbsp; IN GAME</div><h3>街区 HUD</h3><p>保留场景视野，显示菜单入口</p></div>
+<div class="link">Esc<i>→</i></div>
+<div><div class="label">02 &nbsp; / &nbsp; MENU</div><h3>主菜单</h3><p>接管输入，聚焦活动入口</p></div>
+<div class="link">确认<i>→</i></div>
+<div><div class="label">03 &nbsp; / &nbsp; EVENTS</div><h3>活动总览与详情</h3><p>左栏选活动，右栏原位更新</p></div>
+</div>
+<div class="grid" style="margin-top:33px">
+<div class="rule"><h3>面试时演示的行为</h3><p>用键鼠或手柄走完同一条路径。连续切换三项活动，主图与文字始终匹配。首次返回聚焦活动入口，再次返回恢复场景操作。</p></div>
+<div class="rule"><h3>范围控制</h3><p>活动页仅浏览。签到、领取、挑战跳转、背包、角色养成和联网都不纳入首版。街区只提供可观察输入是否恢复的镜头与背景，其他入口不接业务。</p></div>
+</div>
+<div class="note" style="margin-top:32px"><b>设计基准</b>　以 PC 横屏和 1920 × 1080 为起点。活动名、键位、色值与动效时长均为提案值。<br>下页线框用于确认信息层级和交互，视觉细节待同版本、同分辨率的参考截图与录屏校准。</div>
+<p class="small" style="margin-top:19px">本次交付仅含文档。后文的模块名、资源名、性能目标和验收项均为后续实施建议，未对工程进行构建或性能测试。</p>
+<footer><span>绝区零界面研究 &nbsp; / &nbsp; 实现方案 &nbsp; · &nbsp; V1.0</span><span>DESIGN SPEC &nbsp; &nbsp; 01 &nbsp; / &nbsp; 07</span></footer>
+</section>
+<section>
+<header><b>UE 5.8 &nbsp; / &nbsp; UI PORTFOLIO</b><span>02 &nbsp; / &nbsp; HUD + MENU</span></header>
+<h2>从场景输入切到菜单焦点</h2><p class="lead">两屏共用同一个街区背景。打开菜单时压暗场景，固定活动入口，让用户一眼看到下一步。</p>
+<div class="grid">
+<div><div class="screen"><svg class="street" viewBox="0 0 564 317" xmlns="http://www.w3.org/2000/svg" aria-label="街区与镜头位置示意图">
+<rect width="564" height="317" fill="#b8d5d2"/><path d="M0 0H129L159 64H223V200H0ZM350 40H410V0H564V221H320Z" fill="#798e90"/>
+<path d="M0 190H564V317H0Z" fill="#586367"/><path d="M0 236L258 190H333L564 238V256L330 197H257L0 258" fill="#99a7a3"/>
+<path d="M0 24L207 92V199L0 235Z" fill="#374547"/><path d="M0 74L207 120V142L0 114Z" fill="#e5a351"/>
+<path d="M22 142L159 152V197L22 218Z" fill="#729b9e"/><path d="M354 102L564 12V242L354 198Z" fill="#435153"/>
+<path d="M386 105L564 43V98L386 135Z" fill="#cb694e"/><path d="M410 151L538 134V220L410 198Z" fill="#29383b"/>
+<path d="M87 85V16M92 18Q313 129 482 6M95 19Q295 95 505 0" stroke="#394849" stroke-width="3" fill="none"/>
+<g fill="#202a2c"><circle cx="283" cy="162" r="21"/><path d="M249 267L255 197Q282 172 310 197L317 267Z"/><path d="M264 254L261 317M300 254L304 317" stroke="#202a2c" stroke-width="20"/></g>
+<path d="M264 205L297 221L278 225L299 239" fill="none" stroke="#b8d5d2" stroke-width="7"/>
+</svg>
+<div class="row" style="margin:17px"><div class="pill lime">周六　午后</div><div class="iconrow"><i>01</i><i>02</i><i>03</i></div></div>
+<div style="margin:23px 16px;background:#151b1ee6;border-left:5px solid var(--acid);padding:8px 13px;width:156px"><b>街区漫游</b><br><span style="font-size:12px;color:#d0dada">前往街口的唱片店</span></div>
+<div style="position:absolute;bottom:18px;left:18px" class="pill"><span style="color:var(--acid)">Esc</span>　主菜单</div>
+<div style="position:absolute;bottom:18px;right:18px" class="pill">街区 01</div>
+</div><div class="caption"><b>A　街区 HUD</b><span>场景占主导　/　无菜单焦点</span></div>
+<div class="rule"><h3>四角锚定，中间留给镜头</h3><p>左上显示时段和追踪目标，右上放状态位，底部提供主菜单提示。背景可先用灰盒街道与可旋转镜头。HUD 装饰不参与命中测试。</p>
+<p style="margin-top:12px">键鼠按 <kbd>Esc</kbd>，手柄按 <kbd>Menu</kbd>。鼠标模式下可点击主菜单提示；锁定视角时先按住 <kbd>Alt</kbd> 释放光标。</p></div></div>
+<div><div class="screen"><svg class="street" viewBox="0 0 564 317" xmlns="http://www.w3.org/2000/svg" aria-label="街区与镜头位置示意图">
+<rect width="564" height="317" fill="#b8d5d2"/><path d="M0 0H129L159 64H223V200H0ZM350 40H410V0H564V221H320Z" fill="#798e90"/>
+<path d="M0 190H564V317H0Z" fill="#586367"/><path d="M0 236L258 190H333L564 238V256L330 197H257L0 258" fill="#99a7a3"/>
+<path d="M0 24L207 92V199L0 235Z" fill="#374547"/><path d="M0 74L207 120V142L0 114Z" fill="#e5a351"/>
+<path d="M22 142L159 152V197L22 218Z" fill="#729b9e"/><path d="M354 102L564 12V242L354 198Z" fill="#435153"/>
+<path d="M386 105L564 43V98L386 135Z" fill="#cb694e"/><path d="M410 151L538 134V220L410 198Z" fill="#29383b"/>
+<path d="M87 85V16M92 18Q313 129 482 6M95 19Q295 95 505 0" stroke="#394849" stroke-width="3" fill="none"/>
+<g fill="#202a2c"><circle cx="283" cy="162" r="21"/><path d="M249 267L255 197Q282 172 310 197L317 267Z"/><path d="M264 254L261 317M300 254L304 317" stroke="#202a2c" stroke-width="20"/></g>
+<path d="M264 205L297 221L278 225L299 239" fill="none" stroke="#b8d5d2" stroke-width="7"/>
+</svg>
+<div style="position:absolute;inset:0;background:#10191b66"></div>
+<div class="pill" style="position:absolute;left:18px;top:18px">←　返回</div>
+<div style="position:absolute;bottom:27px;left:21px;transform:rotate(-5deg)"><b style="font:900 italic 36px 'Segoe UI'">PROXY</b><br><span class="pill lime">Lv. 42　街区访客</span></div>
+<div class="menu"><div class="label">MAIN MENU　 /　 01</div>
+<div style="font-size:23px;margin-bottom:15px"><b>主菜单</b></div>
+<div class="slant lime" style="font-size:21px;box-shadow:0 0 0 3px #191b1c,0 0 0 5px white">活动一览　　　 ›</div>
+<div class="slant item">档案</div><div class="slant item">背包</div><div class="slant item">设置</div></div>
+</div><div class="caption"><b>B　Esc 主菜单</b><span>菜单接管输入　/　默认聚焦活动</span></div>
+<div class="rule"><h3>活动入口是唯一可进入的业务项</h3><p>左侧保留场景和个人信息，右侧用倾斜块面集中入口。未开放项降亮度并跳过导航。活动入口同时使用高亮、描边和箭头表示焦点。</p>
+<p style="margin-top:12px">点击或按 <kbd>Enter</kbd> / <kbd>A</kbd> 打开活动页。返回按钮和 <kbd>Esc</kbd> / <kbd>B</kbd> 共用同一返回动作，关闭菜单后还原光标与镜头控制。</p></div></div>
+</div>
+<p class="small" style="margin-top:21px">参考校准时记录 HUD 边距、菜单前后景分界、入口选中态与展开帧数。示意图中的人物、街景和入口顺序均为布局占位。</p>
+<footer><span>绝区零界面研究 &nbsp; / &nbsp; 实现方案 &nbsp; · &nbsp; V1.0</span><span>DESIGN SPEC &nbsp; &nbsp; 02 &nbsp; / &nbsp; 07</span></footer>
+</section>
+<section>
+<header><b>UE 5.8 &nbsp; / &nbsp; UI PORTFOLIO</b><span>03 &nbsp; / &nbsp; EVENTS</span></header>
+<h2>一次选择，更新一份详情</h2><p class="lead">左侧保留全部活动，右侧共用一个详情容器。切换活动不增加返回层级，也不重建整页。</p>
+<div class="grid" style="grid-template-columns:760px 1fr">
+<div>
+<div class="screen"><div class="ev">
+<div class="row"><div><span class="pill" style="border:1px solid #677477">←　返回</span><b style="font-size:23px;margin-left:18px">活动一览</b></div><span style="color:#d1dbd7;letter-spacing:2px">EVENTS　/　03</span></div>
+<div style="display:grid;grid-template-columns:187px 1fr;gap:24px;margin-top:23px">
+<div><div class="slant lime" style="padding:15px;margin:5px 0 14px;box-shadow:0 0 0 3px #191b1c,0 0 0 5px white">01　街角放送　　›</div>
+<div class="slant item" style="padding:15px">02　夜间放映</div>
+<div class="slant item" style="padding:15px">03　周末市集</div>
+<div style="margin-top:103px;font-size:14px;color:#c1c7c6">↑ ↓　切换活动</div></div>
+<div><div class="poster"><div style="position:absolute;left:21px;top:28px;transform:rotate(-6deg);z-index:1"><span class="pill">FM　/　089.6</span>
+<div style="font:900 italic 43px/1 'Segoe UI';margin:12px 0 0">ON AIR</div>
+<div style="font-size:41px;font-weight:900">街角放送</div>
+<div style="background:var(--acid);display:inline-block;padding:3px 13px;font-weight:bold">06.01 - 06.14</div></div></div>
+<div style="margin-top:12px;font-size:15px;color:#e6eded">走到唱片店门口，听听街坊们挑出的夏日歌单。<br>本期主题涵盖夜间电台、城市采样和独立乐队。</div></div>
+</div></div></div>
+<div class="caption"><b>C　列表与详情同屏</b><span>演示内容　/　非原版活动素材</span></div>
+</div>
+<div class="list">
+<h3><span class="n">1</span>首次进入</h3><p>按排序值选中第一项。再进入时按稳定 ID 恢复上一次选项，已下架则回到首项。列表滚动到目标行后再交还焦点。</p>
+<h3><span class="n">2</span>切换规则</h3><p>单击、方向键或十字键上下直接切换。鼠标悬停只做预亮。首尾停止，重复选择无动作。浏览详情无需再确认。</p>
+<h3><span class="n">3</span>详情边界</h3><p>主图、活动名、展示日期和简介共同描述一项活动。正文超长时允许滚动，切项后回到顶部。整页只提供浏览与返回。</p>
+</div></div>
+<div class="steps rule" style="margin-top:6px">
+<div><div class="label">形状与文字</div><p>底色 #191B1C，强调色 #DAFF3B。倾角从 8° 试起。以 1080p 计，标题 44 px、列表 28 px、正文 24 px，先校准中文字重。</p></div>
+<div><div class="label">切换节奏</div><p>选中条在 100 ms 内移位，详情在 160 ms 内淡入并滑入 16 px。连按时终止旧过渡，文字即时跟随，图片就绪后单独淡入。</p></div>
+<div><div class="label">宽高比与安全区</div><p>16∶9 下列表约占内容宽度的 26%。超宽屏只延展背景，主体限宽居中。窄屏优先收紧间距，主图按安全构图裁切。</p></div>
+</div>
+<footer><span>绝区零界面研究 &nbsp; / &nbsp; 实现方案 &nbsp; · &nbsp; V1.0</span><span>DESIGN SPEC &nbsp; &nbsp; 03 &nbsp; / &nbsp; 07</span></footer>
+</section>
+<section>
+<header><b>UE 5.8 &nbsp; / &nbsp; UI PORTFOLIO</b><span>04 &nbsp; / &nbsp; INPUT &amp; FOCUS</span></header>
+<h2>一条返回路径，三种输入设备</h2><p class="lead">HUD 常驻在页面栈下方，主菜单和活动页依次入栈。只有栈顶接收菜单动作。</p>
+<table><thead><tr><th style="width:17%">当前位置</th><th style="width:27%">键鼠</th><th style="width:20%">手柄示例</th><th>执行结果</th></tr></thead>
+<tbody>
+<tr><td>街区</td><td>Esc 或点击主菜单提示</td><td>Menu</td><td>打开主菜单，冻结场景移动和视角输入。</td></tr>
+<tr><td>主菜单</td><td>Enter 或单击活动</td><td>A / 确认</td><td>打开活动页，选中并聚焦目标行。</td></tr>
+<tr><td>活动列表</td><td>↑ ↓ 或单击某行</td><td>十字键上下</td><td>更换选项和详情，页面栈深度保持为 2。</td></tr>
+<tr><td>长正文</td><td>正文区滚轮或 PgUp / PgDn</td><td>右摇杆上下</td><td>只滚动正文，列表仍保留当前项。</td></tr>
+<tr><td>活动页返回</td><td>Esc 或点击返回</td><td>B / 返回</td><td>活动页出栈，主菜单恢复活动入口焦点。</td></tr>
+<tr><td>主菜单返回</td><td>Esc 或点击返回</td><td>B / 返回</td><td>页面栈清空，HUD 恢复，交还场景输入。</td></tr>
+</tbody></table>
+<div class="grid" style="margin-top:25px">
+<div class="rule"><h3>避免一次按键触发两层</h3><p>栈为空时才让 Enhanced Input 处理开菜单动作。菜单页采用 CommonUI 的 Menu 输入配置，统一注册返回。转场期间屏蔽重复入栈，等本次按键释放后再接受同键操作。</p></div>
+<div class="rule"><h3>切换设备时不丢选项</h3><p>CommonInput 更新键位提示。鼠标悬停态、当前选中项和键盘焦点分开保存。从鼠标切到手柄时，焦点回到已选行。列表为空时焦点转到返回按钮。</p></div>
+</div>
+<div class="note" style="margin-top:21px"><b>回归动作</b>　长按 Esc、快速双击活动入口、鼠标选第三项后改用手柄、切出窗口再切回。检查无重复页面、无场景穿透、无焦点丢失。编辑器中 Esc 可能结束 PIE，返回键验收以 Standalone 为准。</div>
+<footer><span>绝区零界面研究 &nbsp; / &nbsp; 实现方案 &nbsp; · &nbsp; V1.0</span><span>DESIGN SPEC &nbsp; &nbsp; 04 &nbsp; / &nbsp; 07</span></footer>
+</section>
+<section>
+<header><b>UE 5.8 &nbsp; / &nbsp; UI PORTFOLIO</b><span>05 &nbsp; / &nbsp; UE ARCHITECTURE</span></header>
+<h2>框架分工和接入顺序</h2><p class="lead">C++ 管页面生命周期、活动选择与加载。UMG 蓝图负责排版和动效。Slate 只承担需要精确绘制的控件。</p>
+<div class="band" style="display:grid;grid-template-columns:1fr 1fr;gap:30px">
+<div><b>WBP_RootLayout　/　每个本地玩家一份</b><p>Overlay 下放常驻 WBP_StreetHUD 和页面栈。<br>由本地 PlayerController 创建并添加到玩家屏幕。</p></div>
+<div><b>UCommonActivatableWidgetStack　/　深度 0 → 2</b><p>WBP_MainMenu → WBP_EventBrowser<br>只显示并激活栈顶。详情作为活动页子控件。</p></div>
+</div>
+<table style="margin:12px 0"><thead><tr><th style="width:17%">技术</th><th style="width:43%">拟落地的位置</th><th>为何这样划分</th></tr></thead>
+<tbody>
+<tr><td>CommonUI</td><td>两个页面继承 UCommonActivatableWidget。活动入口用 UCommonButtonBase。</td><td>在激活时提供期望焦点和输入配置。返回时停用栈顶，交由容器移除和恢复。</td></tr>
+<tr><td>UMG</td><td>Overlay、锚点、Safe Zone、ScrollBox 组合页面。三项列表用 VerticalBox 和可复用活动行。</td><td>设计师可在编辑器调字体、按钮状态和转场。条目增多后再评估 UCommonListView。</td></tr>
+<tr><td>Slate</td><td>UEventAccent 包装 SEventAccent。后者继承 SLeafWidget，在 OnPaint 绘制斜切条和刻度。</td><td>装饰层禁用命中，按钮负责输入。颜色变化只请求 Paint 失效，尺寸变化才触发布局。</td></tr>
+<tr><td>UMG Viewmodel</td><td>UEventBrowserVM 继承 UMVVMViewModelBase。用 FieldNotify 推送选项和详情变化。</td><td>复用一个详情视图，避免每帧轮询。该插件标记 Beta，保留显式委托刷新作为替代路径。</td></tr>
+<tr><td>Enhanced Input</td><td>处理场景操作与开菜单。CommonInput 识别设备。</td><td>菜单内由 CommonUI 单独响应确认与返回。</td></tr>
+</tbody></table>
+<div class="rule"><h3>现有工程的接入差距</h3>
+<p style="font-size:16px">已启用 CommonUI、Slate MVVM 和 UMG Viewmodel 预览。实施时显式启用 ModelViewViewModel，设置 CommonGameViewportClient 和确认、返回动作。Build.cs 补齐 UMG、Slate、SlateCore、CommonUI、CommonInput、ModelViewViewModel、FieldNotification。</p>
+<p class="small" style="margin-top:8px">预览插件用于编辑器。首版只用一份 UMG Viewmodel，Slate 通过包装控件接收参数，避免重复维护状态。</p></div>
+<footer><span>绝区零界面研究 &nbsp; / &nbsp; 实现方案 &nbsp; · &nbsp; V1.0</span><span>DESIGN SPEC &nbsp; &nbsp; 05 &nbsp; / &nbsp; 07</span></footer>
+</section>
+<section>
+<header><b>UE 5.8 &nbsp; / &nbsp; UI PORTFOLIO</b><span>06 &nbsp; / &nbsp; DATA &amp; LIFECYCLE</span></header>
+<h2>快速切换时，主图不能串到另一项</h2><p class="lead">假设 A 的主图最后才加载完。用户已经选中 C 时，迟到的 A 不能覆盖 C，也不能把已关闭的页面重新唤起。</p>
+<div class="grid" style="grid-template-columns:1.08fr 1fr">
+<div class="rule"><h3>静态内容　/　DA_EventCatalog</h3><p>用一份 Data Asset 保存活动数组。每项包含唯一 ID（FName）、排序值、标题、展示日期、简介（FText）和主图软引用（TSoftObjectPtr）。校验 ID 唯一，排序相同时按 ID 排列。</p></div>
+<div class="rule"><h3>会话状态　/　UEventBrowserVM</h3><p>根布局持有 VM，记录选择 ID 和详情状态。页面激活时接入，停用时解除订阅。只在这次游戏会话记住选项。日期为展示文本，不做服务器时间或倒计时。</p></div>
+</div>
+<div class="band" style="margin:24px 0;display:grid;grid-template-columns:1fr 1fr 1fr;gap:29px;font-size:17px">
+<div><b>01　选择 B　/　序号 12</b><p style="margin-top:7px">先递增请求序号，再取消旧句柄。更新选中行和标题，清空旧主图，显示固定尺寸的占位。</p></div>
+<div><b>02　选择 C　/　序号 13</b><p style="margin-top:7px">用 StreamableManager 异步请求 C。回调携带序号和活动 ID，使用弱引用访问接收者。</p></div>
+<div><b>03　B 迟到　/　丢弃 12</b><p style="margin-top:7px">仅当页面活跃、序号与 ID 都匹配才提交图片。离开时序号递增，取消句柄并释放图片引用。</p></div>
+</div>
+<table><thead><tr><th style="width:20%">状态与触发条件</th><th style="width:44%">界面反馈</th><th>如何验证</th></tr></thead><tbody>
+<tr><td>加载中</td><td>标题和简介即时更新，图片区域显示同尺寸占位。</td><td>人为延迟主图，继续切项和返回。</td></tr>
+<tr><td>加载成功</td><td>VM 保持当前纹理强引用，视图按通知更新画刷。</td><td>A → B → A 乱序返回，检查旧 A 也被丢弃。</td></tr>
+<tr><td>图片缺失</td><td>保留文字和默认海报，不弹阻塞对话框。</td><td>将一项主图留空，仍能浏览其他活动。</td></tr>
+<tr><td>活动为空</td><td>隐藏列表，显示「暂无活动」，返回按钮可聚焦。</td><td>使用空数据集进入并返回主菜单。</td></tr>
+<tr><td>关页或重开</td><td>首次回调失效，重开时按保留 ID 重新请求主图。</td><td>加载中退出再打开，不闪回旧图。</td></tr>
+</tbody></table>
+<p class="small" style="margin-top:13px">资源准备建议　用三张主色与构图明显不同的自制海报暴露串图问题。当前角色包未包含 UI 图集，方案不依赖角色 FBX 或游戏原始贴图。</p>
+<footer><span>绝区零界面研究 &nbsp; / &nbsp; 实现方案 &nbsp; · &nbsp; V1.0</span><span>DESIGN SPEC &nbsp; &nbsp; 06 &nbsp; / &nbsp; 07</span></footer>
+</section>
+<section>
+<header><b>UE 5.8 &nbsp; / &nbsp; UI PORTFOLIO</b><span>07 &nbsp; / &nbsp; DELIVERY</span></header>
+<h2>按可验收的顺序推进</h2><p class="lead">先用占位布局走通往返，再加入真实内容和动效。每一步留下可用于面试的证据。</p>
+<table><thead><tr><th style="width:18%">阶段</th><th style="width:42%">实施内容</th><th>通过条件与演示材料</th></tr></thead>
+<tbody>
+<tr><td>01　参考拆解</td><td>同版本截取三屏，录制开关菜单和切项。标注锚点、字体、选中态、时间线与安全区。</td><td>产出三张标注图和一张动效表。确认原版细节与本方案提案值的差异。</td></tr>
+<tr><td>02　导航骨架</td><td>接入视口、输入和根布局。用占位页验证 HUD → 菜单 → 活动 → 菜单 → HUD。</td><td>键鼠与手柄各完成十轮往返。每轮栈深回到 0，开菜单时镜头无响应，关闭后恢复。</td></tr>
+<tr><td>03　活动浏览</td><td>接入三条示例数据、VM、异步图片和异常态。自动化测试重复选择、失效 ID 与过期回调。</td><td>两秒内切换十次，最终图文一致。验证空表、缺图、延迟和关闭重开，保留测试记录。</td></tr>
+<tr><td>04　视觉校准</td><td>替换 Slate 选中条和 UMG 动效，逐帧对齐参考。在 1280×720、1920×1080、2560×1080 下复核。</td><td>同分辨率叠图，关键锚点偏差目标 ≤ 8 px（1080p）。中文无裁切，焦点可见，主图无拉伸。</td></tr>
+<tr><td>05　性能取证</td><td>固定设备与分辨率，预热后分别采集静置、连续切换各 30 秒，再做 20 次开关页。</td><td>用 Slate Insights 检查更新和失效原因。记录 UI 耗时与控件数量变化，排查常驻 Tick 和重复订阅。</td></tr>
+</tbody></table>
+<div class="band" style="margin:18px 0 16px;font-size:17px"><b>建议的 60 秒面试演示</b>
+<p style="margin-top:6px">15 秒从街区进入活动，20 秒切换设备与活动并逐层返回，15 秒演示慢加载与缺图，10 秒展示性能采样和重绘范围。</p></div>
+<div class="rule"><div class="label">核对依据　/　可点击查阅</div>
+<p class="small">本机　UE 5.8.4 Build.version、CommonUI 与 ModelViewViewModel 插件声明及头文件，Portfolio 的 .uproject、Build.cs 与 Config。</p>
+<p class="small">Epic　<a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/common-ui-quickstart-guide-for-unreal-engine">CommonUI 接入</a>　·　<a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/commonui-input-technical-guide-for-unreal-engine">输入路由</a>　·　<a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/umg-viewmodel-for-unreal-engine">UMG Viewmodel</a>　·　<a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/optimization-guidelines-for-umg-in-unreal-engine">UMG 优化</a>　·　<a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/slate-insights-in-unreal-engine">Slate Insights</a>　　在线文档可能切换到新版本，接口以本机 5.8.4 为准。</p>
+<p class="small">界面结构参考　<a href="https://news.17173.com/content/07062024/091205743.shtml">17173《绝区零》基本操作说明（2024）</a>，仅用于辨认入口与层级。公开展示时标明参考作品、个人实现范围和素材来源。</p></div>
+<footer><span>绝区零界面研究 &nbsp; / &nbsp; 实现方案 &nbsp; · &nbsp; V1.0</span><span>DESIGN SPEC &nbsp; &nbsp; 07 &nbsp; / &nbsp; 07</span></footer>
+</section>
+</body></html>

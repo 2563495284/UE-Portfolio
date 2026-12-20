@@ -1,0 +1,349 @@
+{
+  "m_Components": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 4136259676056317809,
+      "Name": "",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4800027065210361866,
+      "Name": "",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7386302475931756631,
+      "Name": "",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6550117779106695836,
+      "Name": "MonoUILayoutAdaptor",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4844839167090377701,
+      "Name": "MonoInputActionConfig",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7765432156071703608,
+      "Name": "UIControlReference",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6300526656928668824,
+      "Name": "UIControllerExtension",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8093063469842814979,
+      "Name": "MonoUIBlurController",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7453645895913294682,
+      "Name": "UICloudController",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5840272825103573127,
+      "Name": "MixedSlotAnimationList",
+      "IsNull": false
+    }
+  ],
+  "m_Name": "MainCityPageV2",
+  "m_Transform": {
+    "m_LocalRotation": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0,
+      "W": 1.0
+    },
+    "m_LocalPosition": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "m_LocalScale": {
+      "X": 1.0,
+      "Y": 1.0,
+      "Z": 1.0
+    },
+    "m_Children": [
+      {
+        "m_FileID": 0,
+        "m_PathID": -6310930944641277797,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 549197974652039089,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 9005663852215902707,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -7257507819635402164,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 5914468466120483805,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -4408261333940633275,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -1430689616832074930,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 663195177994741028,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 6954590206948577633,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -7735136695718148615,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 402879072788209331,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -4365408576355859134,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 2320654589997650400,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 2754612862128982818,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -4438946719940025305,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 2731913920498995694,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -479694305091681906,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -166684767092877070,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 1048314109535517361,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -2940241162432100502,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 1950909441679726285,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -118066054653086563,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 173944239782270160,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 9151326425169744894,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 5502882509732950548,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -2626987653611794715,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 2057024736190456743,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 1527205252576733426,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -8755080156517653194,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 4219468250717072892,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 6187203119843286210,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -2652297198433066600,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -4674274635302739616,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -3901783596161433331,
+        "Name": "",
+        "IsNull": false
+      }
+    ],
+    "m_Father": {
+      "m_FileID": 0,
+      "m_PathID": 0,
+      "Name": "",
+      "IsNull": true
+    },
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": -1292752554300141282,
+      "Name": "MainCityPageV2",
+      "IsNull": false
+    },
+    "Name": ""
+  },
+  "m_MeshRenderer": null,
+  "m_MeshFilter": null,
+  "m_SkinnedMeshRenderer": null,
+  "m_Animator": null,
+  "m_Animation": {
+    "m_Animations": [
+      {
+        "m_FileID": 58,
+        "m_PathID": 2293457587280066471,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 52,
+        "m_PathID": 7393339832887891388,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 57,
+        "m_PathID": -6442041285599515174,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 48,
+        "m_PathID": -8534202577704911372,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 61,
+        "m_PathID": 3981872559232256632,
+        "Name": "",
+        "IsNull": false
+      }
+    ],
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": -1292752554300141282,
+      "Name": "MainCityPageV2",
+      "IsNull": false
+    },
+    "Name": ""
+  },
+  "Name": "MainCityPageV2"
+}

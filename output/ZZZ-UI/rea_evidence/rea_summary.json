@@ -1,0 +1,160 @@
+{
+  "rea_version": "7.2.0",
+  "purpose": "REA 只读检查 AnimeStudio 1.1.0 私有修补副本与核心库，确认 --map_op CABMap,Load、--types、--export_type、--group_assets 的声明与枚举值，以及导出方法存在性。",
+  "artifacts": {
+    "patched_cli": {
+      "path": "D:\\UE-Portfolio\\ZZZ-Extraction\\_work\\AnimeStudio-DepFix\\AnimeStudio.CLI.dll",
+      "sha256": "20dad18880b032ed10222d20b20048fd87bd18db5732e9004f98372259da7ab6"
+    },
+    "core": {
+      "path": "D:\\UE-Portfolio\\ZZZ-Extraction\\_work\\AnimeStudio-DepFix\\AnimeStudio.dll",
+      "sha256": "beedc25cfb433e4b20a33a411842e7ac06dec730c21b1c62e6fd80324e6f2f30"
+    }
+  },
+  "evidence": {
+    "members-cli-options.json": {
+      "evidence_id": "ev_54c7ce3a055fa06d7ce108268ccd480578ee37f4d76d27382338a3baee1b8527",
+      "method_names": [
+        ".ctor",
+        "get_AIFile",
+        "get_AssetExportType",
+        "get_ContainerFilter",
+        "get_DummyDllFolder",
+        "get_GameName",
+        "get_GroupAssetsType",
+        "get_Input",
+        "get_Key",
+        "get_LoggerFlags",
+        "get_MapName",
+        "get_MapOp",
+        "get_MapType",
+        "get_NameFilter",
+        "get_Output",
+        "get_Silent",
+        "get_TypeFilter",
+        "get_UnityVersion",
+        "set_AIFile",
+        "set_AssetExportType",
+        "set_ContainerFilter",
+        "set_DummyDllFolder",
+        "set_GameName",
+        "set_GroupAssetsType",
+        "set_Input",
+        "set_Key",
+        "set_LoggerFlags",
+        "set_MapName",
+        "set_MapOp",
+        "set_MapType",
+        "set_NameFilter",
+        "set_Output",
+        "set_Silent",
+        "set_TypeFilter",
+        "set_UnityVersion"
+      ]
+    },
+    "members-cli-mapop.json": {
+      "evidence_id": "ev_3e0028b8a736ce236897213c874000602a018dee3a067a65d4dc238347f6a9ad",
+      "method_names": []
+    },
+    "members-cli-studio.json": {
+      "evidence_id": "ev_3206023074b4e83048213009022bdf5817f8b7cec8a554072de9b0742893c503",
+      "method_names": [
+        ".cctor",
+        "BuildAssetData",
+        "ExportAssets",
+        "ExportAssetsMap",
+        "ExtractBlkFile",
+        "ExtractBlockFile",
+        "ExtractBundleFile",
+        "ExtractFile",
+        "ExtractFolder",
+        "ExtractMhyFile",
+        "ExtractStreamFile",
+        "ExtractWebDataFile",
+        "MonoBehaviourToTypeTree",
+        "ProcessAssetData",
+        "UpdateContainers",
+        "get_EventStrings",
+        "get_PathStrings",
+        "get_Paths",
+        "get_VOStrings",
+        "set_EventStrings",
+        "set_PathStrings",
+        "set_Paths",
+        "set_VOStrings"
+      ]
+    },
+    "members-core-exportflags.json": {
+      "evidence_id": "ev_58b6f517389033e65a7fd819c917161400fbeb04edbc386f71f6609371b75a07",
+      "method_names": [
+        "CanExport",
+        "CanParse",
+        "SetType",
+        "SetTypes"
+      ]
+    },
+    "members-core-assetshelper.json": {
+      "evidence_id": "ev_bd3e62a8cb01d6a95263934f8c944b969f570016c1b11d5b86d9e6c75a9d104d",
+      "method_names": [
+        ".cctor",
+        "AddCABOffset",
+        "AddCABOffsetsFast",
+        "BuildAssetMap",
+        "BuildAssetMapStreaming",
+        "BuildBoth",
+        "BuildCABMap",
+        "Clear",
+        "ClearOffsets",
+        "DumpCABMap",
+        "ExportAssetsMap",
+        "FindCAB",
+        "ForEachLoadedBundle",
+        "GetMaps",
+        "LoadCABMap",
+        "LoadCABMapInternal",
+        "ParseAssetMap",
+        "ParseCABMap",
+        "ProcessDependencies",
+        "ProcessFiles",
+        "SetUnityVersion",
+        "TryGet",
+        "TryGetCABLocation",
+        "UpdateContainers",
+        "get_Paths",
+        "set_Paths"
+      ]
+    }
+  },
+  "enum_constants": {
+    "AnimeStudio.CLI.MapOpType": {
+      "None": 0,
+      "Load": 1,
+      "CABMap": 2,
+      "AssetMap": 4,
+      "Both": 8,
+      "All": 9
+    },
+    "AnimeStudio.ExportType": {
+      "Convert": 0,
+      "Raw": 1,
+      "Dump": 2,
+      "JSON": 3
+    },
+    "AnimeStudio.AssetGroupOption": {
+      "ByType": 0,
+      "ByContainer": 1,
+      "BySource": 2,
+      "None": 3
+    }
+  },
+  "facts": [
+    "AnimeStudio.CLI.Options 声明 TypeFilter/NameFilter/ContainerFilter/MapOp/MapName/AssetExportType/GroupAssetsType/Input/Output 等属性。",
+    "AnimeStudio.CLI.Studio 声明 BuildAssetData/ProcessAssetData/ExportAssets 等方法（导出入口）。",
+    "AnimeStudio.TypeFlags 声明 CanExport/CanParse/SetType/SetTypes。",
+    "MapOpType 常量值与 CLI 帮助一致；--map_op CABMap,Load 在私有修补副本中加载既有 zzz_assets.bin 并启用 ResolveDependencies（补丁字节与说明见 ZZZ-Extraction/evidence/REA_FINDINGS.md）。",
+    "本次提取实测：Sprite 导出为裁剪后的 PNG；Texture2D 导出为完整贴图 PNG；Font 导出为 .otf/.ttf；TextAsset(Spine atlas/skel) 导出为 .txt 后由脚本还原为 .atlas/.skel。"
+  ],
+  "limits": [
+    "REA 是静态元数据/CIL 检查，不执行目标程序；导出行为结论来自本次 AnimeStudio 实际运行与输出校验。"
+  ]
+}

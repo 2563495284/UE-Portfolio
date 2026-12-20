@@ -1,0 +1,156 @@
+{
+  "m_Components": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -3910435796082134496,
+      "Name": "",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 9150481793479764807,
+      "Name": "GeneralDropDownBox",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5635182278291558194,
+      "Name": "",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5587875577183931107,
+      "Name": "GraphicCast",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7977696038473264500,
+      "Name": "UIButtonEx",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4582805199421534337,
+      "Name": "MonoGamepadSelectable",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7276576986405372955,
+      "Name": "UIControlReference",
+      "IsNull": false
+    }
+  ],
+  "m_Name": "GeneralDropDownBox",
+  "m_Transform": {
+    "m_LocalRotation": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0,
+      "W": 1.0
+    },
+    "m_LocalPosition": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "m_LocalScale": {
+      "X": 1.0,
+      "Y": 1.0,
+      "Z": 1.0
+    },
+    "m_Children": [
+      {
+        "m_FileID": 0,
+        "m_PathID": 609484399657434138,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -1745511546497931194,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -8606285065293659851,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": -605852576726351626,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 7948596935293386239,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 1849398586170166164,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 7111131894327526757,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 2805432951488963078,
+        "Name": "",
+        "IsNull": false
+      }
+    ],
+    "m_Father": {
+      "m_FileID": 0,
+      "m_PathID": 0,
+      "Name": "",
+      "IsNull": true
+    },
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 3752073356161613598,
+      "Name": "GeneralDropDownBox",
+      "IsNull": false
+    },
+    "Name": ""
+  },
+  "m_MeshRenderer": null,
+  "m_MeshFilter": null,
+  "m_SkinnedMeshRenderer": null,
+  "m_Animator": {
+    "m_Avatar": {
+      "m_FileID": 0,
+      "m_PathID": 0,
+      "Name": "",
+      "IsNull": true
+    },
+    "m_Controller": {
+      "m_FileID": 8,
+      "m_PathID": -266457711383802290,
+      "Name": "",
+      "IsNull": false
+    },
+    "m_HasTransformHierarchy": false,
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": 3752073356161613598,
+      "Name": "GeneralDropDownBox",
+      "IsNull": false
+    },
+    "Name": "GeneralDropDownBox"
+  },
+  "m_Animation": null,
+  "Name": "GeneralDropDownBox"
+}

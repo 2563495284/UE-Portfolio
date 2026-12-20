@@ -1,0 +1,58 @@
+﻿[2026.12.19-14.28.38:679][  0]LogTemp: Display: StreetUI activated 0
+[2026.12.19-14.28.39:186][  0]LogUIActionRouter: Display: [User 0] Focused desired target StreetPage_0
+[2026.12.19-14.28.39:712][ 45]LogTemp: Display: StreetReview 1 PASS
+[2026.12.19-14.28.40:090][ 45]LogCore: Display: Tracing Screenshot "Street_01" taken with size: 1440 x 810
+[2026.12.19-14.28.40:344][ 60]LogTemp: Display: StreetUI activated 1
+[2026.12.19-14.28.40:346][ 60]LogUIActionRouter: Display: [User 0] Focused desired target StreetMenu_0
+[2026.12.19-14.28.40:899][110]LogTemp: Display: StreetReview 3 PASS
+[2026.12.19-14.28.40:914][110]LogCore: Display: Tracing Screenshot "Street_03" taken with size: 1440 x 810
+[2026.12.19-14.28.41:459][152]LogTemp: Display: StreetUI activated 2
+[2026.12.19-14.28.41:462][152]LogUIActionRouter: Display: [User 0] Focused desired target StreetEvents_0
+[2026.12.19-14.28.42:014][202]LogTemp: Display: StreetReview 5 PASS
+[2026.12.19-14.28.42:027][202]LogCore: Display: Tracing Screenshot "Street_05" taken with size: 1440 x 810
+[2026.12.19-14.28.43:128][297]LogTemp: Display: StreetReview 7 PASS
+[2026.12.19-14.28.43:140][297]LogCore: Display: Tracing Screenshot "Street_07" taken with size: 1440 x 810
+[2026.12.19-14.28.44:240][391]LogTemp: Display: StreetReview 9 PASS
+[2026.12.19-14.28.44:253][391]LogCore: Display: Tracing Screenshot "Street_09" taken with size: 1440 x 810
+[2026.12.19-14.28.45:353][486]LogTemp: Display: StreetReview 11 PASS
+[2026.12.19-14.28.45:366][486]LogCore: Display: Tracing Screenshot "Street_11" taken with size: 1440 x 810
+[2026.12.19-14.28.46:467][580]LogTemp: Display: StreetReview 13 PASS
+[2026.12.19-14.28.46:479][580]LogCore: Display: Tracing Screenshot "Street_13" taken with size: 1440 x 810
+[2026.12.19-14.28.47:578][675]LogTemp: Display: StreetReview 15 PASS
+[2026.12.19-14.28.48:134][725]LogUIActionRouter: Display: [User 0] Focused desired target StreetMenu_0
+[2026.12.19-14.28.48:134][725]LogTemp: Display: StreetUI activated 1
+[2026.12.19-14.28.48:690][775]LogTemp: Display: StreetReview 17 PASS
+[2026.12.19-14.28.49:246][825]LogTemp: Display: StreetUI activated 2
+[2026.12.19-14.28.49:247][825]LogUIActionRouter: Display: [User 0] Focused desired target StreetEvents_0
+[2026.12.19-14.28.49:802][875]LogTemp: Display: StreetReview 19 PASS
+[2026.12.19-14.28.50:358][925]LogUIActionRouter: Display: [User 0] Focused desired target StreetMenu_0
+[2026.12.19-14.28.50:358][925]LogTemp: Display: StreetUI activated 1
+[2026.12.19-14.28.50:913][975]LogTemp: Display: StreetUI activated 0
+[2026.12.19-14.28.50:914][975]LogUIActionRouter: Display: [User 0] Focused desired target StreetPage_0
+[2026.12.19-14.28.51:468][ 25]LogTemp: Display: StreetReview 22 PASS
+[2026.12.19-14.28.52:025][ 75]LogTemp: Display: StreetReview pointer X=90.000 Y=72.000 -> SButton
+[2026.12.19-14.28.52:025][ 75]LogTemp: Display: StreetUI activated 1
+[2026.12.19-14.28.52:026][ 76]LogUIActionRouter: Display: [User 0] Focused desired target StreetMenu_0
+[2026.12.19-14.28.52:579][125]LogTemp: Display: StreetReview pointer X=1012.500 Y=270.000 -> SButton
+[2026.12.19-14.28.52:580][125]LogTemp: Display: StreetUI activated 2
+[2026.12.19-14.28.52:581][125]LogUIActionRouter: Display: [User 0] Focused desired target StreetEvents_0
+[2026.12.19-14.28.53:136][175]LogTemp: Display: StreetReview pointer X=234.750 Y=529.500 -> SButton
+[2026.12.19-14.28.53:692][225]LogTemp: Display: StreetReview 26 PASS
+[2026.12.19-14.28.54:248][275]LogTemp: Display: StreetReview pointer X=97.500 Y=60.750 -> SButton
+[2026.12.19-14.28.54:248][275]LogUIActionRouter: Display: [User 0] Focused desired target StreetMenu_0
+[2026.12.19-14.28.54:248][275]LogTemp: Display: StreetUI activated 1
+[2026.12.19-14.28.54:802][325]LogTemp: Display: StreetReview 28 PASS
+[2026.12.19-14.28.54:803][325]LogCommonInput: UCommonInputSubsystem::RecalculateCurrentInputType(): Using Gamepad
+[2026.12.19-14.28.54:803][325]LogUIActionRouter: Display: [User 0] Focused desired target StreetMenu_0
+[2026.12.19-14.28.54:803][325]LogTemp: Display: StreetUI activated 2
+[2026.12.19-14.28.54:804][325]LogUIActionRouter: Display: [User 0] Focused desired target StreetEvents_0
+[2026.12.19-14.28.55:359][375]LogTemp: Display: StreetReview 29 PASS
+[2026.12.19-14.28.55:374][375]LogCore: Display: Tracing Screenshot "Street_29" taken with size: 1440 x 810
+[2026.12.19-14.28.56:469][468]LogTemp: Display: StreetReview 31 PASS
+[2026.12.19-14.28.57:025][518]LogUIActionRouter: Display: [User 0] Focused desired target StreetMenu_0
+[2026.12.19-14.28.57:025][518]LogTemp: Display: StreetUI activated 1
+[2026.12.19-14.28.57:580][568]LogTemp: Display: StreetReview 33 PASS
+[2026.12.19-14.28.58:135][618]LogTemp: Display: StreetUI activated 0
+[2026.12.19-14.28.58:136][618]LogUIActionRouter: Display: [User 0] Focused desired target StreetPage_0
+[2026.12.19-14.28.58:690][668]LogTemp: Display: StreetReview 35 PASS
+[2026.12.19-14.29.00:353][719]LogExit: Exiting.

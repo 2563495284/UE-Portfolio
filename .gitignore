@@ -1,0 +1,47 @@
+# ---------------------------------------------------------------------------
+# Unreal Engine generated files
+# ---------------------------------------------------------------------------
+.vs/
+.vscode/
+.idea/
+.codex/
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+*.sln
+*.slnx
+*.suo
+*.sdf
+*.opensdf
+*.user
+*.userprefs
+*.VC.db
+*.VC.opendb
+*.pdb
+*.target
+*.modules
+
+# Build / test scratch at repository root
+/debug.log
+/tmp/
+/output/*.log
+/output/*.json
+/output/*.tsv
+/output/*.txt
+/output/*.jsonl.gz
+
+# Large reverse-engineering exports (keep report, manifests, scripts and previews)
+/output/ZZZ-UI/extracted/
+/ZZZ-Extraction/*
+!/ZZZ-Extraction/README.md
+!/ZZZ-Extraction/manifest.csv
+!/ZZZ-Extraction/manifest.json
+!/ZZZ-Extraction/Catalog/
+!/ZZZ-Extraction/Catalog/agent_model_candidates.csv
+!/ZZZ-Extraction/Catalog/asset_inventory_summary.json
+!/ZZZ-Extraction/evidence/
+!/ZZZ-Extraction/previews/
+!/ZZZ-Extraction/tools/
+/ZZZ-Extraction/Catalog/catalog_relevant.jsonl.gz

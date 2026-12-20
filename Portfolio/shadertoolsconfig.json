@@ -1,0 +1,10 @@
+{
+  "hlsl.preprocessorDefinitions": {
+  },
+  "hlsl.additionalIncludeDirectories": [
+    "D:\\UE_5.8\\Engine\\Shaders"
+  ],
+  "hlsl.virtualDirectoryMappings": {
+    "/Engine": "D:\\UE_5.8\\Engine\\Shaders"
+  }
+}

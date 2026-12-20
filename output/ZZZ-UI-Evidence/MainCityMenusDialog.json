@@ -1,0 +1,133 @@
+{
+  "m_Components": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 7036757370167989260,
+      "Name": "",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3987729783080397317,
+      "Name": "",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3466314955629258108,
+      "Name": "GraphicCast",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -787224101897080850,
+      "Name": "UIBlurFlag",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7376127096408031724,
+      "Name": "",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3730949298281069290,
+      "Name": "UIButtonEx",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2166611937133611022,
+      "Name": "MonoInputActionConfig",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6827926372898583074,
+      "Name": "UIControllerExtension",
+      "IsNull": false
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3415266571988260463,
+      "Name": "UIControlReference",
+      "IsNull": false
+    }
+  ],
+  "m_Name": "MainCityMenusDialog",
+  "m_Transform": {
+    "m_LocalRotation": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0,
+      "W": 1.0
+    },
+    "m_LocalPosition": {
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0
+    },
+    "m_LocalScale": {
+      "X": 1.0,
+      "Y": 1.0,
+      "Z": 1.0
+    },
+    "m_Children": [
+      {
+        "m_FileID": 0,
+        "m_PathID": 7302767230612041562,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 0,
+        "m_PathID": 6771561258502198459,
+        "Name": "",
+        "IsNull": false
+      }
+    ],
+    "m_Father": {
+      "m_FileID": 0,
+      "m_PathID": 0,
+      "Name": "",
+      "IsNull": true
+    },
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": -668087161136290364,
+      "Name": "MainCityMenusDialog",
+      "IsNull": false
+    },
+    "Name": ""
+  },
+  "m_MeshRenderer": null,
+  "m_MeshFilter": null,
+  "m_SkinnedMeshRenderer": null,
+  "m_Animator": null,
+  "m_Animation": {
+    "m_Animations": [
+      {
+        "m_FileID": 3,
+        "m_PathID": 7702258677400394581,
+        "Name": "",
+        "IsNull": false
+      },
+      {
+        "m_FileID": 4,
+        "m_PathID": -4491684940067784796,
+        "Name": "",
+        "IsNull": false
+      }
+    ],
+    "m_Enabled": 1,
+    "m_GameObject": {
+      "m_FileID": 0,
+      "m_PathID": -668087161136290364,
+      "Name": "MainCityMenusDialog",
+      "IsNull": false
+    },
+    "Name": ""
+  },
+  "Name": "MainCityMenusDialog"
+}

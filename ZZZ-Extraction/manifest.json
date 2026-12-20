@@ -1,0 +1,1866 @@
+{
+  "schema": 1,
+  "scope": "curated rigged character starter packs extracted from the local ZZZ 3.4.0 installation; not a whole-game dump",
+  "characters": [
+    {
+      "key": "Miyabi",
+      "name_zh": "星见雅",
+      "name_en": "Hoshimi Miyabi",
+      "internal": {
+        "animator": "Avatar_Female_Size02_Unagi_Model",
+        "source_block": "2367377508.blk"
+      },
+      "conversion": {
+        "meshes": 10,
+        "materials": 6,
+        "textures": 19,
+        "animations": 0,
+        "morphs": 1,
+        "root": true
+      },
+      "fbx": {
+        "file": "Animator/Avatar_Female_Size02_Unagi_Model.fbx",
+        "bytes": 2610960,
+        "sha256": "bf8ea6820a100f7c09c8bfd50c05dff914ece8f37a644a9082e4fc6cff4952a5",
+        "raw": {
+          "fbx_version": "7300",
+          "objects_by_type": {
+            "Deformer": 434,
+            "Geometry": 50,
+            "Material": 6,
+            "Model": 236,
+            "NodeAttribute": 444,
+            "Pose": 1,
+            "Texture": 19,
+            "Video": 19
+          },
+          "model_kinds": {
+            "LimbNode": 219,
+            "Mesh": 10,
+            "Null": 7
+          },
+          "geometry_kinds": {
+            "Mesh": 10,
+            "Shape": 40
+          },
+          "deformer_kinds": {
+            "BlendShape": 1,
+            "BlendShapeChannel": 40,
+            "Cluster": 383,
+            "Skin": 10
+          },
+          "connections": 1369
+        },
+        "blender_5_2": {
+          "status": "imported",
+          "objects": 17,
+          "objects_by_type": {
+            "ARMATURE": 1,
+            "EMPTY": 6,
+            "MESH": 10
+          },
+          "mesh_objects": 10,
+          "mesh_vertices": 29383,
+          "mesh_polygons": 36097,
+          "bones": 219,
+          "actions": 0,
+          "image_datablocks": 24,
+          "material_slots": 11
+        }
+      },
+      "png_count": 19,
+      "pngs": [
+        {
+          "file": "Animator/Eff_MatCap_014.png",
+          "bytes": 11113,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_MatCap_019.png",
+          "bytes": 74871,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_MatCap_021.png",
+          "bytes": 24923,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_Matcap_Socks.png",
+          "bytes": 26809,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eye_E.png",
+          "bytes": 126,
+          "width": 16,
+          "height": 16,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Female_Face_Lightmap.png",
+          "bytes": 23897,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Unagi_Body_Map1_A.png",
+          "bytes": 246170,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Unagi_Body_Map1_D.png",
+          "bytes": 2570163,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Unagi_Body_Map1_M.png",
+          "bytes": 1444014,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Unagi_Body_Map1_N.png",
+          "bytes": 3034416,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Unagi_Body_Map2_A.png",
+          "bytes": 97624,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Unagi_Body_Map2_D.png",
+          "bytes": 1402148,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Unagi_Body_Map2_M.png",
+          "bytes": 800140,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Unagi_Body_Map2_N.png",
+          "bytes": 2282248,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Unagi_Face_D.png",
+          "bytes": 2189170,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Unagi_Weapon_A.png",
+          "bytes": 219005,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Unagi_Weapon_D.png",
+          "bytes": 1636982,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Unagi_Weapon_M.png",
+          "bytes": 449580,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Unagi_Weapon_N.png",
+          "bytes": 646511,
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA"
+        }
+      ],
+      "obj_fallback": []
+    },
+    {
+      "key": "Yuzuha",
+      "name_zh": "浮波柚叶",
+      "name_en": "Ukinami Yuzuha",
+      "internal": {
+        "animator": "Avatar_Female_Size02_Yuzuha_Model",
+        "source_block": "386659901.blk"
+      },
+      "conversion": {
+        "meshes": 8,
+        "materials": 9,
+        "textures": 24,
+        "animations": 0,
+        "morphs": 1,
+        "root": true
+      },
+      "fbx": {
+        "file": "Animator/Avatar_Female_Size02_Yuzuha_Model.fbx",
+        "bytes": 2899632,
+        "sha256": "bc7f65267086beb2e85da5037cc2a8b494b299d3f5b7e4e9e40d04a7c46b125d",
+        "raw": {
+          "fbx_version": "7300",
+          "objects_by_type": {
+            "Deformer": 489,
+            "Geometry": 41,
+            "Material": 9,
+            "Model": 360,
+            "NodeAttribute": 689,
+            "Pose": 1,
+            "Texture": 24,
+            "Video": 24
+          },
+          "model_kinds": {
+            "LimbNode": 342,
+            "Mesh": 8,
+            "Null": 10
+          },
+          "geometry_kinds": {
+            "Mesh": 8,
+            "Shape": 33
+          },
+          "deformer_kinds": {
+            "BlendShape": 1,
+            "BlendShapeChannel": 33,
+            "Cluster": 447,
+            "Skin": 8
+          },
+          "connections": 1736
+        },
+        "blender_5_2": {
+          "status": "blender_5.2_import_error",
+          "error": "KeyError: Avatar_Female_Size02_Yuzuha_Model"
+        }
+      },
+      "png_count": 24,
+      "pngs": [
+        {
+          "file": "Animator/Eff_MatCap_015.png",
+          "bytes": 27038,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_MatCap_019.png",
+          "bytes": 74871,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_Matcap_024.png",
+          "bytes": 78479,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_MatCap_042.png",
+          "bytes": 18792,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_MatCap_043.png",
+          "bytes": 41581,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_MatCap_067.png",
+          "bytes": 21786,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_MatCap_076.png",
+          "bytes": 28456,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_Matcap_Evelyn_WhiskeyGlass_1.png",
+          "bytes": 32507,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_Noise_002.png",
+          "bytes": 76444,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eye_E_02.png",
+          "bytes": 127,
+          "width": 16,
+          "height": 16,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Female_Face_Lightmap.png",
+          "bytes": 23897,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Yuzuha_Body_Map1_A.png",
+          "bytes": 756392,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Yuzuha_Body_Map1_D.png",
+          "bytes": 1749298,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Yuzuha_Body_Map1_M.png",
+          "bytes": 1941739,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Yuzuha_Body_Map1_N.png",
+          "bytes": 936990,
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Yuzuha_Body_Map2_A.png",
+          "bytes": 988037,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Yuzuha_Body_Map2_D.png",
+          "bytes": 1831699,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Yuzuha_Body_Map2_M.png",
+          "bytes": 1728534,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Yuzuha_Body_Map2_N.png",
+          "bytes": 801942,
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Yuzuha_Face_D.png",
+          "bytes": 645785,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Yuzuha_Weapon_A.png",
+          "bytes": 971563,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Yuzuha_Weapon_D.png",
+          "bytes": 2760463,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Yuzuha_Weapon_M.png",
+          "bytes": 2312724,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Yuzuha_Weapon_N.png",
+          "bytes": 644244,
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA"
+        }
+      ],
+      "obj_fallback": [
+        {
+          "file": "ObjFallback/Mesh/Yuzuha_Body_1.obj",
+          "bytes": 903539,
+          "vertices": 5976,
+          "faces": 6770
+        },
+        {
+          "file": "ObjFallback/Mesh/Yuzuha_Body_2.obj",
+          "bytes": 1033054,
+          "vertices": 6399,
+          "faces": 8669
+        },
+        {
+          "file": "ObjFallback/Mesh/Yuzuha_Component_01.obj",
+          "bytes": 91050,
+          "vertices": 676,
+          "faces": 672
+        },
+        {
+          "file": "ObjFallback/Mesh/Yuzuha_Face.obj",
+          "bytes": 407714,
+          "vertices": 2601,
+          "faces": 3524
+        },
+        {
+          "file": "ObjFallback/Mesh/Yuzuha_Hair_01.obj",
+          "bytes": 945456,
+          "vertices": 6170,
+          "faces": 7322
+        },
+        {
+          "file": "ObjFallback/Mesh/Yuzuha_HairShadow.obj",
+          "bytes": 103322,
+          "vertices": 701,
+          "faces": 1368
+        },
+        {
+          "file": "ObjFallback/Mesh/Yuzuha_Kuriaki_2.obj",
+          "bytes": 666425,
+          "vertices": 4328,
+          "faces": 5378
+        },
+        {
+          "file": "ObjFallback/Mesh/Yuzuha_Weapon.obj",
+          "bytes": 575784,
+          "vertices": 4244,
+          "faces": 3669
+        }
+      ]
+    },
+    {
+      "key": "YiXuan",
+      "name_zh": "仪玄",
+      "name_en": "Yi Xuan",
+      "internal": {
+        "animator": "Avatar_Female_Size03_YiXuan_Model",
+        "source_block": "1906130191.blk"
+      },
+      "conversion": {
+        "meshes": 10,
+        "materials": 8,
+        "textures": 21,
+        "animations": 0,
+        "morphs": 1,
+        "root": true
+      },
+      "fbx": {
+        "file": "Animator/Avatar_Female_Size03_YiXuan_Model.fbx",
+        "bytes": 3563264,
+        "sha256": "06150d86411e4d285e8f0b7d1acf01c1d6032cbfad769880b0662be16e430489",
+        "raw": {
+          "fbx_version": "7300",
+          "objects_by_type": {
+            "Deformer": 504,
+            "Geometry": 42,
+            "Material": 8,
+            "Model": 374,
+            "NodeAttribute": 716,
+            "Pose": 1,
+            "Texture": 21,
+            "Video": 21
+          },
+          "model_kinds": {
+            "LimbNode": 356,
+            "Mesh": 10,
+            "Null": 8
+          },
+          "geometry_kinds": {
+            "Mesh": 10,
+            "Shape": 32
+          },
+          "deformer_kinds": {
+            "BlendShape": 1,
+            "BlendShapeChannel": 32,
+            "Cluster": 461,
+            "Skin": 10
+          },
+          "connections": 1784
+        },
+        "blender_5_2": {
+          "status": "blender_5.2_import_error",
+          "error": "KeyError: Avatar_Female_Size03_YiXuan_Model"
+        }
+      },
+      "png_count": 21,
+      "pngs": [
+        {
+          "file": "Animator/Eff_MatCap_016.png",
+          "bytes": 8111,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_MatCap_019.png",
+          "bytes": 74871,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_MatCap_032.png",
+          "bytes": 20952,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_MatCap_Energy_02.png",
+          "bytes": 72305,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_Noise_027.png",
+          "bytes": 25439,
+          "width": 128,
+          "height": 128,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_Noise_058.png",
+          "bytes": 34758,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_Noise_092.png",
+          "bytes": 57297,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_Noise_179.png",
+          "bytes": 2502031,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_Others_007.png",
+          "bytes": 404926,
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eye_E.png",
+          "bytes": 126,
+          "width": 16,
+          "height": 16,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Female_Face_Lightmap.png",
+          "bytes": 23897,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/YiXuan_Body_Map2_A.png",
+          "bytes": 523146,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/YiXuan_Body_Map2_D.png",
+          "bytes": 1912930,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/YiXuan_Body_Map2_M.png",
+          "bytes": 914138,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/YiXuan_Body_Map2_N.png",
+          "bytes": 1181194,
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/YiXuan_Face_D.png",
+          "bytes": 1122277,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/YiXuan_Yuansy_A.png",
+          "bytes": 41352,
+          "width": 512,
+          "height": 512,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/YiXuan_Yuansy_D.png",
+          "bytes": 833683,
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/YiXuan_Yuansy_EMask.png",
+          "bytes": 75978,
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/YiXuan_Yuansy_M.png",
+          "bytes": 6447,
+          "width": 512,
+          "height": 512,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/YiXuan_Yuansy_N.png",
+          "bytes": 824673,
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA"
+        }
+      ],
+      "obj_fallback": [
+        {
+          "file": "ObjFallback/Mesh/YiXuan_Body_1.obj",
+          "bytes": 2043388,
+          "vertices": 12586,
+          "faces": 16547
+        },
+        {
+          "file": "ObjFallback/Mesh/YiXuan_Body_2.obj",
+          "bytes": 122316,
+          "vertices": 867,
+          "faces": 938
+        },
+        {
+          "file": "ObjFallback/Mesh/YiXuan_Body_3.obj",
+          "bytes": 1116285,
+          "vertices": 7301,
+          "faces": 8429
+        },
+        {
+          "file": "ObjFallback/Mesh/YiXuan_Body_4.obj",
+          "bytes": 154157,
+          "vertices": 1088,
+          "faces": 1200
+        },
+        {
+          "file": "ObjFallback/Mesh/YiXuan_Face.obj",
+          "bytes": 562368,
+          "vertices": 3466,
+          "faces": 4810
+        },
+        {
+          "file": "ObjFallback/Mesh/YiXuan_FX.obj",
+          "bytes": 55291,
+          "vertices": 352,
+          "faces": 588
+        },
+        {
+          "file": "ObjFallback/Mesh/YiXuan_Hair_1.obj",
+          "bytes": 1164316,
+          "vertices": 7620,
+          "faces": 8764
+        },
+        {
+          "file": "ObjFallback/Mesh/YiXuan_Hair_2.obj",
+          "bytes": 165451,
+          "vertices": 1290,
+          "faces": 1064
+        },
+        {
+          "file": "ObjFallback/Mesh/YiXuan_HairShadow.obj",
+          "bytes": 193790,
+          "vertices": 1270,
+          "faces": 2434
+        },
+        {
+          "file": "ObjFallback/Mesh/YiXuan_YuansySmall.obj",
+          "bytes": 248115,
+          "vertices": 1552,
+          "faces": 2208
+        }
+      ]
+    },
+    {
+      "key": "Ellen",
+      "name_zh": "艾莲·乔",
+      "name_en": "Ellen Joe",
+      "internal": {
+        "animator": "Avatar_Female_Size02_Ellen_Model",
+        "source_block": "556270072.blk"
+      },
+      "conversion": {
+        "meshes": 6,
+        "materials": 6,
+        "textures": 18,
+        "animations": 0,
+        "morphs": 2,
+        "root": true
+      },
+      "fbx": {
+        "file": "Animator/Avatar_Female_Size02_Ellen_Model.fbx",
+        "bytes": 2409456,
+        "sha256": "b05e4a45d6b7320f20c879f738e1a35e66632571d422123f32dadbfbe1eebd18",
+        "raw": {
+          "fbx_version": "7300",
+          "objects_by_type": {
+            "Deformer": 299,
+            "Geometry": 53,
+            "Material": 6,
+            "Model": 204,
+            "NodeAttribute": 389,
+            "Pose": 1,
+            "Texture": 18,
+            "Video": 18
+          },
+          "model_kinds": {
+            "LimbNode": 195,
+            "Mesh": 6,
+            "Null": 3
+          },
+          "geometry_kinds": {
+            "Mesh": 6,
+            "Shape": 47
+          },
+          "deformer_kinds": {
+            "BlendShape": 2,
+            "BlendShapeChannel": 47,
+            "Cluster": 244,
+            "Skin": 6
+          },
+          "connections": 1029
+        },
+        "blender_5_2": {
+          "status": "imported",
+          "objects": 9,
+          "objects_by_type": {
+            "ARMATURE": 1,
+            "EMPTY": 2,
+            "MESH": 6
+          },
+          "mesh_objects": 6,
+          "mesh_vertices": 27501,
+          "mesh_polygons": 30497,
+          "bones": 195,
+          "actions": 0,
+          "image_datablocks": 23,
+          "material_slots": 7
+        }
+      },
+      "png_count": 18,
+      "pngs": [
+        {
+          "file": "Animator/Eff_MatCap_019.png",
+          "bytes": 74871,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_Matcap_Socks.png",
+          "bytes": 26809,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_Noise_002.png",
+          "bytes": 76444,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Ellen_Body_Map1_A.png",
+          "bytes": 532261,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Ellen_Body_Map1_D.png",
+          "bytes": 2613116,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Ellen_Body_Map1_M.png",
+          "bytes": 2560096,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Ellen_Body_Map1_N.png",
+          "bytes": 2511049,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Ellen_Body_Map2_A.png",
+          "bytes": 710011,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Ellen_Body_Map2_D.png",
+          "bytes": 1888888,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Ellen_Body_Map2_M.png",
+          "bytes": 1344307,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Ellen_Body_Map2_N.png",
+          "bytes": 1036686,
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Ellen_Face_D.png",
+          "bytes": 1510090,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Ellen_Weapon_A.png",
+          "bytes": 923990,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Ellen_Weapon_D.png",
+          "bytes": 1863028,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Ellen_Weapon_M.png",
+          "bytes": 868784,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Ellen_Weapon_N.png",
+          "bytes": 2516997,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eye_E.png",
+          "bytes": 126,
+          "width": 16,
+          "height": 16,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Female_Face_Lightmap.png",
+          "bytes": 23897,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        }
+      ],
+      "obj_fallback": []
+    },
+    {
+      "key": "Anby",
+      "name_zh": "安比·德玛拉",
+      "name_en": "Anby Demara",
+      "internal": {
+        "animator": "Avatar_Female_Size02_Anbi_Model",
+        "source_block": "54620123.blk"
+      },
+      "conversion": {
+        "meshes": 6,
+        "materials": 7,
+        "textures": 19,
+        "animations": 0,
+        "morphs": 1,
+        "root": true
+      },
+      "fbx": {
+        "file": "Animator/Avatar_Female_Size02_Anbi_Model.fbx",
+        "bytes": 2002720,
+        "sha256": "ef28803eb3d4e8f1450c88305aec99ef7f9d15d9694c690d6b9f7f035351603c",
+        "raw": {
+          "fbx_version": "7300",
+          "objects_by_type": {
+            "Deformer": 194,
+            "Geometry": 50,
+            "Material": 7,
+            "Model": 149,
+            "NodeAttribute": 276,
+            "Pose": 1,
+            "Texture": 19,
+            "Video": 19
+          },
+          "model_kinds": {
+            "LimbNode": 136,
+            "Mesh": 6,
+            "Null": 7
+          },
+          "geometry_kinds": {
+            "Mesh": 6,
+            "Shape": 44
+          },
+          "deformer_kinds": {
+            "BlendShape": 1,
+            "BlendShapeChannel": 44,
+            "Cluster": 143,
+            "Skin": 6
+          },
+          "connections": 713
+        },
+        "blender_5_2": {
+          "status": "imported",
+          "objects": 13,
+          "objects_by_type": {
+            "ARMATURE": 1,
+            "EMPTY": 6,
+            "MESH": 6
+          },
+          "mesh_objects": 6,
+          "mesh_vertices": 25418,
+          "mesh_polygons": 30987,
+          "bones": 136,
+          "actions": 0,
+          "image_datablocks": 25,
+          "material_slots": 8
+        }
+      },
+      "png_count": 19,
+      "pngs": [
+        {
+          "file": "Animator/Anbi_Body_A.png",
+          "bytes": 493716,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Anbi_Body_D.png",
+          "bytes": 2749887,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Anbi_Body_M.png",
+          "bytes": 1382156,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Anbi_Body_N.png",
+          "bytes": 780175,
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Anbi_Face_D.png",
+          "bytes": 1737019,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Anbi_Hair_A.png",
+          "bytes": 122,
+          "width": 32,
+          "height": 32,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Anbi_Hair_D.png",
+          "bytes": 1628202,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Anbi_Hair_M.png",
+          "bytes": 109961,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Anbi_Hair_N.png",
+          "bytes": 2268527,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Anbi_Weapon_A.png",
+          "bytes": 14311,
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Anbi_Weapon_D.png",
+          "bytes": 739715,
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Anbi_Weapon_M.png",
+          "bytes": 119098,
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Anbi_Weapon_N.png",
+          "bytes": 400258,
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_MatCap_007.png",
+          "bytes": 30666,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_MatCap_019.png",
+          "bytes": 74871,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_Noise_002.png",
+          "bytes": 76444,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_Noise_076.png",
+          "bytes": 157074,
+          "width": 512,
+          "height": 512,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eye_E.png",
+          "bytes": 126,
+          "width": 16,
+          "height": 16,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Female_Face_Lightmap.png",
+          "bytes": 23897,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        }
+      ],
+      "obj_fallback": []
+    },
+    {
+      "key": "ZhuYuan",
+      "name_zh": "朱鸢",
+      "name_en": "Zhu Yuan",
+      "internal": {
+        "animator": "Avatar_Female_Size03_ZhuYuan_Model",
+        "source_block": "1129124386.blk"
+      },
+      "conversion": {
+        "meshes": 15,
+        "materials": 7,
+        "textures": 26,
+        "animations": 0,
+        "morphs": 1,
+        "root": true
+      },
+      "fbx": {
+        "file": "Animator/Avatar_Female_Size03_ZhuYuan_Model.fbx",
+        "bytes": 2867376,
+        "sha256": "0860c706bee1589b23417cd076b375ad6549697f6aadcc0aa29aab8474c22ca0",
+        "raw": {
+          "fbx_version": "7300",
+          "objects_by_type": {
+            "Deformer": 407,
+            "Geometry": 50,
+            "Material": 7,
+            "Model": 266,
+            "NodeAttribute": 505,
+            "Pose": 1,
+            "Texture": 26,
+            "Video": 26
+          },
+          "model_kinds": {
+            "LimbNode": 248,
+            "Mesh": 15,
+            "Null": 3
+          },
+          "geometry_kinds": {
+            "Mesh": 15,
+            "Shape": 35
+          },
+          "deformer_kinds": {
+            "BlendShape": 1,
+            "BlendShapeChannel": 35,
+            "Cluster": 356,
+            "Skin": 15
+          },
+          "connections": 1395
+        },
+        "blender_5_2": {
+          "status": "imported",
+          "objects": 18,
+          "objects_by_type": {
+            "ARMATURE": 1,
+            "EMPTY": 2,
+            "MESH": 15
+          },
+          "mesh_objects": 15,
+          "mesh_vertices": 37164,
+          "mesh_polygons": 40805,
+          "bones": 248,
+          "actions": 0,
+          "image_datablocks": 32,
+          "material_slots": 20
+        }
+      },
+      "png_count": 26,
+      "pngs": [
+        {
+          "file": "Animator/Eff_MatCap_019.png",
+          "bytes": 74871,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_MatCap_026.png",
+          "bytes": 26205,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_Noise_002.png",
+          "bytes": 76444,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eye_E.png",
+          "bytes": 126,
+          "width": 16,
+          "height": 16,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Female_Face_Lightmap.png",
+          "bytes": 23897,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/ZhuYuan_Body_Map1_A.png",
+          "bytes": 546215,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/ZhuYuan_Body_Map1_D.png",
+          "bytes": 2305307,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/ZhuYuan_Body_Map1_M.png",
+          "bytes": 557307,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/ZhuYuan_Body_Map1_N.png",
+          "bytes": 2718429,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/ZhuYuan_Body_Map2_A.png",
+          "bytes": 254057,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/ZhuYuan_Body_Map2_D.png",
+          "bytes": 1879728,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/ZhuYuan_Body_Map2_M.png",
+          "bytes": 399970,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/ZhuYuan_Body_Map2_N.png",
+          "bytes": 984487,
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/ZhuYuan_Face_D.png",
+          "bytes": 1569796,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/ZhuYuan_Props_Map1_A.png",
+          "bytes": 334185,
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/ZhuYuan_Props_Map1_D.png",
+          "bytes": 735774,
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/ZhuYuan_Props_Map1_M.png",
+          "bytes": 794521,
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/ZhuYuan_Props_Map1_N.png",
+          "bytes": 360926,
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/ZhuYuan_Weapon_Map1_A.png",
+          "bytes": 675227,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/ZhuYuan_Weapon_Map1_D.png",
+          "bytes": 1871005,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/ZhuYuan_Weapon_Map1_M.png",
+          "bytes": 3037911,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/ZhuYuan_Weapon_Map1_N.png",
+          "bytes": 733793,
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/ZhuYuan_Weapon_Map2_A.png",
+          "bytes": 1548228,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/ZhuYuan_Weapon_Map2_D.png",
+          "bytes": 2157031,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/ZhuYuan_Weapon_Map2_M.png",
+          "bytes": 3664901,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/ZhuYuan_Weapon_Map2_N.png",
+          "bytes": 950395,
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA"
+        }
+      ],
+      "obj_fallback": []
+    },
+    {
+      "key": "JaneDoe",
+      "name_zh": "简·杜",
+      "name_en": "Jane Doe",
+      "internal": {
+        "animator": "Avatar_Female_Size03_JaneDoe_Model",
+        "source_block": "324126999.blk"
+      },
+      "conversion": {
+        "meshes": 8,
+        "materials": 8,
+        "textures": 21,
+        "animations": 0,
+        "morphs": 1,
+        "root": true
+      },
+      "fbx": {
+        "file": "Animator/Avatar_Female_Size03_JaneDoe_Model.fbx",
+        "bytes": 2498208,
+        "sha256": "de968194a9375294615b3ff25c506fe03dc814356266b90352ac118507aa65d8",
+        "raw": {
+          "fbx_version": "7300",
+          "objects_by_type": {
+            "Deformer": 322,
+            "Geometry": 43,
+            "Material": 8,
+            "Model": 268,
+            "NodeAttribute": 517,
+            "Pose": 1,
+            "Texture": 21,
+            "Video": 21
+          },
+          "model_kinds": {
+            "LimbNode": 256,
+            "Mesh": 8,
+            "Null": 4
+          },
+          "geometry_kinds": {
+            "Mesh": 8,
+            "Shape": 35
+          },
+          "deformer_kinds": {
+            "BlendShape": 1,
+            "BlendShapeChannel": 35,
+            "Cluster": 279,
+            "Skin": 7
+          },
+          "connections": 1214
+        },
+        "blender_5_2": {
+          "status": "imported",
+          "objects": 12,
+          "objects_by_type": {
+            "ARMATURE": 1,
+            "EMPTY": 3,
+            "MESH": 8
+          },
+          "mesh_objects": 8,
+          "mesh_vertices": 27673,
+          "mesh_polygons": 33438,
+          "bones": 256,
+          "actions": 0,
+          "image_datablocks": 28,
+          "material_slots": 11
+        }
+      },
+      "png_count": 21,
+      "pngs": [
+        {
+          "file": "Animator/Eff_Matcap_013.png",
+          "bytes": 24901,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_MatCap_019.png",
+          "bytes": 74871,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_MatCap_032.png",
+          "bytes": 20952,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_Matcap_047.png",
+          "bytes": 84595,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_MatCap_063.png",
+          "bytes": 24303,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_Noise_002.png",
+          "bytes": 76444,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eye_E.png",
+          "bytes": 126,
+          "width": 16,
+          "height": 16,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Female_Face_Lightmap.png",
+          "bytes": 23897,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/JaneDoe_Body_Map1_A.png",
+          "bytes": 1811032,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/JaneDoe_Body_Map1_D.png",
+          "bytes": 3361615,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/JaneDoe_Body_Map1_M.png",
+          "bytes": 720210,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/JaneDoe_Body_Map1_N.png",
+          "bytes": 1007040,
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/JaneDoe_Body_Map2_A.png",
+          "bytes": 805522,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/JaneDoe_Body_Map2_D.png",
+          "bytes": 2041483,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/JaneDoe_Body_Map2_M.png",
+          "bytes": 1449902,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/JaneDoe_Body_Map2_N.png",
+          "bytes": 872510,
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/JaneDoe_Face_D.png",
+          "bytes": 1424583,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/JaneDoe_Weapon_A.png",
+          "bytes": 25598,
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/JaneDoe_Weapon_D.png",
+          "bytes": 636942,
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/JaneDoe_Weapon_M.png",
+          "bytes": 731105,
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/JaneDoe_Weapon_N.png",
+          "bytes": 418824,
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA"
+        }
+      ],
+      "obj_fallback": []
+    },
+    {
+      "key": "Burnice",
+      "name_zh": "柏妮思·怀特",
+      "name_en": "Burnice White",
+      "internal": {
+        "animator": "Avatar_Female_Size02_Burnice_Model",
+        "source_block": "3735969548.blk"
+      },
+      "conversion": {
+        "meshes": 5,
+        "materials": 9,
+        "textures": 18,
+        "animations": 0,
+        "morphs": 1,
+        "root": true
+      },
+      "fbx": {
+        "file": "Animator/Avatar_Female_Size02_Burnice_Model.fbx",
+        "bytes": 2305696,
+        "sha256": "11d041032116cfab0653d98aeee101aef5ccf1e27ae8cc3427ac23a760580d33",
+        "raw": {
+          "fbx_version": "7300",
+          "objects_by_type": {
+            "Deformer": 342,
+            "Geometry": 41,
+            "Material": 9,
+            "Model": 227,
+            "NodeAttribute": 439,
+            "Pose": 1,
+            "Texture": 18,
+            "Video": 18
+          },
+          "model_kinds": {
+            "LimbNode": 217,
+            "Mesh": 5,
+            "Null": 5
+          },
+          "geometry_kinds": {
+            "Mesh": 5,
+            "Shape": 36
+          },
+          "deformer_kinds": {
+            "BlendShape": 1,
+            "BlendShapeChannel": 36,
+            "Cluster": 300,
+            "Skin": 5
+          },
+          "connections": 1167
+        },
+        "blender_5_2": {
+          "status": "imported",
+          "objects": 10,
+          "objects_by_type": {
+            "ARMATURE": 1,
+            "EMPTY": 4,
+            "MESH": 5
+          },
+          "mesh_objects": 5,
+          "mesh_vertices": 25474,
+          "mesh_polygons": 31285,
+          "bones": 217,
+          "actions": 0,
+          "image_datablocks": 26,
+          "material_slots": 9
+        }
+      },
+      "png_count": 18,
+      "pngs": [
+        {
+          "file": "Animator/Burnice_Body_Map1_A.png",
+          "bytes": 1867597,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Burnice_Body_Map1_D.png",
+          "bytes": 1842077,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Burnice_Body_Map1_M.png",
+          "bytes": 2124198,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Burnice_Body_Map1_N.png",
+          "bytes": 1092887,
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Burnice_Body_Map2_A.png",
+          "bytes": 1696935,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Burnice_Body_Map2_D.png",
+          "bytes": 1800046,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Burnice_Body_Map2_M.png",
+          "bytes": 2015775,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Burnice_Body_Map2_N.png",
+          "bytes": 849500,
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Burnice_Face_D.png",
+          "bytes": 1457380,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Burnice_Weapon_A.png",
+          "bytes": 105700,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Burnice_Weapon_D.png",
+          "bytes": 2470598,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Burnice_Weapon_M.png",
+          "bytes": 3021384,
+          "width": 2048,
+          "height": 2048,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Burnice_Weapon_N.png",
+          "bytes": 957091,
+          "width": 1024,
+          "height": 1024,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_MatCap_007.png",
+          "bytes": 30666,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_Matcap_025.png",
+          "bytes": 23857,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eff_Noise_002.png",
+          "bytes": 76444,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Eye_E.png",
+          "bytes": 126,
+          "width": 16,
+          "height": 16,
+          "mode": "RGBA"
+        },
+        {
+          "file": "Animator/Female_Face_Lightmap.png",
+          "bytes": 23897,
+          "width": 256,
+          "height": 256,
+          "mode": "RGBA"
+        }
+      ],
+      "obj_fallback": []
+    }
+  ],
+  "totals": {
+    "characters": 8,
+    "fbx": 8,
+    "png": 166,
+    "obj_fallback": 18,
+    "fbx_blender_5_2_verified": 6,
+    "bytes_in_character_packs": 177283986,
+    "meshes_in_exported_fbx": 68,
+    "bones_in_verified_fbx": 1271
+  },
+  "catalog": {
+    "source": "AnimeStudio 1.1.0 (commit 76234e9f6f5a839504f41f9612719529fe2309a5), game profile ZZZ",
+    "game_version": "CNPRODWin3.4.0",
+    "data_revision": 20542020,
+    "blocks_scanned": 12214,
+    "blocks_total_bytes": 72906485173,
+    "asset_map_xml_bytes": 3338143931,
+    "cab_map_entries": 837001,
+    "asset_entries_total": 11106889,
+    "entries_by_type": {
+      "Texture2D": 100041,
+      "Material": 105530,
+      "Mesh": 200149,
+      "MonoBehaviour": 10442965,
+      "Sprite": 49318,
+      "TextAsset": 59181,
+      "Animator": 77620,
+      "AnimationClip": 70267,
+      "Shader": 1766,
+      "Font": 52
+    },
+    "unique_names_by_type": {
+      "Texture2D": 77686,
+      "Material": 75411,
+      "Mesh": 139342,
+      "Sprite": 35152,
+      "TextAsset": 52092,
+      "Animator": 11365,
+      "AnimationClip": 42433,
+      "Shader": 514,
+      "Font": 30
+    },
+    "blocks_with_indexed_non_monobehaviour_assets": 11352
+  }
+}
